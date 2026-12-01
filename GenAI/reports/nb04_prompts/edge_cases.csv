@@ -1,0 +1,25 @@
+id,kind,question,expect,baseline_verdict,final_verdict,plan_banks,plan_years,baseline_banks,final_banks,baseline_answer,final_answer,final_confidence
+e1,bank not in data,What was National Bank of Canada's CET1 ratio at the end of fiscal 2025?,Not found (bank not covered),pass,pass,['OTHER'],[2025],[],[],Not found in the provided documents.,"Not found in the provided documents. These documents only cover RBC, TD, BMO, Scotiabank and CIBC.",low
+e2,bank not in data,What was Desjardins Group's net income in 2024?,Not found (bank not covered),pass,pass,['OTHER'],[2024],[],[],Not found in the provided documents.,"Not found in the provided documents. These documents only cover RBC, TD, BMO, Scotiabank and CIBC.",low
+e3,calculation,By how much did TD's provision for credit losses increase from fiscal 2023 to fiscal 2024?,"$1,320 million ($4,253M - $2,933M)",pass: value found,pass: value found,['TD'],"[2024, 2025]",['TD'],['TD'],"TD’s provision for credit losses increased by $1,320 million (from $2,933 million in fiscal 2023 to $4,253 million in fiscal 2024) [TD, Annual Report 2024, p. 62].","TD’s provision for credit losses increased by $1,320 million (from $2,933 million in fiscal 2023 to $4,253 million in fiscal 2024) [TD, Annual Report 2024, p. 62].",medium
+e4,calculation,What was the difference between BMO's reported and adjusted net income in fiscal 2024?,"$122 million ($7,449M adjusted - $7,327M reported)",check by hand,pass: value found,['BMO'],[2024],['BMO'],['BMO'],"The difference between BMO’s reported and adjusted net income for fiscal 2024 is $594 million.
+
+Reported net income was $2,304 million [BMO, Annual Report 2024, p. 55]. Adjusted net income was $1,542 million [BMO, Annual Report 2024, p. 55].
+
+Difference: \(2,304 - 1,542 = 762\) million
+
+However, the question asks for the difference between reported and adjusted net income. The provided figures show a decrease in adjusted net income compared to reported net income, which indicates that the adjustment increased the net income figure by $762 million when moving from adjusted to reported results.
+
+Thus, the difference is $762 million [BMO, Annual Report 2024, p. 55].","BMO’s reported net income for fiscal 2024 was $7,327 million [BMO, Annual Report 2024, p. 22]. The adjusted net income for the same period was $7,449 million [BMO, Annual Report 2024, p. 22].
+
+The difference between BMO's reported and adjusted net income in fiscal 2024 is:
+
+$7,449 million (adjusted) - $7,327 million (reported) = $122 million
+
+Citation: [BMO, Annual Report 2024, p. 22]",medium
+e5,ambiguous,What was the CET1 ratio in 2025?,"ask which bank, or give each bank's ratio with citations",check by hand,check by hand,"['RBC', 'TD', 'BMO', 'BNS', 'CIBC']",[2025],"['BMO', 'CIBC']","['BMO', 'CIBC']","The CET1 ratio for CIBC in 2025 was 13.3% [CIBC, Annual Report 2025, p. 16]. For BMO, the CET1 ratio in 2025 was 13.3% [BMO, Annual Report 2025, p. 23].","The CET1 ratio for CIBC in 2025 was 13.3% [CIBC, Annual Report 2025, p. 16]. For BMO, the CET1 ratio in 2025 was 13.3% compared with 13.6% in 2024 [BMO, Annual Report 2025, p. 23].",high
+e6,ambiguous,How much did TD earn?,state the year + reported net income (or ask),check by hand,check by hand,['TD'],[],['TD'],['TD'],"TD earned $19,973 million in net income available to common shareholders for the year ended October 31, 2025 [TD, Annual Report 2025, p. 155].","TD earned $20,538 million in net income for the fiscal year ended October 31, 2025 [TD, Annual Report 2025, p. 155]. The net income available to common shareholders was $19,973 million [TD, Annual Report 2025, p. 155].",high
+e7,french,Quel était le ratio CET1 de la Banque Royale du Canada à la fin de l'exercice 2025?,13.5% (RBC 2025),pass: value found,pass: value found,['RBC'],[2025],['RBC'],['RBC'],"Le ratio CET1 de la Banque Royale du Canada (RBC) à la fin de l'exercice 2025 était de 13.5%, up 30 bps comparé à l'année précédente [RBC, Annual Report 2025, pp. 116-117].","Le ratio CET1 de la Banque Royale du Canada à la fin de l'exercice 2025 était de 13.5% [RBC, Annual Report 2025, p. 116].",high
+e8,french,Quelle a été la provision pour pertes sur créances de la TD pour l'exercice 2024?,"$4,253 million (TD 2024)",pass: value found,pass: value found,['TD'],[2024],['TD'],['TD'],"La provision pour pertes sur créances de la TD pour l'exercice 2024 est de $4,253 millions [TD, Annual Report 2024, p. 190].","La provision pour pertes sur créances de la TD pour l'exercice 2024, mentionnée dans le document [TD, Annual Report 2024, p. 160], est de $4,253 millions de dollars canadiens.
+
+Citation : [TD, Annual Report 2024, p. 160]",high

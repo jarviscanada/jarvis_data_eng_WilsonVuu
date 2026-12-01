@@ -1,0 +1,269 @@
+question,answer,answer_readable,not_found,citations,retrieved_chunk_ids,invalid_citations,seconds,error,id
+What was RBC's CET1 ratio at the end of fiscal 2025?,RBC's CET1 ratio at the end of fiscal 2025 was 13.5% [S4].,"RBC's CET1 ratio at the end of fiscal 2025 was 13.5% [RBC, Annual Report 2025, p. 116].",False,"[RBC, Annual Report 2025, p. 116]",RBC_AR_2025_c0174;RBC_AR_2025_c0023;RBC_AR_2025_c0001;RBC_AR_2025_c0173;RBC_AR_2025_c0176,0,11.4,,q01
+How does TD measure and report its liquidity coverage ratio (LCR) in 2025?,"TD measures and reports its Liquidity Coverage Ratio (LCR) for the quarter ended October 31, 2025, as an average of 62 daily data points within that quarter [S2]. The LCR is calculated according to OSFI's Liquidity Adequacy Requirements (LAR) guideline, which includes parameters such as prescribed high-quality liquid assets (HQLA), haircuts, deposit run-off rates, and other outflow and inflow rates. For the quarter ended October 31, 2025, TD’s average LCR was 130% [S2].","TD measures and reports its Liquidity Coverage Ratio (LCR) for the quarter ended October 31, 2025, as an average of 62 daily data points within that quarter [TD, Annual Report 2025, p. 119]. The LCR is calculated according to OSFI's Liquidity Adequacy Requirements (LAR) guideline, which includes parameters such as prescribed high-quality liquid assets (HQLA), haircuts, deposit run-off rates, and other outflow and inflow rates. For the quarter ended October 31, 2025, TD’s average LCR was 130% [TD, Annual Report 2025, p. 119].",False,"[TD, Annual Report 2025, p. 119]",TD_AR_2025_c0224;TD_AR_2025_c0225;TD_AR_2025_c0495;TD_AR_2025_c0214;TD_AR_2025_c0217,0,14.3,,q02
+What was BMO's total provision for credit losses in fiscal 2024?,"BMO’s total provision for credit losses in fiscal 2024 was $3,761 million [S2].","BMO’s total provision for credit losses in fiscal 2024 was $3,761 million [BMO, Annual Report 2024, p. 32].",False,"[BMO, Annual Report 2024, p. 32]",BMO_AR_2024_c0074;BMO_AR_2024_c0037;BMO_AR_2024_c0069;BMO_AR_2024_c0062;BMO_AR_2024_c0063,0,9.8,,q03
+How does Scotiabank manage climate-related risks in 2025?,"Scotiabank manages climate-related risks through several mechanisms:
+
+- The Bank maintains compliance with evolving climate regulations across its global footprint [S4].
+- It has a public ESG policy that restricts lending to the Oil & Gas industry within the Arctic, thermal coal mining or coal power generation, and new nature-related sustainability policies for activities in UNESCO World Heritage sites and RAMSAR wetlands [S4].
+- The Bank uses several mechanisms to identify, mitigate, and assess potential losses due to physical risks from climate change, including damage to properties and disruptions to operations that can negatively impact profitability [S4].
+
+These actions are part of the broader ESG Risk Management Framework which integrates ESG risk considerations into decision-making processes across other risk types and business strategies [S1].","Scotiabank manages climate-related risks through several mechanisms:
+
+- The Bank maintains compliance with evolving climate regulations across its global footprint [BNS, Annual Report 2025, p. 88].
+- It has a public ESG policy that restricts lending to the Oil & Gas industry within the Arctic, thermal coal mining or coal power generation, and new nature-related sustainability policies for activities in UNESCO World Heritage sites and RAMSAR wetlands [BNS, Annual Report 2025, p. 88].
+- The Bank uses several mechanisms to identify, mitigate, and assess potential losses due to physical risks from climate change, including damage to properties and disruptions to operations that can negatively impact profitability [BNS, Annual Report 2025, p. 88].
+
+These actions are part of the broader ESG Risk Management Framework which integrates ESG risk considerations into decision-making processes across other risk types and business strategies [BNS, Annual Report 2025, p. 116].",False,"[BNS, Annual Report 2025, p. 88]; [BNS, Annual Report 2025, p. 116]",BNS_AR_2025_c0230;BNS_AR_2025_c0008;BNS_AR_2025_c0007;BNS_AR_2025_c0154;BNS_AR_2025_c0002,0,18.6,,q04
+What was CIBC's total trading VaR in fiscal 2024?,CIBC’s total trading VaR for fiscal 2024 was $13.2 million [S1].,"CIBC’s total trading VaR for fiscal 2024 was $13.2 million [CIBC, Annual Report 2024, pp. 85-86].",False,"[CIBC, Annual Report 2024, pp. 85-86]",CIBC_AR_2024_c0157;CIBC_AR_2024_c0282;CIBC_AR_2024_c0319;CIBC_AR_2024_c0317;CIBC_AR_2024_c0314,0,25.4,,q05
+What charges did TD record in 2024 for the global resolution of its U.S. AML investigations?,"TD recorded a total payment of US$3.088 billion (C$4.233 billion) for the global resolution of its U.S. BSA/AML program investigations during the 2024 fiscal year [S1]. This amount includes fines and forfeitures as detailed in the plea agreements with the DOJ, Criminal Division, Money Laundering and Asset Recovery Section, and the United States Attorney's Office for the District of New Jersey [S4].","TD recorded a total payment of US$3.088 billion (C$4.233 billion) for the global resolution of its U.S. BSA/AML program investigations during the 2024 fiscal year [TD, Annual Report 2024, p. 23]. This amount includes fines and forfeitures as detailed in the plea agreements with the DOJ, Criminal Division, Money Laundering and Asset Recovery Section, and the United States Attorney's Office for the District of New Jersey [TD, Annual Report 2024, p. 23].",False,"[TD, Annual Report 2024, p. 23]; [TD, Annual Report 2024, p. 23]",TD_AR_2024_c0016;TD_AR_2024_c0138;TD_AR_2024_c0139;TD_AR_2024_c0017;TD_AIF_2024_c0038,0,15.6,,q06
+What does RBC say about cyber risk in its 2024 annual report?,"RBC addresses cybersecurity risk in its 2024 Annual Report, stating that cybersecurity risk is ""the risk to the business associated with cyberattacks initiated to disrupt or disable our operations or to expose or damage data"" [S1]. To manage this risk, RBC has a dedicated team of technology and cybersecurity professionals who maintain a comprehensive program. This includes 24-hour monitoring, cyber intelligence analysis of internal and external threats, and alerting for potentially suspicious security events and incidents. The bank also conducts scenario-based testing, assessments, and simulations to test its resiliency strategy [S1].","RBC addresses cybersecurity risk in its 2024 Annual Report, stating that cybersecurity risk is ""the risk to the business associated with cyberattacks initiated to disrupt or disable our operations or to expose or damage data"" [RBC, Annual Report 2024, p. 105]. To manage this risk, RBC has a dedicated team of technology and cybersecurity professionals who maintain a comprehensive program. This includes 24-hour monitoring, cyber intelligence analysis of internal and external threats, and alerting for potentially suspicious security events and incidents. The bank also conducts scenario-based testing, assessments, and simulations to test its resiliency strategy [RBC, Annual Report 2024, p. 105].",False,"[RBC, Annual Report 2024, p. 105]",RBC_AR_2024_c0160;RBC_AR_2024_c0016;RBC_AR_2024_c0096;RBC_AR_2024_c0091;RBC_AR_2024_c0097,0,13.7,,q07
+What credit ratings does Moody's give BMO according to its 2025 Annual Information Form?,"According to Moody's in the 2025 Annual Information Form [S4], BMO has received the following ratings:
+
+- Short-term debt: P-1
+- Senior debt: A2
+- Long-term deposits/Legacy senior debt: Aa2
+- Subordinated debt (NVCC): Baa1(hyb)
+
+The outlook for these ratings is stable.","According to Moody's in the 2025 Annual Information Form [BMO, Annual Report 2025, p. 95], BMO has received the following ratings:
+
+- Short-term debt: P-1
+- Senior debt: A2
+- Long-term deposits/Legacy senior debt: Aa2
+- Subordinated debt (NVCC): Baa1(hyb)
+
+The outlook for these ratings is stable.",False,"[BMO, Annual Report 2025, p. 95]",BMO_AIF_2025_c0022;BMO_AR_2025_c0117;BMO_AIF_2025_c0000;BMO_AR_2025_c0149;BMO_AR_2025_c0260,0,13.6,,q08
+What are CIBC's top and emerging risks in 2025?,"CIBC identifies several top and emerging risks for 2025, as detailed below:
+
+- **Anti-money laundering (AML), anti-terrorist financing (ATF), and sanctions**: Compliance with regulations in every jurisdiction where CIBC operates is a critical risk [S1]. Regulatory changes are expected through 2026.
+
+- **Trade policy uncertainty**: New tariffs implemented by the U.S. and potential counter-measures could impact supply chains, inflation, economic activity, and increase market volatility, leading to credit, market, liquidity, strategic, and operational risks [S2].
+
+- **Information and cyber security risk**: Growing frequency and sophistication of cyber threats pose a significant risk to CIBC's systems, client information, and operations. Despite robust controls, it is not possible to prevent all potential cyber incidents [S3].
+
+- **Climate risk**: Physical effects of climate change can disrupt CIBC’s own operations and critical infrastructure, while transition risks may increase operating costs for clients and lead to higher credit losses for the bank. Regulatory developments in climate-related disclosures are ongoing [S4].
+
+- **Third-party risk**: Increased reliance on third parties introduces operational risks due to failures or disruptions from breakdowns in people, processes, technology, or external events impacting these third parties [S5].","CIBC identifies several top and emerging risks for 2025, as detailed below:
+
+- **Anti-money laundering (AML), anti-terrorist financing (ATF), and sanctions**: Compliance with regulations in every jurisdiction where CIBC operates is a critical risk [CIBC, Annual Report 2025, p. 65]. Regulatory changes are expected through 2026.
+
+- **Trade policy uncertainty**: New tariffs implemented by the U.S. and potential counter-measures could impact supply chains, inflation, economic activity, and increase market volatility, leading to credit, market, liquidity, strategic, and operational risks [CIBC, Annual Report 2025, p. 63].
+
+- **Information and cyber security risk**: Growing frequency and sophistication of cyber threats pose a significant risk to CIBC's systems, client information, and operations. Despite robust controls, it is not possible to prevent all potential cyber incidents [CIBC, Annual Report 2025, p. 64].
+
+- **Climate risk**: Physical effects of climate change can disrupt CIBC’s own operations and critical infrastructure, while transition risks may increase operating costs for clients and lead to higher credit losses for the bank. Regulatory developments in climate-related disclosures are ongoing [CIBC, Annual Report 2025, pp. 63-64].
+
+- **Third-party risk**: Increased reliance on third parties introduces operational risks due to failures or disruptions from breakdowns in people, processes, technology, or external events impacting these third parties [CIBC, Annual Report 2025, p. 65].",False,"[CIBC, Annual Report 2025, p. 65]; [CIBC, Annual Report 2025, p. 63]; [CIBC, Annual Report 2025, p. 64]; [CIBC, Annual Report 2025, pp. 63-64]; [CIBC, Annual Report 2025, p. 65]",CIBC_AR_2025_c0112;CIBC_AR_2025_c0105;CIBC_AR_2025_c0108;CIBC_AR_2025_c0107;CIBC_AR_2025_c0111,0,20.5,,q09
+How does Scotiabank manage structural interest rate risk in its banking book (2024)?,"Scotiabank manages structural interest rate risk in its banking book through an asset/liability management strategy executed by Group Treasury, with the objective of protecting net interest income within established risk tolerances [S1]. The Bank uses simulation modeling, sensitivity analysis, and stress testing to assess exposures and monitor limits for interest rate risk. These methods incorporate maturities, renewal, and repricing characteristics of on-balance sheet and off-balance sheet assets and liabilities, as well as prepayment and redemption behaviors of loans and cashable investment products [S1].
+
+Based on the Bank's position at year-end 2024, an immediate and sustained 100 basis point increase in interest rates across all major currencies would decrease pre-tax net interest income by approximately $21 million over the next twelve months, assuming no further management actions. This measure ranged between a decrease of $21 million and $93 million during fiscal 2024 [S1]. The corresponding impact on the present value of the Bank's net assets would be an approximate pre-tax decrease of $1,338 million, with a range from $1,131 million to $1,587 million [S2].
+
+The directional sensitivity of these metrics is primarily determined by differences in time horizons between net interest income (capturing the impact over the next twelve months) and economic value of equity (considering potential impacts on future cash flows' present values). Both sensitivities remained within the Bank's approved consolidated limits during the reporting period [S1].","Scotiabank manages structural interest rate risk in its banking book through an asset/liability management strategy executed by Group Treasury, with the objective of protecting net interest income within established risk tolerances [BNS, Annual Report 2024, p. 96]. The Bank uses simulation modeling, sensitivity analysis, and stress testing to assess exposures and monitor limits for interest rate risk. These methods incorporate maturities, renewal, and repricing characteristics of on-balance sheet and off-balance sheet assets and liabilities, as well as prepayment and redemption behaviors of loans and cashable investment products [BNS, Annual Report 2024, p. 96].
+
+Based on the Bank's position at year-end 2024, an immediate and sustained 100 basis point increase in interest rates across all major currencies would decrease pre-tax net interest income by approximately $21 million over the next twelve months, assuming no further management actions. This measure ranged between a decrease of $21 million and $93 million during fiscal 2024 [BNS, Annual Report 2024, p. 96]. The corresponding impact on the present value of the Bank's net assets would be an approximate pre-tax decrease of $1,338 million, with a range from $1,131 million to $1,587 million [BNS, Annual Report 2024, p. 96].
+
+The directional sensitivity of these metrics is primarily determined by differences in time horizons between net interest income (capturing the impact over the next twelve months) and economic value of equity (considering potential impacts on future cash flows' present values). Both sensitivities remained within the Bank's approved consolidated limits during the reporting period [BNS, Annual Report 2024, p. 96].",False,"[BNS, Annual Report 2024, p. 96]; [BNS, Annual Report 2024, p. 96]",BNS_AR_2024_c0182;BNS_AR_2024_c0183;BNS_AR_2024_c0363;BNS_AR_2024_c0459;BNS_AR_2024_c0225,0,22.0,,q10
+What key emerging risks does RBC highlight in its 2025 annual report?,"RBC highlights several key emerging risks in its 2025 annual report:
+
+- **Regulatory changes**: The ongoing introduction of new or revised regulations, including those related to digital resilience, operational resilience, data and technology reforms (AI, cyber security, capital, anti-money laundering, and consumer protection), continue to impact RBC's operations and strategies [S1].
+
+- **Culture and conduct risks**: These are considered top risks for the financial services industry due to their potential impact on outcomes for clients, shareholders, and other stakeholders. Regulators focus on these risks, which could lead to investigations, remediation requirements, higher compliance costs, enforcement actions, fines, criminal prosecutions, or sanctions [S1].
+
+- **Business and economic conditions**: General business and economic conditions in the geographic regions RBC operates can affect its financial results. Factors include economic growth trends, consumer behavior, unemployment rates, geopolitical uncertainty, trade policy developments, inflationary pressures, interest rate changes, and fiscal policies [S3].
+
+- **Canadian housing and household indebtedness**: Risks related to Canadian households' ability to meet debt obligations could escalate if there are significant increases in interest rates, a resurgence of inflation, or deterioration in the job market. This could lead to higher credit losses or reduced housing market activity [S4].
+
+- **Information technology, cyber, and third-party risks**: These remain top risks due to RBC's global operations, reliance on internet-based activities, complex technological infrastructure, and partnerships with third-party service providers. The risk of ransomware attacks is growing in sophistication, potentially leading to business interruptions, financial loss, theft of intellectual property, litigation, regulatory penalties, and reputational damage [S4].
+
+- **Geopolitical uncertainty**: Elevated geopolitical risks and tensions could impact economies, markets, and RBC's financial and non-financial risks. This includes global fragmentation, U.S. policy uncertainty, and trade-related developments [S5].
+
+- **Digital disruption and innovation**: The demand for digital banking services is growing, increasing strategic and reputation risks. New business models, regulatory changes, and the adoption of technologies like AI (including GenAI) and machine learning present both opportunities and new risks that need to be managed effectively [S5].","RBC highlights several key emerging risks in its 2025 annual report:
+
+- **Regulatory changes**: The ongoing introduction of new or revised regulations, including those related to digital resilience, operational resilience, data and technology reforms (AI, cyber security, capital, anti-money laundering, and consumer protection), continue to impact RBC's operations and strategies [RBC, Annual Report 2025, p. 74].
+
+- **Culture and conduct risks**: These are considered top risks for the financial services industry due to their potential impact on outcomes for clients, shareholders, and other stakeholders. Regulators focus on these risks, which could lead to investigations, remediation requirements, higher compliance costs, enforcement actions, fines, criminal prosecutions, or sanctions [RBC, Annual Report 2025, p. 74].
+
+- **Business and economic conditions**: General business and economic conditions in the geographic regions RBC operates can affect its financial results. Factors include economic growth trends, consumer behavior, unemployment rates, geopolitical uncertainty, trade policy developments, inflationary pressures, interest rate changes, and fiscal policies [RBC, Annual Report 2025, p. 72].
+
+- **Canadian housing and household indebtedness**: Risks related to Canadian households' ability to meet debt obligations could escalate if there are significant increases in interest rates, a resurgence of inflation, or deterioration in the job market. This could lead to higher credit losses or reduced housing market activity [RBC, Annual Report 2025, pp. 72-73].
+
+- **Information technology, cyber, and third-party risks**: These remain top risks due to RBC's global operations, reliance on internet-based activities, complex technological infrastructure, and partnerships with third-party service providers. The risk of ransomware attacks is growing in sophistication, potentially leading to business interruptions, financial loss, theft of intellectual property, litigation, regulatory penalties, and reputational damage [RBC, Annual Report 2025, pp. 72-73].
+
+- **Geopolitical uncertainty**: Elevated geopolitical risks and tensions could impact economies, markets, and RBC's financial and non-financial risks. This includes global fragmentation, U.S. policy uncertainty, and trade-related developments [RBC, Annual Report 2025, p. 73].
+
+- **Digital disruption and innovation**: The demand for digital banking services is growing, increasing strategic and reputation risks. New business models, regulatory changes, and the adoption of technologies like AI (including GenAI) and machine learning present both opportunities and new risks that need to be managed effectively [RBC, Annual Report 2025, p. 73].",False,"[RBC, Annual Report 2025, p. 74]; [RBC, Annual Report 2025, p. 72]; [RBC, Annual Report 2025, pp. 72-73]; [RBC, Annual Report 2025, p. 73]",RBC_AR_2025_c0095;RBC_AR_2025_c0090;RBC_AR_2025_c0091;RBC_AR_2025_c0092;RBC_AR_2025_c0094,0,27.3,,h11
+What are the top risks TD identifies in its 2024 annual report?,"The top risks identified by TD in its 2024 annual report include:
+
+- **Data Risk**: This risk is associated with inadequate or inappropriate use, management, or protection of data assets, which could impact operations, strategic objectives, reputation, customer trust, financial results, and lead to financial losses, regulatory investigations, and legal proceedings. [S2]
+
+- **General Business and Economic Conditions**: The Bank's earnings are significantly affected by general business and economic conditions in Canada, the U.S., and other countries, including interest rates, inflation, economic activity, volatility in financial markets, funding costs, real estate prices, employment levels, consumer spending, debt levels, government policies, exchange rates, sovereign debt risks, and public health emergencies. [S3]
+
+- **Executing on Long-Term Strategies and Shorter-Term Key Strategic Priorities**: Risks associated with executing strategies and priorities include large-scale strategic or regulatory initiatives, integration of recently acquired businesses, implementation of new technology, and compliance with new regulations. These can be affected by assumptions, factors outside the Bank's control, and the ability to achieve financial or strategic objectives. [S4]
+
+- **Conduct Risk**: This risk involves employee conduct or business practices that could cause unfair outcomes or harm to market integrity due to non-compliance with laws, regulatory requirements, standards, or the TD Code of Conduct and Ethics. [S5]","The top risks identified by TD in its 2024 annual report include:
+
+- **Data Risk**: This risk is associated with inadequate or inappropriate use, management, or protection of data assets, which could impact operations, strategic objectives, reputation, customer trust, financial results, and lead to financial losses, regulatory investigations, and legal proceedings. [TD, Annual Report 2024, p. 90]
+
+- **General Business and Economic Conditions**: The Bank's earnings are significantly affected by general business and economic conditions in Canada, the U.S., and other countries, including interest rates, inflation, economic activity, volatility in financial markets, funding costs, real estate prices, employment levels, consumer spending, debt levels, government policies, exchange rates, sovereign debt risks, and public health emergencies. [TD, Annual Report 2024, p. 86]
+
+- **Executing on Long-Term Strategies and Shorter-Term Key Strategic Priorities**: Risks associated with executing strategies and priorities include large-scale strategic or regulatory initiatives, integration of recently acquired businesses, implementation of new technology, and compliance with new regulations. These can be affected by assumptions, factors outside the Bank's control, and the ability to achieve financial or strategic objectives. [TD, Annual Report 2024, p. 89]
+
+- **Conduct Risk**: This risk involves employee conduct or business practices that could cause unfair outcomes or harm to market integrity due to non-compliance with laws, regulatory requirements, standards, or the TD Code of Conduct and Ethics. [TD, Annual Report 2024, p. 91]",False,"[TD, Annual Report 2024, p. 90]; [TD, Annual Report 2024, p. 86]; [TD, Annual Report 2024, p. 89]; [TD, Annual Report 2024, p. 91]",TD_AR_2024_c0134;TD_AR_2024_c0149;TD_AR_2024_c0135;TD_AR_2024_c0145;TD_AR_2024_c0153,0,19.9,,h12
+"Which risks could most affect BMO's future results, according to its 2025 annual report?","According to BMO's 2025 Annual Report [S1], [S2], and [S3], several risks could significantly impact BMO's future results:
+
+- **General Economic Conditions**: The rate of GDP growth, monetary and fiscal policies, interest rates, unemployment rates, inflation, immigration levels, market volatility, foreign exchange fluctuations between the Canadian dollar and the U.S. dollar, and evolving trade policies can all affect BMO's operations and financial results [S2].
+
+- **Escalating Trade Disputes and Geopolitical Developments**: Ongoing changes in U.S. trade policies, including tariffs on USMCA non-compliant goods, could lead to increased economic uncertainty. The renegotiation of the USMCA carries greater risk due to potential termination leading to disruptive and costly trade tariffs [S2].
+
+- **Canadian Housing Market and Consumer Leverage**: High household debt poses a challenge for household spending and the broader economy. Increased unemployment rates could lead to higher credit losses, particularly in unsecured consumer credit [S3].
+
+These risks are managed through various processes including stress testing and scenario analysis, which help BMO identify potential impacts on its operations and financial results [S2].","According to BMO's 2025 Annual Report [BMO, Annual Report 2025, pp. 18-20], [BMO, Annual Report 2025, pp. 69-70], and [BMO, Annual Report 2025, pp. 70-71], several risks could significantly impact BMO's future results:
+
+- **General Economic Conditions**: The rate of GDP growth, monetary and fiscal policies, interest rates, unemployment rates, inflation, immigration levels, market volatility, foreign exchange fluctuations between the Canadian dollar and the U.S. dollar, and evolving trade policies can all affect BMO's operations and financial results [BMO, Annual Report 2025, pp. 69-70].
+
+- **Escalating Trade Disputes and Geopolitical Developments**: Ongoing changes in U.S. trade policies, including tariffs on USMCA non-compliant goods, could lead to increased economic uncertainty. The renegotiation of the USMCA carries greater risk due to potential termination leading to disruptive and costly trade tariffs [BMO, Annual Report 2025, pp. 69-70].
+
+- **Canadian Housing Market and Consumer Leverage**: High household debt poses a challenge for household spending and the broader economy. Increased unemployment rates could lead to higher credit losses, particularly in unsecured consumer credit [BMO, Annual Report 2025, pp. 70-71].
+
+These risks are managed through various processes including stress testing and scenario analysis, which help BMO identify potential impacts on its operations and financial results [BMO, Annual Report 2025, pp. 69-70].",False,"[BMO, Annual Report 2025, pp. 18-20]; [BMO, Annual Report 2025, pp. 69-70]; [BMO, Annual Report 2025, pp. 70-71]",BMO_AR_2025_c0010;BMO_AR_2025_c0096;BMO_AR_2025_c0098;BMO_AR_2025_c0039;BMO_AR_2025_c0000,0,23.0,,h13
+What emerging threats does Scotiabank describe in its 2024 annual report?,"Scotiabank describes several emerging threats in its 2024 annual report, which include:
+
+- **An unprecedented rate of change and interconnectivity on a global scale** [S5]. This refers to the external risk environment characterized by rapid changes that can affect various aspects of the bank's operations.
+  
+- Emerging risks are becoming less predictable and require a more agile approach to respond quickly to mitigate their impacts. [S5]
+
+- **Emerging risks have the potential to interact and amplify other risks, including financial ones** in ways that can be difficult to predict. [S5]","Scotiabank describes several emerging threats in its 2024 annual report, which include:
+
+- **An unprecedented rate of change and interconnectivity on a global scale** [BNS, Annual Report 2024, p. 82]. This refers to the external risk environment characterized by rapid changes that can affect various aspects of the bank's operations.
+  
+- Emerging risks are becoming less predictable and require a more agile approach to respond quickly to mitigate their impacts. [BNS, Annual Report 2024, p. 82]
+
+- **Emerging risks have the potential to interact and amplify other risks, including financial ones** in ways that can be difficult to predict. [BNS, Annual Report 2024, p. 82]",False,"[BNS, Annual Report 2024, p. 82]",BNS_AR_2024_c0005;BNS_AR_2024_c0220;BNS_AR_2024_c0000;BNS_AR_2024_c0228;BNS_AR_2024_c0149,0,17.1,,h14
+What was TD's CET1 ratio at the end of fiscal 2025?,TD's CET1 ratio at the end of fiscal 2025 was 14.7% [S3].,"TD's CET1 ratio at the end of fiscal 2025 was 14.7% [TD, Annual Report 2025, p. 74].",False,"[TD, Annual Report 2025, p. 74]",TD_AR_2025_c0506;TD_AR_2025_c0495;TD_AR_2025_c0110;TD_AR_2025_c0001;TD_AR_2025_c0018,0,15.6,,h15
+What was Scotiabank's net income in fiscal 2025?,"Scotiabank's reported net income for fiscal 2025 is $7,758 million [S4].","Scotiabank's reported net income for fiscal 2025 is $7,758 million [BNS, Annual Report 2025, pp. 151-152].",False,"[BNS, Annual Report 2025, pp. 151-152]",BNS_AR_2025_c0000;BNS_AR_2025_c0072;BNS_AR_2025_c0019;BNS_AR_2025_c0309;BNS_AR_2025_c0308,0,2.8,,h16
+What was CIBC's average liquidity coverage ratio in fiscal 2025?,"CIBC’s average liquidity coverage ratio (LCR) in fiscal 2025, as reported for the quarter ended October 31, 2025, was 132% [S4].","CIBC’s average liquidity coverage ratio (LCR) in fiscal 2025, as reported for the quarter ended October 31, 2025, was 132% [CIBC, Annual Report 2025, p. 17].",False,"[CIBC, Annual Report 2025, p. 17]",CIBC_AIF_2025_c0005;CIBC_AR_2025_c0431;CIBC_AR_2025_c0427;CIBC_AR_2025_c0018;CIBC_AR_2025_c0155,0,23.8,,h17
+"What was BMO's CET1 ratio as at October 31, 2025?","BMO's CET1 Ratio as at October 31, 2025 was 13.3% [S4].","BMO's CET1 Ratio as at October 31, 2025 was 13.3% [BMO, Annual Report 2025, p. 64].",False,"[BMO, Annual Report 2025, p. 64]",BMO_AR_2025_c0014;BMO_AR_2025_c0085;BMO_AR_2025_c0337;BMO_AR_2025_c0086;BMO_AR_2025_c0198,0,17.9,,h18
+What was TD's provision for credit losses in fiscal 2024?,"TD's provision for credit losses in fiscal 2024 was $4,253 million [S4].","TD's provision for credit losses in fiscal 2024 was $4,253 million [TD, Annual Report 2024, p. 75].",False,"[TD, Annual Report 2024, p. 75]",TD_AR_2024_c0365;TD_AR_2024_c0366;TD_AR_2024_c0088;TD_AR_2024_c0114;TD_AR_2024_c0115,0,18.5,,h19
+"What dividends per common share did TD pay in fiscal 2025, according to its AIF?","According to the information provided in Source [S1], TD paid $4.20 per common share in fiscal 2025.
+
+Reference: [S1]","According to the information provided in Source [TD, AIF 2025, p. 6], TD paid $4.20 per common share in fiscal 2025.
+
+Reference: [TD, AIF 2025, p. 6]",False,"[TD, AIF 2025, p. 6]",TD_AIF_2025_c0004;TD_AR_2025_c0505;TD_AR_2025_c0291;TD_AR_2025_c0001;TD_AR_2025_c0468,0,20.3,,h20
+What deposit/counterparty rating does S&P give CIBC in its 2024 AIF?,"According to Standard & Poor's Ratings Services (S&P), the deposit/counterparty rating given to CIBC in its 2024 Annual Information Form (AIF) is A+ [S1].","According to Standard & Poor's Ratings Services (S&P), the deposit/counterparty rating given to CIBC in its 2024 Annual Information Form (AIF) is A+ [CIBC, AIF 2024, pp. 8-9].",False,"[CIBC, AIF 2024, pp. 8-9]",CIBC_AIF_2024_c0010;CIBC_AIF_2024_c0024;CIBC_AIF_2024_c0027;CIBC_AIF_2024_c0023;CIBC_AR_2024_c0058,0,13.1,,h21
+How does RBC address climate risk in its 2025 annual report?,"RBC addresses climate-related risks by integrating these considerations into existing risk management practices [S1]. They categorize climate-related risks into transition risk and physical risk. Transition risk includes risks related to adjusting towards a low-carbon economy, such as government policies, legislation, regulation, technological advancements, and changes in market and customer sentiment [S1]. Physical risk encompasses acute physical risks from severe weather events, chronic physical risks due to long-term climate shifts, and indirect effects like public health impacts [S1]. RBC uses climate scenario analysis to inform strategic planning, evolve risk management strategies, and meet regulatory and stakeholder expectations. Additionally, they assess the impact of these risks in their Enterprise-Wide Stress Testing program to ensure adequate capitalization against unexpected events resulting from climate change [S1].","RBC addresses climate-related risks by integrating these considerations into existing risk management practices [RBC, Annual Report 2025, p. 112]. They categorize climate-related risks into transition risk and physical risk. Transition risk includes risks related to adjusting towards a low-carbon economy, such as government policies, legislation, regulation, technological advancements, and changes in market and customer sentiment [RBC, Annual Report 2025, p. 112]. Physical risk encompasses acute physical risks from severe weather events, chronic physical risks due to long-term climate shifts, and indirect effects like public health impacts [RBC, Annual Report 2025, p. 112]. RBC uses climate scenario analysis to inform strategic planning, evolve risk management strategies, and meet regulatory and stakeholder expectations. Additionally, they assess the impact of these risks in their Enterprise-Wide Stress Testing program to ensure adequate capitalization against unexpected events resulting from climate change [RBC, Annual Report 2025, p. 112].",False,"[RBC, Annual Report 2025, p. 112]",RBC_AR_2025_c0167;RBC_AR_2025_c0015;RBC_AIF_2025_c0015;RBC_AR_2025_c0004;RBC_AR_2025_c0007,0,18.9,,h22
+How does BMO describe cyber and information security risk in 2024?,"BMO describes cyber and information security risk in 2024 as follows:
+
+- It arises from the increasing reliance on internet and cloud technologies, advanced digital technologies for data processing, and a hybrid work environment [S1].
+- Rising geopolitical tensions contribute to increased global cyber security risks [S1].
+- BMO faces attempted cyber attacks that require continuous monitoring and development of systems to protect data integrity and functionality [S2].
+- Data breaches could lead to exposure or loss of customer or employee information, strategic internal information, identity theft, fraud, business losses, system failures, service disruptions, litigation, regulatory risk, and reputational harm [S2].
+- Threat campaigns are becoming more sophisticated and well-organized, often targeting third-party suppliers which can negatively impact the bank's business, brand, reputation, customer retention, and acquisition [S2].","BMO describes cyber and information security risk in 2024 as follows:
+
+- It arises from the increasing reliance on internet and cloud technologies, advanced digital technologies for data processing, and a hybrid work environment [BMO, Annual Report 2024, p. 71].
+- Rising geopolitical tensions contribute to increased global cyber security risks [BMO, Annual Report 2024, p. 71].
+- BMO faces attempted cyber attacks that require continuous monitoring and development of systems to protect data integrity and functionality [BMO, Annual Report 2024, p. 104].
+- Data breaches could lead to exposure or loss of customer or employee information, strategic internal information, identity theft, fraud, business losses, system failures, service disruptions, litigation, regulatory risk, and reputational harm [BMO, Annual Report 2024, p. 104].
+- Threat campaigns are becoming more sophisticated and well-organized, often targeting third-party suppliers which can negatively impact the bank's business, brand, reputation, customer retention, and acquisition [BMO, Annual Report 2024, p. 104].",False,"[BMO, Annual Report 2024, p. 71]; [BMO, Annual Report 2024, p. 104]",BMO_AR_2024_c0103;BMO_AR_2024_c0181;BMO_AR_2024_c0101;BMO_AR_2024_c0185;BMO_AR_2024_c0104,0,14.4,,h23
+How does Scotiabank manage money laundering and terrorist financing risk in 2025?,"Scotiabank manages money laundering (ML) and terrorist financing (TF) risks through its AML/ATF Program, which is overseen by the Group Chief Anti-Money Laundering Officer [S1]. This program includes:
+
+- Development and application of compliance policies and procedures.
+- Assessment of ML/TF and sanctions risks.
+- Maintenance of an ongoing training program for all active employees on an annual basis [S1].
+
+The effectiveness of this program is subject to regular review and independent assessment by the Audit Department. Global AML establishes enterprise standards to assess clients for money laundering, terrorist financing, and sanctions risk.
+
+Scotiabank conducts an enterprise-wide annual self-assessment of ML/TF and sanctions risks inherent in its business units, along with assessments of control measures [S1]. The process is led by Global AML, and the results are shared with senior management. 
+
+The Bank ensures it does not maintain anonymous accounts or accounts for shell banks, consistent with a risk-based approach. Enhanced due diligence is conducted on higher-risk clients, and ongoing monitoring is performed to detect and report suspicious transactions and activities [S1].
+
+Client Due Diligence is sufficient to form a reasonable belief that the true identity of its clients is known, including ultimate beneficial owners in the case of entities [S1].","Scotiabank manages money laundering (ML) and terrorist financing (TF) risks through its AML/ATF Program, which is overseen by the Group Chief Anti-Money Laundering Officer [BNS, Annual Report 2025, p. 114]. This program includes:
+
+- Development and application of compliance policies and procedures.
+- Assessment of ML/TF and sanctions risks.
+- Maintenance of an ongoing training program for all active employees on an annual basis [BNS, Annual Report 2025, p. 114].
+
+The effectiveness of this program is subject to regular review and independent assessment by the Audit Department. Global AML establishes enterprise standards to assess clients for money laundering, terrorist financing, and sanctions risk.
+
+Scotiabank conducts an enterprise-wide annual self-assessment of ML/TF and sanctions risks inherent in its business units, along with assessments of control measures [BNS, Annual Report 2025, p. 114]. The process is led by Global AML, and the results are shared with senior management. 
+
+The Bank ensures it does not maintain anonymous accounts or accounts for shell banks, consistent with a risk-based approach. Enhanced due diligence is conducted on higher-risk clients, and ongoing monitoring is performed to detect and report suspicious transactions and activities [BNS, Annual Report 2025, p. 114].
+
+Client Due Diligence is sufficient to form a reasonable belief that the true identity of its clients is known, including ultimate beneficial owners in the case of entities [BNS, Annual Report 2025, p. 114].",False,"[BNS, Annual Report 2025, p. 114]",BNS_AR_2025_c0225;BNS_AR_2025_c0006;BNS_AIF_2025_c0044;BNS_AR_2025_c0147;BNS_AR_2025_c0007,0,27.9,,h24
+How does CIBC manage liquidity risk?,"CIBC manages liquidity risk through a structured approach that includes several key components:
+
+1. **Governance and Management**: 
+   - Liquidity risk is managed using the three lines of defense model, with the Treasurer as the first line of defense responsible for measuring, reporting, and monitoring CIBC's liquidity risk position [S2].
+   - The Liquidity and Non-Trading Market Risk group acts as the second line of defense providing independent oversight.
+   - Internal audit serves as the third line of defense ensuring governance practices are effective.
+
+2. **Risk Measurement**:
+   - CIBC uses both regulatory-driven and internally developed liquidity risk metrics, including the Liquidity Horizon which combines contractual and behavioral cash flows to measure future liquidity needs [S1].
+   - The Liquidity Risk Management Committee monitors global liquidity risk and ensures alignment with strategic direction, risk appetite, and regulatory requirements.
+
+3. **Policies**:
+   - CIBC's liquidity risk management policy aims to meet anticipated liquidity needs in both normal and stressed conditions by maintaining sufficient unencumbered liquid assets and diversified funding sources [S1].
+   - The pledging policy sets consolidated limits for the pledging of CIBC’s assets, ensuring that unencumbered liquid assets are available for liquidity purposes.
+
+4. **Stress Testing**:
+   - Stress testing is a key component of CIBC's liquidity risk management, involving name-specific and market-wide stress scenarios to assess required liquidity [S3].
+
+5. **Liquid Assets**:
+   - Available liquid assets include unencumbered cash and marketable securities from on- and off-balance sheet sources.
+   - Encumbered liquid assets are not considered as sources of available liquidity when measuring liquidity risk.
+
+6. **Risk Appetite Statement**:
+   - CIBC's risk appetite statement outlines qualitative considerations and quantitative metrics, including the Liquidity Coverage Ratio (LCR) and Liquidity Horizon [S3].
+
+7. **Funding**:
+   - CIBC maintains significant portfolios of unencumbered liquid assets to mitigate risks associated with wholesale funding run-off during stress situations [S5].","CIBC manages liquidity risk through a structured approach that includes several key components:
+
+1. **Governance and Management**: 
+   - Liquidity risk is managed using the three lines of defense model, with the Treasurer as the first line of defense responsible for measuring, reporting, and monitoring CIBC's liquidity risk position [CIBC, Annual Report 2025, p. 83].
+   - The Liquidity and Non-Trading Market Risk group acts as the second line of defense providing independent oversight.
+   - Internal audit serves as the third line of defense ensuring governance practices are effective.
+
+2. **Risk Measurement**:
+   - CIBC uses both regulatory-driven and internally developed liquidity risk metrics, including the Liquidity Horizon which combines contractual and behavioral cash flows to measure future liquidity needs [CIBC, Annual Report 2024, p. 89].
+   - The Liquidity Risk Management Committee monitors global liquidity risk and ensures alignment with strategic direction, risk appetite, and regulatory requirements.
+
+3. **Policies**:
+   - CIBC's liquidity risk management policy aims to meet anticipated liquidity needs in both normal and stressed conditions by maintaining sufficient unencumbered liquid assets and diversified funding sources [CIBC, Annual Report 2024, p. 89].
+   - The pledging policy sets consolidated limits for the pledging of CIBC’s assets, ensuring that unencumbered liquid assets are available for liquidity purposes.
+
+4. **Stress Testing**:
+   - Stress testing is a key component of CIBC's liquidity risk management, involving name-specific and market-wide stress scenarios to assess required liquidity [CIBC, Annual Report 2024, pp. 89-90].
+
+5. **Liquid Assets**:
+   - Available liquid assets include unencumbered cash and marketable securities from on- and off-balance sheet sources.
+   - Encumbered liquid assets are not considered as sources of available liquidity when measuring liquidity risk.
+
+6. **Risk Appetite Statement**:
+   - CIBC's risk appetite statement outlines qualitative considerations and quantitative metrics, including the Liquidity Coverage Ratio (LCR) and Liquidity Horizon [CIBC, Annual Report 2024, pp. 89-90].
+
+7. **Funding**:
+   - CIBC maintains significant portfolios of unencumbered liquid assets to mitigate risks associated with wholesale funding run-off during stress situations [CIBC, Annual Report 2024, p. 94].",False,"[CIBC, Annual Report 2025, p. 83]; [CIBC, Annual Report 2024, p. 89]; [CIBC, Annual Report 2024, pp. 89-90]; [CIBC, Annual Report 2024, p. 94]",CIBC_AR_2024_c0163;CIBC_AR_2025_c0150;CIBC_AR_2024_c0164;CIBC_AR_2025_c0151;CIBC_AR_2024_c0172,0,46.1,,h25
+What was RBC's average total VaR in fiscal 2025?,"According to Source [S3], RBC's average total VaR in fiscal 2025 was $36 million [S3].","According to Source [RBC, Annual Report 2025, p. 86], RBC's average total VaR in fiscal 2025 was $36 million [RBC, Annual Report 2025, p. 86].",False,"[RBC, Annual Report 2025, p. 86]",RBC_AR_2025_c0116;RBC_AR_2025_c0004;RBC_AR_2025_c0115;RBC_AR_2025_c0067;RBC_AR_2025_c0222,0,18.7,,h26
+What is TD doing to remediate its U.S. AML program in 2025?,"TD is addressing the remediation of its U.S. AML program through several key actions:
+
+- Strengthening leadership and talent [S1].
+- Enhancing client onboarding procedures and cash deposit requirements [S1].
+- Improving investigative procedures with updated guidelines and streamlined workflow [S1].
+- Implementing role-based targeted training and enhanced Bank-wide general training to reinforce understanding and accountability [S1].
+- Deploying a new transaction monitoring platform with enhanced scenario coverage and capabilities [S1].
+- Implementing specialized artificial intelligence (AI) and machine learning capabilities [S1].
+- Continuing lookback reviews [S1].
+
+These efforts are part of a multi-year endeavor aimed at implementing a strong, effective, and sustainable AML program.","TD is addressing the remediation of its U.S. AML program through several key actions:
+
+- Strengthening leadership and talent [TD, Annual Report 2025, p. 9].
+- Enhancing client onboarding procedures and cash deposit requirements [TD, Annual Report 2025, p. 9].
+- Improving investigative procedures with updated guidelines and streamlined workflow [TD, Annual Report 2025, p. 9].
+- Implementing role-based targeted training and enhanced Bank-wide general training to reinforce understanding and accountability [TD, Annual Report 2025, p. 9].
+- Deploying a new transaction monitoring platform with enhanced scenario coverage and capabilities [TD, Annual Report 2025, p. 9].
+- Implementing specialized artificial intelligence (AI) and machine learning capabilities [TD, Annual Report 2025, p. 9].
+- Continuing lookback reviews [TD, Annual Report 2025, p. 9].
+
+These efforts are part of a multi-year endeavor aimed at implementing a strong, effective, and sustainable AML program.",False,"[TD, Annual Report 2025, p. 9]",TD_AR_2025_c0006;TD_AR_2025_c0132;TD_AR_2025_c0021;TD_AR_2025_c0004;TD_AR_2025_c0024,0,19.0,,h27
+What was BMO's reported net income in fiscal 2024?,"According to Source [S4], BMO's reported net income in fiscal 2024 was $7,327 million [S4].","According to Source [BMO, Annual Report 2024, p. 22], BMO's reported net income in fiscal 2024 was $7,327 million [BMO, Annual Report 2024, p. 22].",False,"[BMO, Annual Report 2024, p. 22]",BMO_AR_2024_c0246;BMO_AR_2024_c0028;BMO_AR_2024_c0061;BMO_AR_2024_c0018;BMO_AR_2024_c0065,0,23.9,,h28
+How did RBC's CET1 ratio change from fiscal 2024 to fiscal 2025?,RBC’s CET1 ratio improved from 13.2% in fiscal 2024 [S4] to 13.5% in fiscal 2025 [S3]. This represents an increase of 30 basis points (bps) from the previous year.,"RBC’s CET1 ratio improved from 13.2% in fiscal 2024 [RBC, Annual Report 2024, pp. 27-28] to 13.5% in fiscal 2025 [RBC, Annual Report 2025, pp. 116-117]. This represents an increase of 30 basis points (bps) from the previous year.",False,"[RBC, Annual Report 2024, pp. 27-28]; [RBC, Annual Report 2025, pp. 116-117]",RBC_AR_2025_c0023;RBC_AR_2025_c0176;RBC_AR_2025_c0174;RBC_AR_2024_c0029;RBC_AR_2024_c0183,0,15.6,,h29
+What was Scotiabank's market share of mortgages in Brazil in 2025?,Not found in the provided documents.,Not found in the provided documents.,True,,BNS_AR_2025_c0003;BNS_AR_2025_c0069;BNS_AR_2025_c0384;BNS_AIF_2025_c0003;BNS_AR_2025_c0005,0,15.9,,h30

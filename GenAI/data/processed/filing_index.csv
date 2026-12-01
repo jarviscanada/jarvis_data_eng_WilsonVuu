@@ -1,0 +1,21 @@
+doc_id,bank,bank_name,doc_type,fiscal_year,period_end,source_file,pages,elements,chunks,tokens,median_chunk_tokens,text_chunks,table_chunks
+BMO_AIF_2024,BMO,Bank of Montreal,Annual Information Form,2024,2024-10-31,BMO_AIF_2024.pdf,27,416,44,25840,657,38,6
+BMO_AR_2024,BMO,Bank of Montreal,Annual Report,2024,2024-10-31,BMO_AR_2024.pdf,211,3349,407,246609,608,226,181
+BMO_AIF_2025,BMO,Bank of Montreal,Annual Information Form,2025,2025-10-31,BMO_AIF_2025.pdf,25,422,46,26846,630,41,5
+BMO_AR_2025,BMO,Bank of Montreal,Annual Report,2025,2025-10-31,BMO_AR_2025.pdf,207,3088,380,229933,624,206,174
+BNS_AIF_2024,BNS,Bank of Nova Scotia,Annual Information Form,2024,2024-10-31,BNS_AIF_2024.pdf,39,530,56,29882,520,46,10
+BNS_AR_2024,BNS,Bank of Nova Scotia,Annual Report,2024,2024-10-31,BNS_AR_2024.pdf,236,3953,507,268329,504,250,257
+BNS_AIF_2025,BNS,Bank of Nova Scotia,Annual Information Form,2025,2025-10-31,BNS_AIF_2025.pdf,40,509,51,28368,596,45,6
+BNS_AR_2025,BNS,Bank of Nova Scotia,Annual Report,2025,2025-10-31,BNS_AR_2025.pdf,236,3948,509,267648,502,253,256
+CIBC_AIF_2024,CIBC,Canadian Imperial Bank of Commerce,Annual Information Form,2024,2024-10-31,CIBC_AIF_2024.pdf,21,406,35,19199,517,26,9
+CIBC_AR_2024,CIBC,Canadian Imperial Bank of Commerce,Annual Report,2024,2024-10-31,CIBC_AR_2024.pdf,211,3519,472,260774,544,279,193
+CIBC_AIF_2025,CIBC,Canadian Imperial Bank of Commerce,Annual Information Form,2025,2025-10-31,CIBC_AIF_2025.pdf,19,403,34,17923,497,27,7
+CIBC_AR_2025,CIBC,Canadian Imperial Bank of Commerce,Annual Report,2025,2025-10-31,CIBC_AR_2025.pdf,200,3356,440,242697,544,254,186
+RBC_AIF_2024,RBC,Royal Bank of Canada,Annual Information Form,2024,2024-10-31,RBC_AIF_2024.pdf,48,535,57,30347,588,41,16
+RBC_AR_2024,RBC,Royal Bank of Canada,Annual Report,2024,2024-10-31,RBC_AR_2024.pdf,250,3348,470,279871,600,231,239
+RBC_AIF_2025,RBC,Royal Bank of Canada,Annual Information Form,2025,2025-10-31,RBC_AIF_2025.pdf,47,523,56,29674,560,41,15
+RBC_AR_2025,RBC,Royal Bank of Canada,Annual Report,2025,2025-10-31,RBC_AR_2025.pdf,246,3445,451,266488,590,216,235
+TD_AIF_2024,TD,Toronto-Dominion Bank,Annual Information Form,2024,2024-10-31,TD_AIF_2024.pdf,43,412,58,31090,560,37,21
+TD_AR_2024,TD,Toronto-Dominion Bank,Annual Report,2024,2024-10-31,TD_AR_2024.pdf,244,3600,515,305563,607,295,220
+TD_AIF_2025,TD,Toronto-Dominion Bank,Annual Information Form,2025,2025-10-31,TD_AIF_2025.pdf,44,441,55,29843,574,34,21
+TD_AR_2025,TD,Toronto-Dominion Bank,Annual Report,2025,2025-10-31,TD_AR_2025.pdf,244,3563,510,295789,598,299,211

@@ -1,0 +1,17 @@
+split,model,strategy,precision_at_3,hit_at_3,mrr_at_3,right_bank_year_at_3,dimensions,minutes,cost_usd,max_tokens,chunks_cut_off,avg_text_unseen
+holdout,minilm,MMR,0.14,0.42,0.28,0.61,384,0.3,0.0,256,81%,46%
+holdout,minilm,MMR + filter,0.33,0.68,0.46,1.0,384,0.3,0.0,256,81%,46%
+holdout,minilm,top-k,0.09,0.26,0.2,0.63,384,0.3,0.0,256,81%,46%
+holdout,minilm,top-k + filter,0.3,0.53,0.39,1.0,384,0.3,0.0,256,81%,46%
+holdout,qwen3,MMR,0.35,0.79,0.69,0.82,1024,26.4,0.0,3072,0%,0%
+holdout,qwen3,MMR + filter,0.44,0.89,0.81,1.0,1024,26.4,0.0,3072,0%,0%
+holdout,qwen3,top-k,0.44,0.89,0.74,0.81,1024,26.4,0.0,3072,0%,0%
+holdout,qwen3,top-k + filter,0.63,0.95,0.89,1.0,1024,26.4,0.0,3072,0%,0%
+tuning,minilm,MMR,0.23,0.7,0.47,0.57,384,0.3,0.0,256,81%,46%
+tuning,minilm,MMR + filter,0.33,0.8,0.73,1.0,384,0.3,0.0,256,81%,46%
+tuning,minilm,top-k,0.23,0.6,0.43,0.6,384,0.3,0.0,256,81%,46%
+tuning,minilm,top-k + filter,0.43,0.8,0.75,1.0,384,0.3,0.0,256,81%,46%
+tuning,qwen3,MMR,0.33,0.9,0.83,0.77,1024,26.4,0.0,3072,0%,0%
+tuning,qwen3,MMR + filter,0.5,0.9,0.9,1.0,1024,26.4,0.0,3072,0%,0%
+tuning,qwen3,top-k,0.43,0.8,0.75,0.7,1024,26.4,0.0,3072,0%,0%
+tuning,qwen3,top-k + filter,0.57,1.0,0.95,1.0,1024,26.4,0.0,3072,0%,0%

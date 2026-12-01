@@ -1,0 +1,33 @@
+# python 3.14 on a mac (apple silicon, mps); everything runs locally, no paid apis
+
+# nb01 data ingestion -> pdf layout, page counts, token counts, parquet
+docling
+pymupdf
+tiktoken
+pyarrow
+pandas
+numpy
+matplotlib
+
+# nb02 embeddings + vector store -> qwen3-embedding-0.6b, chromadb
+sentence-transformers
+transformers>=4.51
+chromadb
+
+# nb03-06 llm client -> lm studio's openai-compatible server on localhost:1234
+openai
+requests
+
+# nb03b + nb05b langchain comparisons (versions used on nov 26-30, 2026)
+langchain-core==1.8.5
+langchain-openai==1.8.5
+langchain-huggingface
+langchain-chroma
+langchain==1.5.2
+langgraph==1.2.24
+
+# nb06 evaluation -> experiment tracking
+mlflow
+
+# notebooks
+jupyter

@@ -1,0 +1,175 @@
+variant,split,id,hit_at_3,mrr_at_3,precision_at_3,fell_back
+nb02: question + regex filter,tuning,q01,1,1.0,0.6666666666666666,False
+question + llm filter,tuning,q01,1,1.0,0.6666666666666666,False
+rewrite + regex filter,tuning,q01,1,1.0,1.0,False
+rewrite + llm filter,tuning,q01,1,1.0,1.0,False
+rewrite + llm filter + section,tuning,q01,1,1.0,1.0,False
+nb02: question + regex filter,tuning,q02,1,1.0,0.6666666666666666,False
+question + llm filter,tuning,q02,1,1.0,0.6666666666666666,False
+rewrite + regex filter,tuning,q02,1,1.0,0.6666666666666666,False
+rewrite + llm filter,tuning,q02,1,1.0,0.6666666666666666,False
+rewrite + llm filter + section,tuning,q02,1,1.0,0.6666666666666666,False
+nb02: question + regex filter,tuning,q03,1,0.5,0.3333333333333333,False
+question + llm filter,tuning,q03,1,0.5,0.3333333333333333,False
+rewrite + regex filter,tuning,q03,1,1.0,0.3333333333333333,False
+rewrite + llm filter,tuning,q03,1,1.0,0.3333333333333333,False
+rewrite + llm filter + section,tuning,q03,1,1.0,0.3333333333333333,False
+nb02: question + regex filter,tuning,q04,1,1.0,0.3333333333333333,False
+question + llm filter,tuning,q04,1,1.0,0.3333333333333333,False
+rewrite + regex filter,tuning,q04,1,1.0,0.3333333333333333,False
+rewrite + llm filter,tuning,q04,1,1.0,0.3333333333333333,False
+rewrite + llm filter + section,tuning,q04,1,1.0,1.0,False
+nb02: question + regex filter,tuning,q05,1,1.0,0.3333333333333333,False
+question + llm filter,tuning,q05,1,1.0,0.3333333333333333,False
+rewrite + regex filter,tuning,q05,1,1.0,0.3333333333333333,False
+rewrite + llm filter,tuning,q05,1,1.0,0.3333333333333333,False
+rewrite + llm filter + section,tuning,q05,1,1.0,0.3333333333333333,False
+nb02: question + regex filter,tuning,q06,1,1.0,1.0,False
+question + llm filter,tuning,q06,1,1.0,1.0,False
+rewrite + regex filter,tuning,q06,1,1.0,0.6666666666666666,False
+rewrite + llm filter,tuning,q06,1,1.0,0.6666666666666666,False
+rewrite + llm filter + section,tuning,q06,1,1.0,0.6666666666666666,False
+nb02: question + regex filter,tuning,q07,1,1.0,0.6666666666666666,False
+question + llm filter,tuning,q07,1,1.0,0.6666666666666666,False
+rewrite + regex filter,tuning,q07,1,1.0,0.6666666666666666,False
+rewrite + llm filter,tuning,q07,1,1.0,0.6666666666666666,False
+rewrite + llm filter + section,tuning,q07,1,1.0,0.6666666666666666,False
+nb02: question + regex filter,tuning,q08,1,1.0,0.3333333333333333,False
+question + llm filter,tuning,q08,1,1.0,0.3333333333333333,False
+rewrite + regex filter,tuning,q08,1,1.0,0.3333333333333333,False
+rewrite + llm filter,tuning,q08,1,1.0,0.3333333333333333,False
+rewrite + llm filter + section,tuning,q08,1,1.0,0.3333333333333333,False
+nb02: question + regex filter,tuning,q09,1,1.0,1.0,False
+question + llm filter,tuning,q09,1,1.0,1.0,False
+rewrite + regex filter,tuning,q09,1,1.0,1.0,False
+rewrite + llm filter,tuning,q09,1,1.0,1.0,False
+rewrite + llm filter + section,tuning,q09,1,1.0,1.0,False
+nb02: question + regex filter,tuning,q10,1,1.0,0.3333333333333333,False
+question + llm filter,tuning,q10,1,1.0,0.3333333333333333,False
+rewrite + regex filter,tuning,q10,1,1.0,0.3333333333333333,False
+rewrite + llm filter,tuning,q10,1,1.0,0.3333333333333333,False
+rewrite + llm filter + section,tuning,q10,1,1.0,0.3333333333333333,False
+nb02: question + regex filter,holdout,h11,1,1.0,1.0,False
+question + llm filter,holdout,h11,1,1.0,1.0,False
+rewrite + regex filter,holdout,h11,1,1.0,1.0,False
+rewrite + llm filter,holdout,h11,1,1.0,1.0,False
+rewrite + llm filter + section,holdout,h11,1,1.0,1.0,False
+nb02: question + regex filter,holdout,h12,1,1.0,1.0,False
+question + llm filter,holdout,h12,1,1.0,1.0,False
+rewrite + regex filter,holdout,h12,1,1.0,1.0,False
+rewrite + llm filter,holdout,h12,1,1.0,1.0,False
+rewrite + llm filter + section,holdout,h12,1,1.0,1.0,False
+nb02: question + regex filter,holdout,h13,1,0.5,0.6666666666666666,False
+question + llm filter,holdout,h13,1,1.0,1.0,False
+rewrite + regex filter,holdout,h13,1,1.0,0.6666666666666666,False
+rewrite + llm filter,holdout,h13,1,1.0,1.0,False
+rewrite + llm filter + section,holdout,h13,1,1.0,1.0,False
+nb02: question + regex filter,holdout,h14,0,0.0,0.0,False
+question + llm filter,holdout,h14,0,0.0,0.0,False
+rewrite + regex filter,holdout,h14,1,1.0,0.3333333333333333,False
+rewrite + llm filter,holdout,h14,0,0.0,0.0,False
+rewrite + llm filter + section,holdout,h14,0,0.0,0.0,False
+nb02: question + regex filter,holdout,h15,1,1.0,1.0,False
+question + llm filter,holdout,h15,1,1.0,1.0,False
+rewrite + regex filter,holdout,h15,1,1.0,1.0,False
+rewrite + llm filter,holdout,h15,1,1.0,1.0,False
+rewrite + llm filter + section,holdout,h15,1,1.0,1.0,False
+nb02: question + regex filter,holdout,h16,1,1.0,0.6666666666666666,False
+question + llm filter,holdout,h16,1,1.0,0.6666666666666666,False
+rewrite + regex filter,holdout,h16,1,0.5,0.6666666666666666,False
+rewrite + llm filter,holdout,h16,1,0.5,0.6666666666666666,False
+rewrite + llm filter + section,holdout,h16,1,0.5,0.6666666666666666,False
+nb02: question + regex filter,holdout,h17,1,1.0,0.3333333333333333,False
+question + llm filter,holdout,h17,1,1.0,0.3333333333333333,False
+rewrite + regex filter,holdout,h17,1,1.0,0.3333333333333333,False
+rewrite + llm filter,holdout,h17,1,1.0,0.3333333333333333,False
+rewrite + llm filter + section,holdout,h17,1,1.0,0.3333333333333333,False
+nb02: question + regex filter,holdout,h18,1,1.0,1.0,False
+question + llm filter,holdout,h18,1,1.0,1.0,False
+rewrite + regex filter,holdout,h18,1,1.0,0.6666666666666666,False
+rewrite + llm filter,holdout,h18,1,1.0,0.6666666666666666,False
+rewrite + llm filter + section,holdout,h18,1,1.0,0.6666666666666666,False
+nb02: question + regex filter,holdout,h19,1,0.5,0.3333333333333333,False
+question + llm filter,holdout,h19,1,0.5,0.3333333333333333,False
+rewrite + regex filter,holdout,h19,1,0.3333333333333333,0.3333333333333333,False
+rewrite + llm filter,holdout,h19,1,0.3333333333333333,0.3333333333333333,False
+rewrite + llm filter + section,holdout,h19,1,0.3333333333333333,0.3333333333333333,False
+nb02: question + regex filter,holdout,h20,1,1.0,0.3333333333333333,False
+question + llm filter,holdout,h20,1,1.0,0.3333333333333333,False
+rewrite + regex filter,holdout,h20,1,1.0,0.3333333333333333,False
+rewrite + llm filter,holdout,h20,1,1.0,0.3333333333333333,False
+rewrite + llm filter + section,holdout,h20,1,1.0,0.3333333333333333,False
+nb02: question + regex filter,holdout,h21,1,1.0,0.3333333333333333,False
+question + llm filter,holdout,h21,1,1.0,0.3333333333333333,False
+rewrite + regex filter,holdout,h21,1,1.0,0.3333333333333333,False
+rewrite + llm filter,holdout,h21,1,1.0,0.3333333333333333,False
+rewrite + llm filter + section,holdout,h21,1,1.0,0.3333333333333333,False
+nb02: question + regex filter,holdout,h22,1,1.0,0.3333333333333333,False
+question + llm filter,holdout,h22,1,1.0,0.3333333333333333,False
+rewrite + regex filter,holdout,h22,1,1.0,0.3333333333333333,False
+rewrite + llm filter,holdout,h22,1,1.0,0.3333333333333333,False
+rewrite + llm filter + section,holdout,h22,1,1.0,1.0,False
+nb02: question + regex filter,holdout,h23,1,1.0,0.6666666666666666,False
+question + llm filter,holdout,h23,1,1.0,0.6666666666666666,False
+rewrite + regex filter,holdout,h23,1,1.0,0.6666666666666666,False
+rewrite + llm filter,holdout,h23,1,1.0,0.6666666666666666,False
+rewrite + llm filter + section,holdout,h23,1,1.0,0.6666666666666666,False
+nb02: question + regex filter,holdout,h24,1,1.0,0.6666666666666666,False
+question + llm filter,holdout,h24,1,1.0,0.6666666666666666,False
+rewrite + regex filter,holdout,h24,1,1.0,0.6666666666666666,False
+rewrite + llm filter,holdout,h24,1,1.0,0.6666666666666666,False
+rewrite + llm filter + section,holdout,h24,1,1.0,0.3333333333333333,False
+nb02: question + regex filter,holdout,h25,1,1.0,1.0,False
+question + llm filter,holdout,h25,1,1.0,1.0,False
+rewrite + regex filter,holdout,h25,1,1.0,1.0,False
+rewrite + llm filter,holdout,h25,1,1.0,1.0,False
+rewrite + llm filter + section,holdout,h25,1,1.0,1.0,False
+nb02: question + regex filter,holdout,h26,1,1.0,0.6666666666666666,False
+question + llm filter,holdout,h26,1,1.0,0.6666666666666666,False
+rewrite + regex filter,holdout,h26,0,0.0,0.0,False
+rewrite + llm filter,holdout,h26,0,0.0,0.0,False
+rewrite + llm filter + section,holdout,h26,0,0.0,0.0,False
+nb02: question + regex filter,holdout,h27,1,1.0,1.0,False
+question + llm filter,holdout,h27,1,1.0,1.0,False
+rewrite + regex filter,holdout,h27,1,1.0,0.3333333333333333,False
+rewrite + llm filter,holdout,h27,1,1.0,0.3333333333333333,False
+rewrite + llm filter + section,holdout,h27,1,1.0,0.3333333333333333,False
+nb02: question + regex filter,holdout,h28,1,1.0,0.3333333333333333,False
+question + llm filter,holdout,h28,1,1.0,0.3333333333333333,False
+rewrite + regex filter,holdout,h28,1,1.0,0.3333333333333333,False
+rewrite + llm filter,holdout,h28,1,1.0,0.3333333333333333,False
+rewrite + llm filter + section,holdout,h28,1,1.0,0.3333333333333333,False
+nb02: question + regex filter,holdout,h29,1,1.0,0.6666666666666666,False
+question + llm filter,holdout,h29,1,1.0,0.6666666666666666,False
+rewrite + regex filter,holdout,h29,1,0.5,0.3333333333333333,False
+rewrite + llm filter,holdout,h29,1,0.5,0.3333333333333333,False
+rewrite + llm filter + section,holdout,h29,1,0.5,0.3333333333333333,False
+question + hybrid filter,tuning,q01,1,1.0,0.6666666666666666,False
+question + hybrid filter,tuning,q02,1,1.0,0.6666666666666666,False
+question + hybrid filter,tuning,q03,1,0.5,0.3333333333333333,False
+question + hybrid filter,tuning,q04,1,1.0,0.3333333333333333,False
+question + hybrid filter,tuning,q05,1,1.0,0.3333333333333333,False
+question + hybrid filter,tuning,q06,1,1.0,1.0,False
+question + hybrid filter,tuning,q07,1,1.0,0.6666666666666666,False
+question + hybrid filter,tuning,q08,1,1.0,0.3333333333333333,False
+question + hybrid filter,tuning,q09,1,1.0,1.0,False
+question + hybrid filter,tuning,q10,1,1.0,0.3333333333333333,False
+question + hybrid filter,holdout,h11,1,1.0,1.0,False
+question + hybrid filter,holdout,h12,1,1.0,1.0,False
+question + hybrid filter,holdout,h13,1,1.0,1.0,False
+question + hybrid filter,holdout,h14,1,1.0,1.0,False
+question + hybrid filter,holdout,h15,1,1.0,1.0,False
+question + hybrid filter,holdout,h16,1,1.0,0.6666666666666666,False
+question + hybrid filter,holdout,h17,1,1.0,0.3333333333333333,False
+question + hybrid filter,holdout,h18,1,1.0,1.0,False
+question + hybrid filter,holdout,h19,1,0.5,0.3333333333333333,False
+question + hybrid filter,holdout,h20,1,1.0,0.3333333333333333,False
+question + hybrid filter,holdout,h21,1,1.0,0.3333333333333333,False
+question + hybrid filter,holdout,h22,1,1.0,0.3333333333333333,False
+question + hybrid filter,holdout,h23,1,1.0,0.6666666666666666,False
+question + hybrid filter,holdout,h24,1,1.0,0.6666666666666666,False
+question + hybrid filter,holdout,h25,1,1.0,1.0,False
+question + hybrid filter,holdout,h26,1,1.0,0.6666666666666666,False
+question + hybrid filter,holdout,h27,1,1.0,1.0,False
+question + hybrid filter,holdout,h28,1,1.0,0.3333333333333333,False
+question + hybrid filter,holdout,h29,1,1.0,0.6666666666666666,False

@@ -1,0 +1,17 @@
+group,questions,answers_correct,citations_correct,by
+holdout,20,0.9,1.0,split
+tuning,10,0.8,0.9,split
+broad,13,0.77,1.0,kind
+specific,17,0.94,0.94,kind
+capital,4,1.0,1.0,topic
+climate,2,1.0,1.0,topic
+credit,2,1.0,1.0,topic
+dividends,1,1.0,1.0,topic
+earnings,2,1.0,1.0,topic
+liquidity,3,1.0,1.0,topic
+market,3,0.67,1.0,topic
+operational,2,1.0,1.0,topic
+ratings,2,1.0,0.5,topic
+regulatory,3,1.0,1.0,topic
+top risks,5,0.4,1.0,topic
+unanswerable,1,1.0,1.0,topic

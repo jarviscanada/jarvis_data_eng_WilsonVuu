@@ -1,0 +1,1201 @@
+rank,chunk_id,similarity,bank,fiscal_year,document_type,section,risk_category,page_start,heading,query_id,split,answerable,model,strategy,query_bank,query_years,auto_relevant
+1,RBC_AR_2025_c0218,0.775,RBC,2025,Annual Report,MD&A,capital,137,Tier 1 capital and Tier 1 capital ratio,q01,tuning,True,minilm,top-k,RBC,2025,0
+2,RBC_AIF_2025_c0042,0.771,RBC,2025,Annual Information Form,Other,,34,APPENDIX B - EXPLANATION OF RATINGS AND OUTLOOK,q01,tuning,True,minilm,top-k,RBC,2025,0
+3,RBC_AR_2025_c0394,0.77,RBC,2025,Annual Report,Notes,,222,Maturity schedule,q01,tuning,True,minilm,top-k,RBC,2025,0
+4,RBC_AR_2025_c0377,0.769,RBC,2025,Annual Report,Notes,market,215,Discount rates,q01,tuning,True,minilm,top-k,RBC,2025,0
+5,RBC_AR_2024_c0230,0.765,RBC,2024,Annual Report,MD&A,capital,139,Tier 1 capital and Tier 1 capital ratio,q01,tuning,True,minilm,top-k,RBC,2025,0
+1,TD_AR_2025_c0225,0.782,TD,2025,Annual Report,Risk Management,liquidity,119,LIQUIDITY COVERAGE RATIO,q02,tuning,True,minilm,top-k,TD,2025,1
+2,TD_AR_2024_c0223,0.74,TD,2024,Annual Report,Risk Management,liquidity,120,LIQUIDITY COVERAGE RATIO,q02,tuning,True,minilm,top-k,TD,2025,0
+3,CIBC_AR_2025_c0017,0.734,CIBC,2025,Annual Report,MD&A,liquidity,16,2. Liquidity coverage ratio (LCR),q02,tuning,True,minilm,top-k,TD,2025,0
+4,TD_AR_2025_c0224,0.73,TD,2025,Annual Report,Risk Management,liquidity,118,LIQUIDITY COVERAGE RATIO,q02,tuning,True,minilm,top-k,TD,2025,1
+5,CIBC_AR_2024_c0022,0.728,CIBC,2024,Annual Report,MD&A,liquidity,19,2. Liquidity coverage ratio (LCR),q02,tuning,True,minilm,top-k,TD,2025,0
+1,BMO_AR_2025_c0219,0.83,BMO,2025,Annual Report,Financial Statements,credit,128,(i) Assessment of the Allowance for Credit Losses for Loans,q03,tuning,True,minilm,top-k,BMO,2024,0
+2,BMO_AR_2024_c0074,0.825,BMO,2024,Annual Report,MD&A,credit,58,Provision for Credit Losses,q03,tuning,True,minilm,top-k,BMO,2024,0
+3,BMO_AR_2025_c0069,0.805,BMO,2025,Annual Report,MD&A,credit,57,Provision for Credit Losses,q03,tuning,True,minilm,top-k,BMO,2024,1
+4,BMO_AR_2024_c0018,0.792,BMO,2024,Annual Report,MD&A,,22,Financial Highlights,q03,tuning,True,minilm,top-k,BMO,2024,1
+5,BMO_AR_2024_c0079,0.787,BMO,2024,Annual Report,MD&A,,59,Securities Borrowed or Purchased Under Resale Agreements,q03,tuning,True,minilm,top-k,BMO,2024,0
+1,BNS_AR_2024_c0243,0.82,BNS,2024,Annual Report,MD&A,climate,118,OSFI Guideline B-15: Climate Risk Management,q04,tuning,True,minilm,top-k,BNS,2025,0
+2,BNS_AR_2025_c0154,0.795,BNS,2025,Annual Report,Risk Management,climate,88,Climate Change,q04,tuning,True,minilm,top-k,BNS,2025,1
+3,BNS_AIF_2024_c0009,0.792,BNS,2024,Annual Information Form,Legal & Regulatory,climate,10,"Environmental, Social and Governance Strategies",q04,tuning,True,minilm,top-k,BNS,2025,0
+4,BNS_AR_2024_c0151,0.772,BNS,2024,Annual Report,Risk Management,climate,82,Impacts from Climate Change Adaptation and Mitigation,q04,tuning,True,minilm,top-k,BNS,2025,0
+5,BNS_AR_2024_c0008,0.765,BNS,2024,Annual Report,Front Matter,,15,SOCIAL,q04,tuning,True,minilm,top-k,BNS,2025,0
+1,CIBC_AR_2025_c0143,0.737,CIBC,2025,Annual Report,Risk Management,,79,Trading activities,q05,tuning,True,minilm,top-k,CIBC,2024,0
+2,CIBC_AR_2024_c0156,0.736,CIBC,2024,Annual Report,Risk Management,,85,Trading activities,q05,tuning,True,minilm,top-k,CIBC,2024,0
+3,CIBC_AR_2025_c0247,0.724,CIBC,2025,Annual Report,Other,market,113,Value-at-Risk (VaR),q05,tuning,True,minilm,top-k,CIBC,2024,0
+4,CIBC_AR_2025_c0294,0.719,CIBC,2025,Annual Report,Notes,,140,Fair value of financial instruments,q05,tuning,True,minilm,top-k,CIBC,2024,0
+5,CIBC_AR_2024_c0263,0.717,CIBC,2024,Annual Report,Other,market,119,Value-at-Risk (VaR),q05,tuning,True,minilm,top-k,CIBC,2024,0
+1,TD_AR_2024_c0016,0.793,TD,2024,Annual Report,MD&A,regulatory,23,SIGNIFICANT EVENTS,q06,tuning,True,minilm,top-k,TD,2024,1
+2,TD_AR_2025_c0020,0.76,TD,2025,Annual Report,MD&A,regulatory,24,UPDATE ON THE REMEDIATION OF THE U.S. BANK SECRECY ACT/ANTI-MONEY LAUNDERING PROGRAM AND ENTERPRISE AML PROGRAM,q06,tuning,True,minilm,top-k,TD,2024,0
+3,TD_AR_2024_c0138,0.726,TD,2024,Annual Report,Risk Management,regulatory,86,Global Resolution of the Investigations into the Bank's U.S. BSA/AML Program,q06,tuning,True,minilm,top-k,TD,2024,1
+4,TD_AR_2024_c0478,0.719,TD,2024,Annual Report,Notes,regulatory,229,(c) LEGAL AND REGULATORY MATTERS,q06,tuning,True,minilm,top-k,TD,2024,0
+5,TD_AR_2024_c0139,0.715,TD,2024,Annual Report,Risk Management,regulatory,86,Global Resolution of the Investigations into the Bank's U.S. BSA/AML Program,q06,tuning,True,minilm,top-k,TD,2024,1
+1,RBC_AR_2025_c0160,0.744,RBC,2025,Annual Report,Risk Management,,109,Overview of other risks,q07,tuning,True,minilm,top-k,RBC,2024,0
+2,RBC_AIF_2024_c0014,0.744,RBC,2024,Annual Information Form,Risk Factors,,14,Risk Factors,q07,tuning,True,minilm,top-k,RBC,2024,0
+3,RBC_AR_2024_c0167,0.743,RBC,2024,Annual Report,Risk Management,,108,Overview of other risks,q07,tuning,True,minilm,top-k,RBC,2024,0
+4,RBC_AIF_2025_c0014,0.738,RBC,2025,Annual Information Form,Risk Factors,,14,Risk Factors,q07,tuning,True,minilm,top-k,RBC,2024,0
+5,RBC_AIF_2025_c0015,0.73,RBC,2025,Annual Information Form,Risk Factors,climate,14,Environmental and Social Policies,q07,tuning,True,minilm,top-k,RBC,2024,0
+1,BMO_AR_2024_c0163,0.786,BMO,2024,Annual Report,Risk Management,regulatory,97,Regulatory Developments,q08,tuning,True,minilm,top-k,BMO,2025,0
+2,BMO_AIF_2025_c0044,0.784,BMO,2025,Annual Information Form,Governance,,24,"(b) Moody's Investors Service (""Moody's"")",q08,tuning,True,minilm,top-k,BMO,2025,1
+3,BMO_AR_2025_c0219,0.743,BMO,2025,Annual Report,Financial Statements,credit,128,(i) Assessment of the Allowance for Credit Losses for Loans,q08,tuning,True,minilm,top-k,BMO,2025,0
+4,BMO_AIF_2025_c0000,0.732,BMO,2025,Annual Information Form,Front Matter,,1,BANK OF MONTREAL,q08,tuning,True,minilm,top-k,BMO,2025,0
+5,BMO_AR_2024_c0219,0.725,BMO,2024,Annual Report,MD&A,,121,TABLE 65,q08,tuning,True,minilm,top-k,BMO,2025,0
+1,CIBC_AIF_2025_c0003,0.828,CIBC,2025,Annual Information Form,Risk Factors,,5,Risk Factors,q09,tuning,True,minilm,top-k,CIBC,2025,0
+2,CIBC_AR_2025_c0168,0.825,CIBC,2025,Annual Report,Risk Management,regulatory,91,Anti-money laundering/anti-terrorist financing,q09,tuning,True,minilm,top-k,CIBC,2025,0
+3,CIBC_AR_2025_c0243,0.817,CIBC,2025,Annual Report,Other,strategic,113,Strategic risk,q09,tuning,True,minilm,top-k,CIBC,2025,0
+4,CIBC_AR_2024_c0181,0.81,CIBC,2024,Annual Report,Risk Management,regulatory,97,Anti-money laundering/anti-terrorist financing,q09,tuning,True,minilm,top-k,CIBC,2025,0
+5,CIBC_AR_2024_c0257,0.809,CIBC,2024,Annual Report,Other,strategic,119,Strategic risk,q09,tuning,True,minilm,top-k,CIBC,2025,0
+1,BNS_AR_2024_c0176,0.797,BNS,2024,Annual Report,Risk Management,market,94,Market Risk,q10,tuning,True,minilm,top-k,BNS,2024,1
+2,BNS_AR_2025_c0180,0.787,BNS,2025,Annual Report,Risk Management,market,99,Market Risk,q10,tuning,True,minilm,top-k,BNS,2024,0
+3,BNS_AIF_2024_c0023,0.767,BNS,2024,Annual Information Form,Capital Structure,,17,Prior Sales,q10,tuning,True,minilm,top-k,BNS,2024,0
+4,BNS_AIF_2024_c0010,0.765,BNS,2024,Annual Information Form,Risk Factors,,10,Risk Factors,q10,tuning,True,minilm,top-k,BNS,2024,0
+5,BNS_AR_2024_c0183,0.764,BNS,2024,Annual Report,Risk Management,market,96,T50 Structural interest sensitivity,q10,tuning,True,minilm,top-k,BNS,2024,0
+1,RBC_AR_2025_c0160,0.884,RBC,2025,Annual Report,Risk Management,,109,Overview of other risks,h11,holdout,True,minilm,top-k,RBC,2025,0
+2,RBC_AR_2024_c0167,0.878,RBC,2024,Annual Report,Risk Management,,108,Overview of other risks,h11,holdout,True,minilm,top-k,RBC,2025,0
+3,RBC_AIF_2025_c0014,0.867,RBC,2025,Annual Information Form,Risk Factors,,14,Risk Factors,h11,holdout,True,minilm,top-k,RBC,2025,0
+4,RBC_AIF_2024_c0014,0.861,RBC,2024,Annual Information Form,Risk Factors,,14,Risk Factors,h11,holdout,True,minilm,top-k,RBC,2025,0
+5,RBC_AR_2025_c0019,0.848,RBC,2025,Annual Report,MD&A,regulatory,27,Regulatory environment,h11,holdout,True,minilm,top-k,RBC,2025,0
+1,TD_AIF_2025_c0003,0.82,TD,2025,Annual Information Form,Risk Factors,,5,Risk Factors,h12,holdout,True,minilm,top-k,TD,2024,0
+2,TD_AIF_2024_c0007,0.814,TD,2024,Annual Information Form,Risk Factors,,6,Risk Factors,h12,holdout,True,minilm,top-k,TD,2024,0
+3,TD_AR_2025_c0129,0.779,TD,2025,Annual Report,Risk Management,,84,TOP AND EMERGING RISKS,h12,holdout,True,minilm,top-k,TD,2024,0
+4,TD_AR_2025_c0183,0.778,TD,2025,Annual Report,Risk Management,credit,102,Retail Exposures,h12,holdout,True,minilm,top-k,TD,2024,0
+5,TD_AR_2024_c0134,0.774,TD,2024,Annual Report,Risk Management,,86,TOP AND EMERGING RISKS,h12,holdout,True,minilm,top-k,TD,2024,1
+1,BMO_AIF_2025_c0012,0.798,BMO,2025,Annual Information Form,Risk Factors,,7,Risk Factors,h13,holdout,True,minilm,top-k,BMO,2025,0
+2,BMO_AR_2025_c0190,0.797,BMO,2025,Annual Report,MD&A,regulatory,113,Other Regulatory Developments,h13,holdout,True,minilm,top-k,BMO,2025,0
+3,BMO_AIF_2024_c0008,0.793,BMO,2024,Annual Information Form,Risk Factors,,7,Risk Factors,h13,holdout,True,minilm,top-k,BMO,2025,0
+4,BMO_AR_2024_c0206,0.786,BMO,2024,Annual Report,MD&A,regulatory,116,Other Regulatory Developments,h13,holdout,True,minilm,top-k,BMO,2025,0
+5,BMO_AIF_2025_c0037,0.76,BMO,2025,Annual Information Form,Governance,,20,1.6 Financial Risk Management,h13,holdout,True,minilm,top-k,BMO,2025,0
+1,BNS_AR_2025_c0246,0.805,BNS,2025,Annual Report,MD&A,regulatory,122,Regulatory Developments,h14,holdout,True,minilm,top-k,BNS,2024,0
+2,BNS_AR_2024_c0136,0.802,BNS,2024,Annual Report,Capital Management,,73,Other,h14,holdout,True,minilm,top-k,BNS,2024,0
+3,BNS_AR_2024_c0241,0.797,BNS,2024,Annual Report,MD&A,regulatory,118,Regulatory Developments,h14,holdout,True,minilm,top-k,BNS,2024,0
+4,BNS_AIF_2024_c0009,0.794,BNS,2024,Annual Information Form,Legal & Regulatory,climate,10,"Environmental, Social and Governance Strategies",h14,holdout,True,minilm,top-k,BNS,2024,0
+5,BNS_AR_2024_c0000,0.762,BNS,2024,Annual Report,Front Matter,,1,"SCOTIABANK'S VISION IS TO BE OUR CLIENTS' MOST TRUSTED FINANCIAL PARTNER AND DELIVER SUSTAINABLE, PROFITABLE GROWTH",h14,holdout,True,minilm,top-k,BNS,2024,0
+1,TD_AR_2025_c0017,0.764,TD,2025,Annual Report,MD&A,,23,Fiscal Year 2026 Targets 1,h15,holdout,True,minilm,top-k,TD,2025,0
+2,TD_AR_2025_c0018,0.763,TD,2025,Annual Report,MD&A,,23,Medium-Term (Fiscal Year 2029) Targets 1,h15,holdout,True,minilm,top-k,TD,2025,0
+3,TD_AR_2024_c0403,0.742,TD,2024,Annual Report,Notes,,205,Interest Rate Benchmark Reform,h15,holdout,True,minilm,top-k,TD,2025,0
+4,TD_AR_2025_c0504,0.725,TD,2025,Annual Report,Notes,capital,241,Condensed Consolidated Statement of Income - Reported 1,h15,holdout,True,minilm,top-k,TD,2025,0
+5,TD_AR_2025_c0408,0.718,TD,2025,Annual Report,Notes,,207,Summarized Financial Information,h15,holdout,True,minilm,top-k,TD,2025,0
+1,BNS_AIF_2025_c0002,0.84,BNS,2025,Annual Information Form,Business,,5,GENERAL DEVELOPMENT OF THE BANK'S BUSINESS,h16,holdout,True,minilm,top-k,BNS,2025,0
+2,BNS_AIF_2024_c0002,0.815,BNS,2024,Annual Information Form,Business,,4,GENERAL DEVELOPMENT OF THE BANK'S BUSINESS,h16,holdout,True,minilm,top-k,BNS,2025,0
+3,BNS_AR_2024_c0060,0.809,BNS,2024,Annual Report,MD&A,,40,T20 TEB Gross-up,h16,holdout,True,minilm,top-k,BNS,2025,0
+4,BNS_AR_2025_c0280,0.801,BNS,2025,Annual Report,MD&A,,133,T84 Condensed Consolidated Statement of Income,h16,holdout,True,minilm,top-k,BNS,2025,1
+5,BNS_AR_2024_c0460,0.797,BNS,2024,Annual Report,Notes,,218,"For the year ended October 31, 2023",h16,holdout,True,minilm,top-k,BNS,2025,0
+1,CIBC_AIF_2025_c0005,0.77,CIBC,2025,Annual Information Form,Business,,6,4. Balance Sheet Strength,h17,holdout,True,minilm,top-k,CIBC,2025,1
+2,CIBC_AR_2025_c0001,0.731,CIBC,2025,Annual Report,Front Matter,,4,Financial highlights,h17,holdout,True,minilm,top-k,CIBC,2025,0
+3,CIBC_AR_2025_c0031,0.725,CIBC,2025,Annual Report,MD&A,,22,Fourth quarter review,h17,holdout,True,minilm,top-k,CIBC,2025,0
+4,CIBC_AR_2025_c0294,0.721,CIBC,2025,Annual Report,Notes,,140,Fair value of financial instruments,h17,holdout,True,minilm,top-k,CIBC,2025,0
+5,CIBC_AR_2025_c0064,0.719,CIBC,2025,Annual Report,MD&A,,41,Financial overview,h17,holdout,True,minilm,top-k,CIBC,2025,0
+1,BMO_AIF_2025_c0000,0.79,BMO,2025,Annual Information Form,Front Matter,,1,BANK OF MONTREAL,h18,holdout,True,minilm,top-k,BMO,2025,0
+2,BMO_AIF_2024_c0000,0.774,BMO,2024,Annual Information Form,Front Matter,,1,BANK OF MONTREAL,h18,holdout,True,minilm,top-k,BMO,2025,0
+3,BMO_AR_2024_c0219,0.764,BMO,2024,Annual Report,MD&A,,121,TABLE 65,h18,holdout,True,minilm,top-k,BMO,2025,0
+4,BMO_AIF_2025_c0012,0.745,BMO,2025,Annual Information Form,Risk Factors,,7,Risk Factors,h18,holdout,True,minilm,top-k,BMO,2025,0
+5,BMO_AIF_2024_c0008,0.74,BMO,2024,Annual Information Form,Risk Factors,,7,Risk Factors,h18,holdout,True,minilm,top-k,BMO,2025,0
+1,TD_AR_2025_c0364,0.845,TD,2025,Annual Report,Notes,credit,189,(d) ALLOWANCE FOR CREDIT LOSSES,h19,holdout,True,minilm,top-k,TD,2024,0
+2,TD_AR_2024_c0365,0.843,TD,2024,Annual Report,Notes,credit,190,(d) ALLOWANCE FOR CREDIT LOSSES,h19,holdout,True,minilm,top-k,TD,2024,0
+3,TD_AR_2025_c0104,0.799,TD,2025,Annual Report,MD&A,credit,70,ALLOWANCE FOR CREDIT LOSSES,h19,holdout,True,minilm,top-k,TD,2024,0
+4,TD_AR_2024_c0110,0.797,TD,2024,Annual Report,MD&A,credit,73,ALLOWANCE FOR CREDIT LOSSES,h19,holdout,True,minilm,top-k,TD,2024,0
+5,TD_AR_2025_c0352,0.789,TD,2025,Annual Report,Notes,,185,(d) DEBT SECURITIES NET REALIZED GAINS (LOSSES),h19,holdout,True,minilm,top-k,TD,2024,0
+1,TD_AR_2024_c0437,0.77,TD,2024,Annual Report,Notes,,216,DIVIDENDS,h20,holdout,True,minilm,top-k,TD,2025,0
+2,TD_AR_2025_c0349,0.709,TD,2025,Annual Report,Notes,,185,(c) EQUITY SECURITIES DESIGNATED AT FAIR VALUE THROUGH OTHER COMPREHENSIVE INCOME,h20,holdout,True,minilm,top-k,TD,2025,0
+3,TD_AR_2025_c0350,0.702,TD,2025,Annual Report,Notes,,185,Equity Securities Designated at Fair Value Through Other Comprehensive Income,h20,holdout,True,minilm,top-k,TD,2025,0
+4,TD_AR_2024_c0350,0.7,TD,2024,Annual Report,Notes,,186,(c) EQUITY SECURITIES DESIGNATED AT FAIR VALUE THROUGH OTHER COMPREHENSIVE INCOME,h20,holdout,True,minilm,top-k,TD,2025,0
+5,TD_AR_2024_c0351,0.697,TD,2024,Annual Report,Notes,,186,Equity Securities Designated at Fair Value Through Other Comprehensive Income,h20,holdout,True,minilm,top-k,TD,2025,0
+1,CIBC_AR_2025_c0051,0.723,CIBC,2025,Annual Report,MD&A,,34,Our focus for 2026,h21,holdout,True,minilm,top-k,CIBC,2024,0
+2,CIBC_AR_2025_c0001,0.718,CIBC,2025,Annual Report,Front Matter,,4,Financial highlights,h21,holdout,True,minilm,top-k,CIBC,2024,0
+3,CIBC_AR_2024_c0031,0.711,CIBC,2024,Annual Report,MD&A,,23,Non-interest income,h21,holdout,True,minilm,top-k,CIBC,2024,0
+4,CIBC_AR_2025_c0197,0.709,CIBC,2025,Annual Report,MD&A,,102,Volume/rate analysis of changes in net interest income,h21,holdout,True,minilm,top-k,CIBC,2024,0
+5,CIBC_AR_2024_c0001,0.708,CIBC,2024,Annual Report,Front Matter,,4,Financial highlights,h21,holdout,True,minilm,top-k,CIBC,2024,0
+1,RBC_AIF_2025_c0015,0.844,RBC,2025,Annual Information Form,Risk Factors,climate,14,Environmental and Social Policies,h22,holdout,True,minilm,top-k,RBC,2025,0
+2,RBC_AIF_2024_c0015,0.799,RBC,2024,Annual Information Form,Risk Factors,climate,14,Environmental and Social Policies,h22,holdout,True,minilm,top-k,RBC,2025,0
+3,RBC_AR_2025_c0160,0.791,RBC,2025,Annual Report,Risk Management,,109,Overview of other risks,h22,holdout,True,minilm,top-k,RBC,2025,0
+4,RBC_AIF_2025_c0014,0.786,RBC,2025,Annual Information Form,Risk Factors,,14,Risk Factors,h22,holdout,True,minilm,top-k,RBC,2025,0
+5,RBC_AR_2024_c0167,0.785,RBC,2024,Annual Report,Risk Management,,108,Overview of other risks,h22,holdout,True,minilm,top-k,RBC,2025,0
+1,BMO_AR_2024_c0103,0.786,BMO,2024,Annual Report,Risk Management,operational,71,Cyber and Information Security Risk,h23,holdout,True,minilm,top-k,BMO,2024,1
+2,BMO_AR_2025_c0169,0.784,BMO,2025,Annual Report,Risk Management,operational,102,Information Security (including Cyber) Risk,h23,holdout,True,minilm,top-k,BMO,2024,0
+3,BMO_AR_2025_c0097,0.772,BMO,2025,Annual Report,Risk Management,operational,70,Cyber and Information Security Risk,h23,holdout,True,minilm,top-k,BMO,2024,0
+4,BMO_AR_2024_c0406,0.736,BMO,2024,Annual Report,Other,operational,210,Personal Information Security,h23,holdout,True,minilm,top-k,BMO,2024,0
+5,BMO_AIF_2025_c0012,0.711,BMO,2025,Annual Information Form,Risk Factors,,7,Risk Factors,h23,holdout,True,minilm,top-k,BMO,2024,0
+1,BNS_AR_2025_c0225,0.825,BNS,2025,Annual Report,Risk Management,regulatory,114,Principal Risks - Non-Financial,h24,holdout,True,minilm,top-k,BNS,2025,1
+2,BNS_AR_2024_c0220,0.821,BNS,2024,Annual Report,Risk Management,regulatory,109,Principal Risks - Non-Financial,h24,holdout,True,minilm,top-k,BNS,2025,0
+3,BNS_AIF_2025_c0044,0.731,BNS,2025,Annual Information Form,Governance,regulatory,32,Anti-Money Laundering (AML),h24,holdout,True,minilm,top-k,BNS,2025,0
+4,BNS_AIF_2024_c0049,0.729,BNS,2024,Annual Information Form,Governance,regulatory,33,Anti-Money Laundering (AML),h24,holdout,True,minilm,top-k,BNS,2025,0
+5,BNS_AR_2025_c0150,0.725,BNS,2025,Annual Report,Risk Management,,85,Escalations,h24,holdout,True,minilm,top-k,BNS,2025,1
+1,CIBC_AR_2025_c0154,0.833,CIBC,2025,Annual Report,Risk Management,,85,Restrictions on the flow of funds,h25,holdout,True,minilm,top-k,CIBC,,0
+2,CIBC_AR_2024_c0167,0.831,CIBC,2024,Annual Report,Risk Management,,91,Restrictions on the flow of funds,h25,holdout,True,minilm,top-k,CIBC,,0
+3,CIBC_AR_2024_c0172,0.825,CIBC,2024,Annual Report,Risk Management,liquidity,94,Funding,h25,holdout,True,minilm,top-k,CIBC,,1
+4,CIBC_AR_2025_c0159,0.821,CIBC,2025,Annual Report,Risk Management,liquidity,88,Funding,h25,holdout,True,minilm,top-k,CIBC,,1
+5,CIBC_AR_2025_c0228,0.811,CIBC,2025,Annual Report,Other,market,111,Market risk,h25,holdout,True,minilm,top-k,CIBC,,0
+1,RBC_AR_2025_c0024,0.742,RBC,2025,Annual Report,MD&A,,29,Adjusted results,h26,holdout,True,minilm,top-k,RBC,2025,0
+2,RBC_AR_2025_c0405,0.737,RBC,2025,Annual Report,Notes,,226,Weighted average assumptions,h26,holdout,True,minilm,top-k,RBC,2025,0
+3,RBC_AR_2024_c0013,0.732,RBC,2024,Annual Report,Front Matter,,20,Total shareholder return (2),h26,holdout,True,minilm,top-k,RBC,2025,0
+4,RBC_AR_2024_c0421,0.731,RBC,2024,Annual Report,Notes,,230,Weighted average assumptions,h26,holdout,True,minilm,top-k,RBC,2025,0
+5,RBC_AIF_2025_c0042,0.726,RBC,2025,Annual Information Form,Other,,34,APPENDIX B - EXPLANATION OF RATINGS AND OUTLOOK,h26,holdout,True,minilm,top-k,RBC,2025,0
+1,TD_AR_2025_c0022,0.744,TD,2025,Annual Report,MD&A,regulatory,25,Update on the Remediation of the U.S. Bank Secrecy Act/ Anti-Money Laundering Program and Enterprise AML Program,h27,holdout,True,minilm,top-k,TD,2025,0
+2,TD_AR_2025_c0134,0.74,TD,2025,Annual Report,Risk Management,regulatory,85,Remediation of the Bank's U.S. BSA/AML Program and Enterprise AML Program,h27,holdout,True,minilm,top-k,TD,2025,1
+3,TD_AR_2024_c0139,0.738,TD,2024,Annual Report,Risk Management,regulatory,86,Global Resolution of the Investigations into the Bank's U.S. BSA/AML Program,h27,holdout,True,minilm,top-k,TD,2025,0
+4,TD_AR_2024_c0068,0.736,TD,2024,Annual Report,MD&A,,51,KEY PRIORITIES FOR 2025,h27,holdout,True,minilm,top-k,TD,2025,0
+5,TD_AR_2025_c0024,0.73,TD,2025,Annual Report,MD&A,regulatory,26,Strengthening of the Bank's Enterprise AML Program,h27,holdout,True,minilm,top-k,TD,2025,1
+1,BMO_AR_2024_c0219,0.806,BMO,2024,Annual Report,MD&A,,121,TABLE 65,h28,holdout,True,minilm,top-k,BMO,2024,0
+2,BMO_AR_2024_c0271,0.793,BMO,2024,Annual Report,Notes,,150,"Interest, Dividend and Fee Income",h28,holdout,True,minilm,top-k,BMO,2024,0
+3,BMO_AIF_2024_c0000,0.792,BMO,2024,Annual Information Form,Front Matter,,1,BANK OF MONTREAL,h28,holdout,True,minilm,top-k,BMO,2024,0
+4,BMO_AR_2025_c0249,0.791,BMO,2025,Annual Report,Notes,,147,"Interest, Dividend and Fee Income",h28,holdout,True,minilm,top-k,BMO,2024,0
+5,BMO_AR_2024_c0068,0.788,BMO,2024,Annual Report,MD&A,,55,Review of Fourth Quarter 2024 Performance,h28,holdout,True,minilm,top-k,BMO,2024,0
+1,RBC_AR_2025_c0218,0.719,RBC,2025,Annual Report,MD&A,capital,137,Tier 1 capital and Tier 1 capital ratio,h29,holdout,True,minilm,top-k,RBC,2024;2025,0
+2,RBC_AIF_2025_c0003,0.713,RBC,2025,Annual Information Form,Business,,6,Three Year History,h29,holdout,True,minilm,top-k,RBC,2024;2025,0
+3,RBC_AR_2025_c0394,0.711,RBC,2025,Annual Report,Notes,,222,Maturity schedule,h29,holdout,True,minilm,top-k,RBC,2024;2025,0
+4,RBC_AR_2024_c0230,0.71,RBC,2024,Annual Report,MD&A,capital,139,Tier 1 capital and Tier 1 capital ratio,h29,holdout,True,minilm,top-k,RBC,2024;2025,0
+5,RBC_AR_2025_c0377,0.71,RBC,2025,Annual Report,Notes,market,215,Discount rates,h29,holdout,True,minilm,top-k,RBC,2024;2025,0
+1,BNS_AR_2025_c0491,0.716,BNS,2025,Annual Report,Financial Statements,credit,230,(iii) Credit quality of retail exposures,h30,holdout,False,minilm,top-k,BNS,2025,0
+2,BNS_AR_2025_c0175,0.714,BNS,2025,Annual Report,Risk Management,,97,"T47 Distribution of residential mortgages by remaining amortization periods, and by geographic areas (1)",h30,holdout,False,minilm,top-k,BNS,2025,0
+3,BNS_AR_2024_c0171,0.71,BNS,2024,Annual Report,Risk Management,,92,"T47 Distribution of residential mortgages by remaining amortization periods, and by geographic areas (1)",h30,holdout,False,minilm,top-k,BNS,2025,0
+4,BNS_AR_2024_c0484,0.708,BNS,2024,Annual Report,Financial Statements,credit,229,(iii) Credit quality of retail exposures,h30,holdout,False,minilm,top-k,BNS,2025,0
+5,BNS_AR_2024_c0172,0.688,BNS,2024,Annual Report,Risk Management,,92,Loan-to-value ratios,h30,holdout,False,minilm,top-k,BNS,2025,0
+1,RBC_AR_2025_c0218,0.775,RBC,2025,Annual Report,MD&A,capital,137,Tier 1 capital and Tier 1 capital ratio,q01,tuning,True,minilm,MMR,RBC,2025,0
+2,RBC_AR_2025_c0394,0.77,RBC,2025,Annual Report,Notes,,222,Maturity schedule,q01,tuning,True,minilm,MMR,RBC,2025,0
+3,RBC_AR_2025_c0001,0.764,RBC,2025,Annual Report,Front Matter,,5,Financial performance metrics,q01,tuning,True,minilm,MMR,RBC,2025,1
+4,RBC_AIF_2025_c0042,0.771,RBC,2025,Annual Information Form,Other,,34,APPENDIX B - EXPLANATION OF RATINGS AND OUTLOOK,q01,tuning,True,minilm,MMR,RBC,2025,0
+5,RBC_AR_2025_c0114,0.721,RBC,2025,Annual Report,Risk Management,market,85,Market risk,q01,tuning,True,minilm,MMR,RBC,2025,0
+1,TD_AR_2025_c0225,0.782,TD,2025,Annual Report,Risk Management,liquidity,119,LIQUIDITY COVERAGE RATIO,q02,tuning,True,minilm,MMR,TD,2025,1
+2,TD_AIF_2025_c0046,0.646,TD,2025,Annual Information Form,Other,,32,"Description of ratings, as disclosed by Moody's Investors Service on its public website",q02,tuning,True,minilm,MMR,TD,2025,0
+3,RBC_AR_2025_c0210,0.705,RBC,2025,Annual Report,MD&A,liquidity,136,Liquidity Coverage Ratio (LCR),q02,tuning,True,minilm,MMR,TD,2025,0
+4,CIBC_AR_2024_c0022,0.728,CIBC,2024,Annual Report,MD&A,liquidity,19,2. Liquidity coverage ratio (LCR),q02,tuning,True,minilm,MMR,TD,2025,0
+5,TD_AR_2025_c0018,0.685,TD,2025,Annual Report,MD&A,,23,Medium-Term (Fiscal Year 2029) Targets 1,q02,tuning,True,minilm,MMR,TD,2025,0
+1,BMO_AR_2025_c0219,0.83,BMO,2025,Annual Report,Financial Statements,credit,128,(i) Assessment of the Allowance for Credit Losses for Loans,q03,tuning,True,minilm,MMR,BMO,2024,0
+2,BMO_AR_2024_c0074,0.825,BMO,2024,Annual Report,MD&A,credit,58,Provision for Credit Losses,q03,tuning,True,minilm,MMR,BMO,2024,0
+3,BMO_AR_2025_c0209,0.786,BMO,2025,Annual Report,MD&A,,122,Changes in Allowance for Credit Losses (1),q03,tuning,True,minilm,MMR,BMO,2024,0
+4,BMO_AR_2024_c0396,0.782,BMO,2024,Annual Report,Notes,credit,206,Inter-Group Allocations,q03,tuning,True,minilm,MMR,BMO,2024,0
+5,BMO_AIF_2024_c0000,0.77,BMO,2024,Annual Information Form,Front Matter,,1,BANK OF MONTREAL,q03,tuning,True,minilm,MMR,BMO,2024,0
+1,BNS_AR_2024_c0243,0.82,BNS,2024,Annual Report,MD&A,climate,118,OSFI Guideline B-15: Climate Risk Management,q04,tuning,True,minilm,MMR,BNS,2025,0
+2,BNS_AR_2025_c0154,0.795,BNS,2025,Annual Report,Risk Management,climate,88,Climate Change,q04,tuning,True,minilm,MMR,BNS,2025,1
+3,BNS_AIF_2024_c0009,0.792,BNS,2024,Annual Information Form,Legal & Regulatory,climate,10,"Environmental, Social and Governance Strategies",q04,tuning,True,minilm,MMR,BNS,2025,0
+4,BNS_AR_2024_c0008,0.765,BNS,2024,Annual Report,Front Matter,,15,SOCIAL,q04,tuning,True,minilm,MMR,BNS,2025,0
+5,BMO_AIF_2025_c0011,0.697,BMO,2025,Annual Information Form,Business,climate,7,Sustainability and Climate Governance,q04,tuning,True,minilm,MMR,BNS,2025,0
+1,CIBC_AR_2025_c0143,0.737,CIBC,2025,Annual Report,Risk Management,,79,Trading activities,q05,tuning,True,minilm,MMR,CIBC,2024,0
+2,CIBC_AR_2025_c0247,0.724,CIBC,2025,Annual Report,Other,market,113,Value-at-Risk (VaR),q05,tuning,True,minilm,MMR,CIBC,2024,0
+3,CIBC_AR_2024_c0433,0.716,CIBC,2024,Annual Report,Notes,capital,194,Legal provisions,q05,tuning,True,minilm,MMR,CIBC,2024,0
+4,CIBC_AR_2025_c0083,0.712,CIBC,2025,Annual Report,Capital Management,capital,50,Capital initiatives,q05,tuning,True,minilm,MMR,CIBC,2024,0
+5,CIBC_AR_2025_c0405,0.708,CIBC,2025,Annual Report,Notes,,184,Restructuring,q05,tuning,True,minilm,MMR,CIBC,2024,0
+1,TD_AR_2024_c0016,0.793,TD,2024,Annual Report,MD&A,regulatory,23,SIGNIFICANT EVENTS,q06,tuning,True,minilm,MMR,TD,2024,1
+2,TD_AR_2025_c0278,0.644,TD,2025,Annual Report,Other,,146,FINANCIAL RESULTS,q06,tuning,True,minilm,MMR,TD,2024,0
+3,TD_AR_2025_c0476,0.707,TD,2025,Annual Report,Notes,,230,(c) LEGAL AND REGULATORY MATTERS,q06,tuning,True,minilm,MMR,TD,2024,0
+4,TD_AR_2024_c0139,0.715,TD,2024,Annual Report,Risk Management,regulatory,86,Global Resolution of the Investigations into the Bank's U.S. BSA/AML Program,q06,tuning,True,minilm,MMR,TD,2024,1
+5,TD_AR_2024_c0403,0.648,TD,2024,Annual Report,Notes,,205,Interest Rate Benchmark Reform,q06,tuning,True,minilm,MMR,TD,2024,0
+1,RBC_AR_2025_c0160,0.744,RBC,2025,Annual Report,Risk Management,,109,Overview of other risks,q07,tuning,True,minilm,MMR,RBC,2024,0
+2,RBC_AR_2024_c0160,0.729,RBC,2024,Annual Report,Risk Management,operational,105,Information technology and cybersecurity risk,q07,tuning,True,minilm,MMR,RBC,2024,1
+3,RBC_AR_2025_c0011,0.708,RBC,2025,Annual Report,Front Matter,,17,Security and responsible AI,q07,tuning,True,minilm,MMR,RBC,2024,0
+4,RBC_AIF_2024_c0040,0.659,RBC,2024,Annual Information Form,Other,,31,ADDITIONAL INFORMATION,q07,tuning,True,minilm,MMR,RBC,2024,0
+5,RBC_AIF_2024_c0043,0.713,RBC,2024,Annual Information Form,Other,,35,APPENDIX B - EXPLANATION OF RATINGS AND OUTLOOK,q07,tuning,True,minilm,MMR,RBC,2024,0
+1,BMO_AR_2024_c0163,0.786,BMO,2024,Annual Report,Risk Management,regulatory,97,Regulatory Developments,q08,tuning,True,minilm,MMR,BMO,2025,0
+2,BMO_AR_2025_c0219,0.743,BMO,2025,Annual Report,Financial Statements,credit,128,(i) Assessment of the Allowance for Credit Losses for Loans,q08,tuning,True,minilm,MMR,BMO,2025,0
+3,BMO_AIF_2025_c0044,0.784,BMO,2025,Annual Information Form,Governance,,24,"(b) Moody's Investors Service (""Moody's"")",q08,tuning,True,minilm,MMR,BMO,2025,1
+4,BMO_AIF_2025_c0000,0.732,BMO,2025,Annual Information Form,Front Matter,,1,BANK OF MONTREAL,q08,tuning,True,minilm,MMR,BMO,2025,0
+5,BMO_AR_2024_c0129,0.725,BMO,2024,Annual Report,Risk Management,,82,Wholesale Borrower Risk Rating Scale,q08,tuning,True,minilm,MMR,BMO,2025,0
+1,CIBC_AIF_2025_c0003,0.828,CIBC,2025,Annual Information Form,Risk Factors,,5,Risk Factors,q09,tuning,True,minilm,MMR,CIBC,2025,0
+2,CIBC_AR_2025_c0168,0.825,CIBC,2025,Annual Report,Risk Management,regulatory,91,Anti-money laundering/anti-terrorist financing,q09,tuning,True,minilm,MMR,CIBC,2025,0
+3,CIBC_AR_2024_c0116,0.738,CIBC,2024,Annual Report,Risk Management,,69,Top and emerging risks,q09,tuning,True,minilm,MMR,CIBC,2025,0
+4,CIBC_AR_2025_c0243,0.817,CIBC,2025,Annual Report,Other,strategic,113,Strategic risk,q09,tuning,True,minilm,MMR,CIBC,2025,0
+5,CIBC_AR_2024_c0064,0.791,CIBC,2024,Annual Report,MD&A,,41,Our focus for 2025,q09,tuning,True,minilm,MMR,CIBC,2025,0
+1,BNS_AR_2024_c0176,0.797,BNS,2024,Annual Report,Risk Management,market,94,Market Risk,q10,tuning,True,minilm,MMR,BNS,2024,1
+2,BNS_AIF_2024_c0023,0.767,BNS,2024,Annual Information Form,Capital Structure,,17,Prior Sales,q10,tuning,True,minilm,MMR,BNS,2024,0
+3,BNS_AR_2024_c0183,0.764,BNS,2024,Annual Report,Risk Management,market,96,T50 Structural interest sensitivity,q10,tuning,True,minilm,MMR,BNS,2024,0
+4,BNS_AIF_2024_c0010,0.765,BNS,2024,Annual Information Form,Risk Factors,,10,Risk Factors,q10,tuning,True,minilm,MMR,BNS,2024,0
+5,BNS_AR_2024_c0450,0.759,BNS,2024,Annual Report,Notes,,213,Risk management,q10,tuning,True,minilm,MMR,BNS,2024,0
+1,RBC_AR_2025_c0160,0.884,RBC,2025,Annual Report,Risk Management,,109,Overview of other risks,h11,holdout,True,minilm,MMR,RBC,2025,0
+2,RBC_AR_2025_c0019,0.848,RBC,2025,Annual Report,MD&A,regulatory,27,Regulatory environment,h11,holdout,True,minilm,MMR,RBC,2025,0
+3,RBC_AIF_2025_c0015,0.831,RBC,2025,Annual Information Form,Risk Factors,climate,14,Environmental and Social Policies,h11,holdout,True,minilm,MMR,RBC,2025,0
+4,RBC_AIF_2025_c0014,0.867,RBC,2025,Annual Information Form,Risk Factors,,14,Risk Factors,h11,holdout,True,minilm,MMR,RBC,2025,0
+5,RBC_AR_2024_c0167,0.878,RBC,2024,Annual Report,Risk Management,,108,Overview of other risks,h11,holdout,True,minilm,MMR,RBC,2025,0
+1,TD_AIF_2025_c0003,0.82,TD,2025,Annual Information Form,Risk Factors,,5,Risk Factors,h12,holdout,True,minilm,MMR,TD,2024,0
+2,TD_AR_2025_c0183,0.778,TD,2025,Annual Report,Risk Management,credit,102,Retail Exposures,h12,holdout,True,minilm,MMR,TD,2024,0
+3,TD_AR_2025_c0278,0.713,TD,2025,Annual Report,Other,,146,FINANCIAL RESULTS,h12,holdout,True,minilm,MMR,TD,2024,0
+4,TD_AIF_2024_c0006,0.757,TD,2024,Annual Information Form,Business,climate,6,Social and Environmental Policies,h12,holdout,True,minilm,MMR,TD,2024,0
+5,TD_AR_2025_c0129,0.779,TD,2025,Annual Report,Risk Management,,84,TOP AND EMERGING RISKS,h12,holdout,True,minilm,MMR,TD,2024,0
+1,BMO_AIF_2025_c0012,0.798,BMO,2025,Annual Information Form,Risk Factors,,7,Risk Factors,h13,holdout,True,minilm,MMR,BMO,2025,0
+2,BMO_AR_2025_c0190,0.797,BMO,2025,Annual Report,MD&A,regulatory,113,Other Regulatory Developments,h13,holdout,True,minilm,MMR,BMO,2025,0
+3,BMO_AR_2024_c0101,0.74,BMO,2024,Annual Report,Risk Management,,70,Risks That May Affect Future Results,h13,holdout,True,minilm,MMR,BMO,2025,0
+4,BMO_AIF_2024_c0007,0.745,BMO,2024,Annual Information Form,Business,climate,7,"Environmental, Social and Governance Issues",h13,holdout,True,minilm,MMR,BMO,2025,0
+5,BMO_AR_2024_c0143,0.742,BMO,2024,Annual Report,Risk Management,market,88,Trading Market Risk Measures,h13,holdout,True,minilm,MMR,BMO,2025,0
+1,BNS_AR_2025_c0246,0.805,BNS,2025,Annual Report,MD&A,regulatory,122,Regulatory Developments,h14,holdout,True,minilm,MMR,BNS,2024,0
+2,BNS_AR_2024_c0136,0.802,BNS,2024,Annual Report,Capital Management,,73,Other,h14,holdout,True,minilm,MMR,BNS,2024,0
+3,BNS_AIF_2024_c0009,0.794,BNS,2024,Annual Information Form,Legal & Regulatory,climate,10,"Environmental, Social and Governance Strategies",h14,holdout,True,minilm,MMR,BNS,2024,0
+4,BNS_AR_2025_c0007,0.742,BNS,2025,Annual Report,Front Matter,,12,Commitment #35:,h14,holdout,True,minilm,MMR,BNS,2024,0
+5,BNS_AR_2024_c0012,0.748,BNS,2024,Annual Report,MD&A,,19,Management's Discussion & Analysis,h14,holdout,True,minilm,MMR,BNS,2024,0
+1,TD_AR_2025_c0017,0.764,TD,2025,Annual Report,MD&A,,23,Fiscal Year 2026 Targets 1,h15,holdout,True,minilm,MMR,TD,2025,0
+2,TD_AR_2024_c0403,0.742,TD,2024,Annual Report,Notes,,205,Interest Rate Benchmark Reform,h15,holdout,True,minilm,MMR,TD,2025,0
+3,TD_AR_2025_c0329,0.691,TD,2025,Annual Report,Notes,,175,Fair Value Hierarchy for Assets and Liabilities not carried at Fair Value,h15,holdout,True,minilm,MMR,TD,2025,0
+4,TD_AR_2024_c0378,0.703,TD,2024,Annual Report,Notes,credit,193,Incremental Lifetime ECLs Impact,h15,holdout,True,minilm,MMR,TD,2025,0
+5,TD_AR_2025_c0104,0.694,TD,2025,Annual Report,MD&A,credit,70,ALLOWANCE FOR CREDIT LOSSES,h15,holdout,True,minilm,MMR,TD,2025,0
+1,BNS_AIF_2025_c0002,0.84,BNS,2025,Annual Information Form,Business,,5,GENERAL DEVELOPMENT OF THE BANK'S BUSINESS,h16,holdout,True,minilm,MMR,BNS,2025,0
+2,BNS_AR_2025_c0280,0.801,BNS,2025,Annual Report,MD&A,,133,T84 Condensed Consolidated Statement of Income,h16,holdout,True,minilm,MMR,BNS,2025,1
+3,BNS_AR_2024_c0060,0.809,BNS,2024,Annual Report,MD&A,,40,T20 TEB Gross-up,h16,holdout,True,minilm,MMR,BNS,2025,0
+4,BNS_AR_2025_c0452,0.778,BNS,2025,Annual Report,Notes,,213,(b) Reconciliation to statutory rate,h16,holdout,True,minilm,MMR,BNS,2025,0
+5,BNS_AR_2024_c0054,0.792,BNS,2024,Annual Report,MD&A,,37,Net income,h16,holdout,True,minilm,MMR,BNS,2025,0
+1,CIBC_AIF_2025_c0005,0.77,CIBC,2025,Annual Information Form,Business,,6,4. Balance Sheet Strength,h17,holdout,True,minilm,MMR,CIBC,2025,1
+2,CIBC_AR_2025_c0031,0.725,CIBC,2025,Annual Report,MD&A,,22,Fourth quarter review,h17,holdout,True,minilm,MMR,CIBC,2025,0
+3,CIBC_AR_2025_c0405,0.714,CIBC,2025,Annual Report,Notes,,184,Restructuring,h17,holdout,True,minilm,MMR,CIBC,2025,0
+4,CIBC_AR_2025_c0385,0.69,CIBC,2025,Annual Report,Notes,,176,Principal actuarial assumptions,h17,holdout,True,minilm,MMR,CIBC,2025,0
+5,CIBC_AR_2025_c0159,0.699,CIBC,2025,Annual Report,Risk Management,liquidity,88,Funding,h17,holdout,True,minilm,MMR,CIBC,2025,0
+1,BMO_AIF_2025_c0000,0.79,BMO,2025,Annual Information Form,Front Matter,,1,BANK OF MONTREAL,h18,holdout,True,minilm,MMR,BMO,2025,0
+2,BMO_AR_2025_c0014,0.732,BMO,2025,Annual Report,MD&A,capital,23,Common Equity Tier 1 Ratio,h18,holdout,True,minilm,MMR,BMO,2025,1
+3,BMO_AR_2024_c0219,0.764,BMO,2024,Annual Report,MD&A,,121,TABLE 65,h18,holdout,True,minilm,MMR,BMO,2025,0
+4,BMO_AIF_2025_c0012,0.745,BMO,2025,Annual Information Form,Risk Factors,,7,Risk Factors,h18,holdout,True,minilm,MMR,BMO,2025,0
+5,BMO_AR_2025_c0145,0.72,BMO,2025,Annual Report,Risk Management,liquidity,93,Net Unencumbered Liquid Assets by Legal Entity,h18,holdout,True,minilm,MMR,BMO,2025,0
+1,TD_AR_2025_c0364,0.845,TD,2025,Annual Report,Notes,credit,189,(d) ALLOWANCE FOR CREDIT LOSSES,h19,holdout,True,minilm,MMR,TD,2024,0
+2,TD_AR_2024_c0489,0.772,TD,2024,Annual Report,Notes,credit,233,"Results by Business Segment 1,2",h19,holdout,True,minilm,MMR,TD,2024,1
+3,TD_AR_2025_c0081,0.762,TD,2025,Annual Report,MD&A,credit,59,PROVISION FOR CREDIT LOSSES,h19,holdout,True,minilm,MMR,TD,2024,0
+4,TD_AR_2025_c0352,0.789,TD,2025,Annual Report,Notes,,185,(d) DEBT SECURITIES NET REALIZED GAINS (LOSSES),h19,holdout,True,minilm,MMR,TD,2024,0
+5,TD_AR_2025_c0104,0.799,TD,2025,Annual Report,MD&A,credit,70,ALLOWANCE FOR CREDIT LOSSES,h19,holdout,True,minilm,MMR,TD,2024,0
+1,TD_AR_2024_c0437,0.77,TD,2024,Annual Report,Notes,,216,DIVIDENDS,h20,holdout,True,minilm,MMR,TD,2025,0
+2,TD_AR_2025_c0349,0.709,TD,2025,Annual Report,Notes,,185,(c) EQUITY SECURITIES DESIGNATED AT FAIR VALUE THROUGH OTHER COMPREHENSIVE INCOME,h20,holdout,True,minilm,MMR,TD,2025,0
+3,TD_AR_2024_c0473,0.689,TD,2024,Annual Report,Notes,,228,N O T E 2 5 EARNINGS PER SHARE |,h20,holdout,True,minilm,MMR,TD,2025,0
+4,TD_AIF_2025_c0005,0.694,TD,2025,Annual Information Form,Capital Structure,,6,Notes:,h20,holdout,True,minilm,MMR,TD,2025,0
+5,TD_AR_2025_c0018,0.634,TD,2025,Annual Report,MD&A,,23,Medium-Term (Fiscal Year 2029) Targets 1,h20,holdout,True,minilm,MMR,TD,2025,0
+1,CIBC_AR_2025_c0051,0.723,CIBC,2025,Annual Report,MD&A,,34,Our focus for 2026,h21,holdout,True,minilm,MMR,CIBC,2024,0
+2,CIBC_AR_2024_c0201,0.703,CIBC,2024,Annual Report,MD&A,,105,Federal Deposit Insurance Corporation (FDIC) Special Assessment,h21,holdout,True,minilm,MMR,CIBC,2024,0
+3,CIBC_AR_2025_c0229,0.69,CIBC,2025,Annual Report,Other,,111,Master netting agreement,h21,holdout,True,minilm,MMR,CIBC,2024,0
+4,CIBC_AR_2024_c0155,0.702,CIBC,2024,Annual Report,Risk Management,market,85,Risk measurement,h21,holdout,True,minilm,MMR,CIBC,2024,0
+5,CIBC_AR_2025_c0197,0.709,CIBC,2025,Annual Report,MD&A,,102,Volume/rate analysis of changes in net interest income,h21,holdout,True,minilm,MMR,CIBC,2024,0
+1,RBC_AIF_2025_c0015,0.844,RBC,2025,Annual Information Form,Risk Factors,climate,14,Environmental and Social Policies,h22,holdout,True,minilm,MMR,RBC,2025,0
+2,RBC_AR_2024_c0011,0.746,RBC,2024,Annual Report,Front Matter,,18,Planet,h22,holdout,True,minilm,MMR,RBC,2025,0
+3,RBC_AR_2025_c0162,0.778,RBC,2025,Annual Report,Risk Management,regulatory,109,Sustainability-related legal and regulatory activity,h22,holdout,True,minilm,MMR,RBC,2025,1
+4,RBC_AR_2025_c0160,0.791,RBC,2025,Annual Report,Risk Management,,109,Overview of other risks,h22,holdout,True,minilm,MMR,RBC,2025,0
+5,RBC_AR_2025_c0165,0.772,RBC,2025,Annual Report,Risk Management,climate,111,Environmental and social risk,h22,holdout,True,minilm,MMR,RBC,2025,1
+1,BMO_AR_2024_c0103,0.786,BMO,2024,Annual Report,Risk Management,operational,71,Cyber and Information Security Risk,h23,holdout,True,minilm,MMR,BMO,2024,1
+2,BMO_AR_2024_c0143,0.662,BMO,2024,Annual Report,Risk Management,market,88,Trading Market Risk Measures,h23,holdout,True,minilm,MMR,BMO,2024,0
+3,BMO_AR_2024_c0406,0.736,BMO,2024,Annual Report,Other,operational,210,Personal Information Security,h23,holdout,True,minilm,MMR,BMO,2024,0
+4,BMO_AR_2025_c0169,0.784,BMO,2025,Annual Report,Risk Management,operational,102,Information Security (including Cyber) Risk,h23,holdout,True,minilm,MMR,BMO,2024,0
+5,BMO_AR_2025_c0168,0.702,BMO,2025,Annual Report,Risk Management,,102,Data and Analytics Risk,h23,holdout,True,minilm,MMR,BMO,2024,0
+1,BNS_AR_2025_c0225,0.825,BNS,2025,Annual Report,Risk Management,regulatory,114,Principal Risks - Non-Financial,h24,holdout,True,minilm,MMR,BNS,2025,1
+2,BNS_AR_2024_c0136,0.71,BNS,2024,Annual Report,Capital Management,,73,Other,h24,holdout,True,minilm,MMR,BNS,2025,0
+3,BNS_AR_2024_c0220,0.821,BNS,2024,Annual Report,Risk Management,regulatory,109,Principal Risks - Non-Financial,h24,holdout,True,minilm,MMR,BNS,2025,0
+4,BNS_AIF_2025_c0030,0.719,BNS,2025,Annual Information Form,Legal & Regulatory,,22,LEGAL PROCEEDINGS AND REGULATORY ACTIONS,h24,holdout,True,minilm,MMR,BNS,2025,0
+5,BNS_AR_2025_c0150,0.725,BNS,2025,Annual Report,Risk Management,,85,Escalations,h24,holdout,True,minilm,MMR,BNS,2025,1
+1,CIBC_AR_2025_c0154,0.833,CIBC,2025,Annual Report,Risk Management,,85,Restrictions on the flow of funds,h25,holdout,True,minilm,MMR,CIBC,,0
+2,CIBC_AR_2024_c0172,0.825,CIBC,2024,Annual Report,Risk Management,liquidity,94,Funding,h25,holdout,True,minilm,MMR,CIBC,,1
+3,CIBC_AR_2024_c0242,0.81,CIBC,2024,Annual Report,Other,market,117,Market risk,h25,holdout,True,minilm,MMR,CIBC,,0
+4,CIBC_AR_2024_c0163,0.766,CIBC,2024,Annual Report,Risk Management,liquidity,89,Liquidity risk,h25,holdout,True,minilm,MMR,CIBC,,1
+5,CIBC_AR_2025_c0416,0.77,CIBC,2025,Annual Report,Notes,credit,188,Note 26 Financial instruments - disclosures,h25,holdout,True,minilm,MMR,CIBC,,1
+1,RBC_AR_2025_c0024,0.742,RBC,2025,Annual Report,MD&A,,29,Adjusted results,h26,holdout,True,minilm,MMR,RBC,2025,0
+2,RBC_AR_2024_c0125,0.714,RBC,2024,Annual Report,Risk Management,market,86,2024 vs. 2023,h26,holdout,True,minilm,MMR,RBC,2025,0
+3,RBC_AR_2024_c0013,0.732,RBC,2024,Annual Report,Front Matter,,20,Total shareholder return (2),h26,holdout,True,minilm,MMR,RBC,2025,0
+4,RBC_AR_2025_c0359,0.717,RBC,2025,Annual Report,Notes,credit,207,Lease payments,h26,holdout,True,minilm,MMR,RBC,2025,0
+5,RBC_AR_2025_c0394,0.714,RBC,2025,Annual Report,Notes,,222,Maturity schedule,h26,holdout,True,minilm,MMR,RBC,2025,0
+1,TD_AR_2025_c0022,0.744,TD,2025,Annual Report,MD&A,regulatory,25,Update on the Remediation of the U.S. Bank Secrecy Act/ Anti-Money Laundering Program and Enterprise AML Program,h27,holdout,True,minilm,MMR,TD,2025,0
+2,TD_AR_2024_c0065,0.718,TD,2024,Annual Report,MD&A,,49,"STRATEGIC OBJECTIVES, ACCOMPLISHMENTS AND PRIORITIES",h27,holdout,True,minilm,MMR,TD,2025,0
+3,TD_AR_2025_c0067,0.697,TD,2025,Annual Report,MD&A,,50,REVIEW OF FINANCIAL PERFORMANCE,h27,holdout,True,minilm,MMR,TD,2025,0
+4,TD_AR_2024_c0139,0.738,TD,2024,Annual Report,Risk Management,regulatory,86,Global Resolution of the Investigations into the Bank's U.S. BSA/AML Program,h27,holdout,True,minilm,MMR,TD,2025,0
+5,TD_AR_2024_c0004,0.727,TD,2024,Annual Report,Front Matter,regulatory,7,Progress on Our U.S. Anti-Money Laundering Program,h27,holdout,True,minilm,MMR,TD,2025,0
+1,BMO_AR_2024_c0219,0.806,BMO,2024,Annual Report,MD&A,,121,TABLE 65,h28,holdout,True,minilm,MMR,BMO,2024,0
+2,BMO_AR_2025_c0036,0.78,BMO,2025,Annual Report,MD&A,,35,TABLE 15,h28,holdout,True,minilm,MMR,BMO,2024,0
+3,BMO_AR_2025_c0249,0.791,BMO,2025,Annual Report,Notes,,147,"Interest, Dividend and Fee Income",h28,holdout,True,minilm,MMR,BMO,2024,0
+4,BMO_AR_2024_c0068,0.788,BMO,2024,Annual Report,MD&A,,55,Review of Fourth Quarter 2024 Performance,h28,holdout,True,minilm,MMR,BMO,2024,0
+5,BMO_AIF_2024_c0000,0.792,BMO,2024,Annual Information Form,Front Matter,,1,BANK OF MONTREAL,h28,holdout,True,minilm,MMR,BMO,2024,0
+1,RBC_AR_2025_c0218,0.719,RBC,2025,Annual Report,MD&A,capital,137,Tier 1 capital and Tier 1 capital ratio,h29,holdout,True,minilm,MMR,RBC,2024;2025,0
+2,RBC_AIF_2025_c0003,0.713,RBC,2025,Annual Information Form,Business,,6,Three Year History,h29,holdout,True,minilm,MMR,RBC,2024;2025,0
+3,RBC_AR_2025_c0394,0.711,RBC,2025,Annual Report,Notes,,222,Maturity schedule,h29,holdout,True,minilm,MMR,RBC,2024;2025,0
+4,RBC_AR_2025_c0290,0.677,RBC,2025,Annual Report,Notes,liquidity,174,Transfers between fair value hierarchy levels for instruments carried at fair value on a recurring basis,h29,holdout,True,minilm,MMR,RBC,2024;2025,0
+5,RBC_AR_2024_c0353,0.686,RBC,2024,Annual Report,Notes,market,203,Interest rate benchmark reform,h29,holdout,True,minilm,MMR,RBC,2024;2025,0
+1,BNS_AR_2025_c0491,0.716,BNS,2025,Annual Report,Financial Statements,credit,230,(iii) Credit quality of retail exposures,h30,holdout,False,minilm,MMR,BNS,2025,0
+2,BNS_AR_2025_c0175,0.714,BNS,2025,Annual Report,Risk Management,,97,"T47 Distribution of residential mortgages by remaining amortization periods, and by geographic areas (1)",h30,holdout,False,minilm,MMR,BNS,2025,0
+3,BNS_AR_2025_c0042,0.664,BNS,2025,Annual Report,MD&A,,33,Impact of Closed Divestitures,h30,holdout,False,minilm,MMR,BNS,2025,0
+4,BNS_AR_2024_c0132,0.667,BNS,2024,Annual Report,Capital Management,operational,71,Securitizations,h30,holdout,False,minilm,MMR,BNS,2025,0
+5,BNS_AR_2025_c0255,0.662,BNS,2025,Annual Report,MD&A,credit,124,T65 Gross impaired loans by geographic segment,h30,holdout,False,minilm,MMR,BNS,2025,0
+1,RBC_AR_2025_c0218,0.775,RBC,2025,Annual Report,MD&A,capital,137,Tier 1 capital and Tier 1 capital ratio,q01,tuning,True,minilm,top-k + filter,RBC,2025,0
+2,RBC_AIF_2025_c0042,0.771,RBC,2025,Annual Information Form,Other,,34,APPENDIX B - EXPLANATION OF RATINGS AND OUTLOOK,q01,tuning,True,minilm,top-k + filter,RBC,2025,0
+3,RBC_AR_2025_c0394,0.77,RBC,2025,Annual Report,Notes,,222,Maturity schedule,q01,tuning,True,minilm,top-k + filter,RBC,2025,0
+4,RBC_AR_2025_c0377,0.769,RBC,2025,Annual Report,Notes,market,215,Discount rates,q01,tuning,True,minilm,top-k + filter,RBC,2025,0
+5,RBC_AR_2025_c0001,0.764,RBC,2025,Annual Report,Front Matter,,5,Financial performance metrics,q01,tuning,True,minilm,top-k + filter,RBC,2025,1
+1,TD_AR_2025_c0225,0.782,TD,2025,Annual Report,Risk Management,liquidity,119,LIQUIDITY COVERAGE RATIO,q02,tuning,True,minilm,top-k + filter,TD,2025,1
+2,TD_AR_2025_c0224,0.73,TD,2025,Annual Report,Risk Management,liquidity,118,LIQUIDITY COVERAGE RATIO,q02,tuning,True,minilm,top-k + filter,TD,2025,1
+3,TD_AR_2025_c0018,0.685,TD,2025,Annual Report,MD&A,,23,Medium-Term (Fiscal Year 2029) Targets 1,q02,tuning,True,minilm,top-k + filter,TD,2025,0
+4,TD_AR_2025_c0017,0.668,TD,2025,Annual Report,MD&A,,23,Fiscal Year 2026 Targets 1,q02,tuning,True,minilm,top-k + filter,TD,2025,0
+5,TD_AIF_2025_c0046,0.646,TD,2025,Annual Information Form,Other,,32,"Description of ratings, as disclosed by Moody's Investors Service on its public website",q02,tuning,True,minilm,top-k + filter,TD,2025,0
+1,BMO_AR_2024_c0074,0.825,BMO,2024,Annual Report,MD&A,credit,58,Provision for Credit Losses,q03,tuning,True,minilm,top-k + filter,BMO,2024,0
+2,BMO_AR_2024_c0018,0.792,BMO,2024,Annual Report,MD&A,,22,Financial Highlights,q03,tuning,True,minilm,top-k + filter,BMO,2024,1
+3,BMO_AR_2024_c0396,0.782,BMO,2024,Annual Report,Notes,credit,206,Inter-Group Allocations,q03,tuning,True,minilm,top-k + filter,BMO,2024,0
+4,BMO_AR_2024_c0226,0.781,BMO,2024,Annual Report,MD&A,,125,Changes in Allowance for Credit Losses (1),q03,tuning,True,minilm,top-k + filter,BMO,2024,0
+5,BMO_AR_2024_c0057,0.777,BMO,2024,Annual Report,MD&A,,47,BMO Wealth Management (1),q03,tuning,True,minilm,top-k + filter,BMO,2024,0
+1,BNS_AR_2025_c0154,0.795,BNS,2025,Annual Report,Risk Management,climate,88,Climate Change,q04,tuning,True,minilm,top-k + filter,BNS,2025,1
+2,BNS_AR_2025_c0229,0.749,BNS,2025,Annual Report,Risk Management,climate,115,"Environmental, Social and Governance Risk",q04,tuning,True,minilm,top-k + filter,BNS,2025,1
+3,BNS_AR_2025_c0246,0.711,BNS,2025,Annual Report,MD&A,regulatory,122,Regulatory Developments,q04,tuning,True,minilm,top-k + filter,BNS,2025,0
+4,BNS_AR_2025_c0221,0.701,BNS,2025,Annual Report,Risk Management,liquidity,112,Contractual maturities and obligations,q04,tuning,True,minilm,top-k + filter,BNS,2025,0
+5,BNS_AR_2025_c0158,0.701,BNS,2025,Annual Report,Risk Management,,89,Contagion Risks,q04,tuning,True,minilm,top-k + filter,BNS,2025,1
+1,CIBC_AR_2024_c0156,0.736,CIBC,2024,Annual Report,Risk Management,,85,Trading activities,q05,tuning,True,minilm,top-k + filter,CIBC,2024,0
+2,CIBC_AR_2024_c0433,0.716,CIBC,2024,Annual Report,Notes,capital,194,Legal provisions,q05,tuning,True,minilm,top-k + filter,CIBC,2024,0
+3,CIBC_AR_2024_c0329,0.711,CIBC,2024,Annual Report,Notes,,154,Fair value of debt securities measured and equity securities designated at FVOCI,q05,tuning,True,minilm,top-k + filter,CIBC,2024,0
+4,CIBC_AR_2024_c0038,0.704,CIBC,2024,Annual Report,MD&A,,26,Fourth quarter review,q05,tuning,True,minilm,top-k + filter,CIBC,2024,0
+5,CIBC_AR_2024_c0324,0.699,CIBC,2024,Annual Report,Notes,,153,Note 4 Securities,q05,tuning,True,minilm,top-k + filter,CIBC,2024,0
+1,TD_AR_2024_c0016,0.793,TD,2024,Annual Report,MD&A,regulatory,23,SIGNIFICANT EVENTS,q06,tuning,True,minilm,top-k + filter,TD,2024,1
+2,TD_AR_2024_c0138,0.726,TD,2024,Annual Report,Risk Management,regulatory,86,Global Resolution of the Investigations into the Bank's U.S. BSA/AML Program,q06,tuning,True,minilm,top-k + filter,TD,2024,1
+3,TD_AR_2024_c0478,0.719,TD,2024,Annual Report,Notes,regulatory,229,(c) LEGAL AND REGULATORY MATTERS,q06,tuning,True,minilm,top-k + filter,TD,2024,0
+4,TD_AR_2024_c0139,0.715,TD,2024,Annual Report,Risk Management,regulatory,86,Global Resolution of the Investigations into the Bank's U.S. BSA/AML Program,q06,tuning,True,minilm,top-k + filter,TD,2024,1
+5,TD_AR_2024_c0017,0.701,TD,2024,Annual Report,MD&A,,23,Key Terms of the Global Resolution,q06,tuning,True,minilm,top-k + filter,TD,2024,1
+1,RBC_AR_2024_c0160,0.729,RBC,2024,Annual Report,Risk Management,operational,105,Information technology and cybersecurity risk,q07,tuning,True,minilm,top-k + filter,RBC,2024,1
+2,RBC_AIF_2024_c0015,0.719,RBC,2024,Annual Information Form,Risk Factors,climate,14,Environmental and Social Policies,q07,tuning,True,minilm,top-k + filter,RBC,2024,0
+3,RBC_AIF_2024_c0043,0.713,RBC,2024,Annual Information Form,Other,,35,APPENDIX B - EXPLANATION OF RATINGS AND OUTLOOK,q07,tuning,True,minilm,top-k + filter,RBC,2024,0
+4,RBC_AR_2024_c0023,0.707,RBC,2024,Annual Report,MD&A,regulatory,25,Regulatory environment,q07,tuning,True,minilm,top-k + filter,RBC,2024,0
+5,RBC_AR_2024_c0111,0.702,RBC,2024,Annual Report,Risk Management,credit,78,Retail credit risk,q07,tuning,True,minilm,top-k + filter,RBC,2024,0
+1,BMO_AIF_2025_c0044,0.784,BMO,2025,Annual Information Form,Governance,,24,"(b) Moody's Investors Service (""Moody's"")",q08,tuning,True,minilm,top-k + filter,BMO,2025,1
+2,BMO_AIF_2025_c0000,0.732,BMO,2025,Annual Information Form,Front Matter,,1,BANK OF MONTREAL,q08,tuning,True,minilm,top-k + filter,BMO,2025,0
+3,BMO_AR_2025_c0025,0.721,BMO,2025,Annual Report,MD&A,,30,2025 Financial Performance Review,q08,tuning,True,minilm,top-k + filter,BMO,2025,0
+4,BMO_AR_2025_c0117,0.712,BMO,2025,Annual Report,Risk Management,,82,Wholesale Borrower Risk Rating Scale,q08,tuning,True,minilm,top-k + filter,BMO,2025,0
+5,BMO_AIF_2025_c0037,0.702,BMO,2025,Annual Information Form,Governance,,20,1.6 Financial Risk Management,q08,tuning,True,minilm,top-k + filter,BMO,2025,0
+1,CIBC_AR_2025_c0105,0.729,CIBC,2025,Annual Report,Risk Management,,63,Top and emerging risks,q09,tuning,True,minilm,top-k + filter,CIBC,2025,1
+2,CIBC_AR_2025_c0112,0.688,CIBC,2025,Annual Report,Risk Management,regulatory,65,"Anti-money laundering, anti-terrorist financing and sanctions",q09,tuning,True,minilm,top-k + filter,CIBC,2025,1
+3,CIBC_AR_2025_c0107,0.657,CIBC,2025,Annual Report,Risk Management,climate,63,Climate risk,q09,tuning,True,minilm,top-k + filter,CIBC,2025,1
+4,CIBC_AR_2025_c0108,0.618,CIBC,2025,Annual Report,Risk Management,operational,64,Information and cyber security risk,q09,tuning,True,minilm,top-k + filter,CIBC,2025,1
+5,CIBC_AR_2025_c0109,0.613,CIBC,2025,Annual Report,Risk Management,,64,Disintermediation risk,q09,tuning,True,minilm,top-k + filter,CIBC,2025,1
+1,BNS_AR_2024_c0176,0.797,BNS,2024,Annual Report,Risk Management,market,94,Market Risk,q10,tuning,True,minilm,top-k + filter,BNS,2024,1
+2,BNS_AIF_2024_c0023,0.767,BNS,2024,Annual Information Form,Capital Structure,,17,Prior Sales,q10,tuning,True,minilm,top-k + filter,BNS,2024,0
+3,BNS_AR_2024_c0183,0.764,BNS,2024,Annual Report,Risk Management,market,96,T50 Structural interest sensitivity,q10,tuning,True,minilm,top-k + filter,BNS,2024,0
+4,BNS_AR_2024_c0450,0.759,BNS,2024,Annual Report,Notes,,213,Risk management,q10,tuning,True,minilm,top-k + filter,BNS,2024,0
+5,BNS_AR_2024_c0190,0.755,BNS,2024,Annual Report,Risk Management,market,98,CVA risk management framework,q10,tuning,True,minilm,top-k + filter,BNS,2024,0
+1,RBC_AR_2025_c0090,0.742,RBC,2025,Annual Report,Risk Management,,71,Top and emerging risks,h11,holdout,True,minilm,top-k + filter,RBC,2025,1
+2,RBC_AR_2025_c0091,0.714,RBC,2025,Annual Report,Risk Management,,72,Top & emerging risks Description,h11,holdout,True,minilm,top-k + filter,RBC,2025,1
+3,RBC_AR_2025_c0095,0.688,RBC,2025,Annual Report,Risk Management,regulatory,74,Top & emerging risks Description,h11,holdout,True,minilm,top-k + filter,RBC,2025,1
+4,RBC_AR_2025_c0092,0.637,RBC,2025,Annual Report,Risk Management,operational,72,Top & emerging risks Description,h11,holdout,True,minilm,top-k + filter,RBC,2025,1
+5,RBC_AR_2025_c0094,0.631,RBC,2025,Annual Report,Risk Management,climate,73,Environmental and social (E&S) risk,h11,holdout,True,minilm,top-k + filter,RBC,2025,1
+1,TD_AR_2024_c0134,0.774,TD,2024,Annual Report,Risk Management,,86,TOP AND EMERGING RISKS,h12,holdout,True,minilm,top-k + filter,TD,2024,1
+2,TD_AR_2024_c0135,0.726,TD,2024,Annual Report,Risk Management,liquidity,86,General Business and Economic Conditions,h12,holdout,True,minilm,top-k + filter,TD,2024,1
+3,TD_AR_2024_c0153,0.703,TD,2024,Annual Report,Risk Management,regulatory,91,Conduct Risk,h12,holdout,True,minilm,top-k + filter,TD,2024,1
+4,TD_AR_2024_c0138,0.69,TD,2024,Annual Report,Risk Management,regulatory,86,Global Resolution of the Investigations into the Bank's U.S. BSA/AML Program,h12,holdout,True,minilm,top-k + filter,TD,2024,1
+5,TD_AR_2024_c0142,0.67,TD,2024,Annual Report,Risk Management,regulatory,87,Global Resolution of the Investigations into the Bank's U.S. BSA/AML Program,h12,holdout,True,minilm,top-k + filter,TD,2024,1
+1,BMO_AR_2025_c0190,0.797,BMO,2025,Annual Report,MD&A,regulatory,113,Other Regulatory Developments,h13,holdout,True,minilm,top-k + filter,BMO,2025,0
+2,BMO_AIF_2025_c0037,0.76,BMO,2025,Annual Information Form,Governance,,20,1.6 Financial Risk Management,h13,holdout,True,minilm,top-k + filter,BMO,2025,0
+3,BMO_AR_2025_c0376,0.751,BMO,2025,Annual Report,Notes,climate,205,Sustainability Reporting,h13,holdout,True,minilm,top-k + filter,BMO,2025,0
+4,BMO_AR_2025_c0010,0.739,BMO,2025,Annual Report,MD&A,,18,Regulatory Filings,h13,holdout,True,minilm,top-k + filter,BMO,2025,0
+5,BMO_AIF_2025_c0011,0.732,BMO,2025,Annual Information Form,Business,climate,7,Sustainability and Climate Governance,h13,holdout,True,minilm,top-k + filter,BMO,2025,0
+1,BNS_AR_2024_c0241,0.797,BNS,2024,Annual Report,MD&A,regulatory,118,Regulatory Developments,h14,holdout,True,minilm,top-k + filter,BNS,2024,0
+2,BNS_AIF_2024_c0009,0.794,BNS,2024,Annual Information Form,Legal & Regulatory,climate,10,"Environmental, Social and Governance Strategies",h14,holdout,True,minilm,top-k + filter,BNS,2024,0
+3,BNS_AR_2024_c0000,0.762,BNS,2024,Annual Report,Front Matter,,1,"SCOTIABANK'S VISION IS TO BE OUR CLIENTS' MOST TRUSTED FINANCIAL PARTNER AND DELIVER SUSTAINABLE, PROFITABLE GROWTH",h14,holdout,True,minilm,top-k + filter,BNS,2024,0
+4,BNS_AR_2024_c0005,0.757,BNS,2024,Annual Report,Front Matter,,11,Looking Ahead,h14,holdout,True,minilm,top-k + filter,BNS,2024,0
+5,BNS_AIF_2024_c0000,0.751,BNS,2024,Annual Information Form,Front Matter,,1,TABLE OF CONTENTS,h14,holdout,True,minilm,top-k + filter,BNS,2024,0
+1,TD_AR_2025_c0017,0.764,TD,2025,Annual Report,MD&A,,23,Fiscal Year 2026 Targets 1,h15,holdout,True,minilm,top-k + filter,TD,2025,0
+2,TD_AR_2025_c0018,0.763,TD,2025,Annual Report,MD&A,,23,Medium-Term (Fiscal Year 2029) Targets 1,h15,holdout,True,minilm,top-k + filter,TD,2025,0
+3,TD_AR_2025_c0408,0.718,TD,2025,Annual Report,Notes,,207,Summarized Financial Information,h15,holdout,True,minilm,top-k + filter,TD,2025,0
+4,TD_AR_2025_c0074,0.712,TD,2025,Annual Report,MD&A,,55,Wholesale Banking,h15,holdout,True,minilm,top-k + filter,TD,2025,0
+5,TD_AR_2025_c0415,0.705,TD,2025,Annual Report,Notes,,211,"Total Land, Buildings, Equipment, Other Depreciable Assets, and Right-of-Use Assets Net Book Value",h15,holdout,True,minilm,top-k + filter,TD,2025,0
+1,BNS_AIF_2025_c0002,0.84,BNS,2025,Annual Information Form,Business,,5,GENERAL DEVELOPMENT OF THE BANK'S BUSINESS,h16,holdout,True,minilm,top-k + filter,BNS,2025,0
+2,BNS_AR_2025_c0280,0.801,BNS,2025,Annual Report,MD&A,,133,T84 Condensed Consolidated Statement of Income,h16,holdout,True,minilm,top-k + filter,BNS,2025,1
+3,BNS_AR_2025_c0452,0.778,BNS,2025,Annual Report,Notes,,213,(b) Reconciliation to statutory rate,h16,holdout,True,minilm,top-k + filter,BNS,2025,0
+4,BNS_AR_2025_c0058,0.778,BNS,2025,Annual Report,MD&A,,41,Net income,h16,holdout,True,minilm,top-k + filter,BNS,2025,0
+5,BNS_AR_2025_c0434,0.776,BNS,2025,Annual Report,Notes,,207,21 Other Liabilities,h16,holdout,True,minilm,top-k + filter,BNS,2025,0
+1,CIBC_AIF_2025_c0005,0.77,CIBC,2025,Annual Information Form,Business,,6,4. Balance Sheet Strength,h17,holdout,True,minilm,top-k + filter,CIBC,2025,1
+2,CIBC_AR_2025_c0001,0.731,CIBC,2025,Annual Report,Front Matter,,4,Financial highlights,h17,holdout,True,minilm,top-k + filter,CIBC,2025,0
+3,CIBC_AR_2025_c0031,0.725,CIBC,2025,Annual Report,MD&A,,22,Fourth quarter review,h17,holdout,True,minilm,top-k + filter,CIBC,2025,0
+4,CIBC_AR_2025_c0294,0.721,CIBC,2025,Annual Report,Notes,,140,Fair value of financial instruments,h17,holdout,True,minilm,top-k + filter,CIBC,2025,0
+5,CIBC_AR_2025_c0064,0.719,CIBC,2025,Annual Report,MD&A,,41,Financial overview,h17,holdout,True,minilm,top-k + filter,CIBC,2025,0
+1,BMO_AIF_2025_c0000,0.79,BMO,2025,Annual Information Form,Front Matter,,1,BANK OF MONTREAL,h18,holdout,True,minilm,top-k + filter,BMO,2025,0
+2,BMO_AR_2025_c0014,0.732,BMO,2025,Annual Report,MD&A,capital,23,Common Equity Tier 1 Ratio,h18,holdout,True,minilm,top-k + filter,BMO,2025,1
+3,BMO_AR_2025_c0307,0.729,BMO,2025,Annual Report,Notes,,172,Note 12: Deposits,h18,holdout,True,minilm,top-k + filter,BMO,2025,0
+4,BMO_AIF_2025_c0032,0.721,BMO,2025,Annual Information Form,Other,,17,ADDITIONAL INFORMATION,h18,holdout,True,minilm,top-k + filter,BMO,2025,0
+5,BMO_AR_2025_c0145,0.72,BMO,2025,Annual Report,Risk Management,liquidity,93,Net Unencumbered Liquid Assets by Legal Entity,h18,holdout,True,minilm,top-k + filter,BMO,2025,0
+1,TD_AR_2024_c0365,0.843,TD,2024,Annual Report,Notes,credit,190,(d) ALLOWANCE FOR CREDIT LOSSES,h19,holdout,True,minilm,top-k + filter,TD,2024,0
+2,TD_AR_2024_c0110,0.797,TD,2024,Annual Report,MD&A,credit,73,ALLOWANCE FOR CREDIT LOSSES,h19,holdout,True,minilm,top-k + filter,TD,2024,0
+3,TD_AR_2024_c0353,0.785,TD,2024,Annual Report,Notes,,186,(d) DEBT SECURITIES NET REALIZED GAINS (LOSSES),h19,holdout,True,minilm,top-k + filter,TD,2024,0
+4,TD_AR_2024_c0113,0.775,TD,2024,Annual Report,MD&A,credit,74,PROVISION FOR CREDIT LOSSES,h19,holdout,True,minilm,top-k + filter,TD,2024,0
+5,TD_AR_2024_c0489,0.772,TD,2024,Annual Report,Notes,credit,233,"Results by Business Segment 1,2",h19,holdout,True,minilm,top-k + filter,TD,2024,1
+1,TD_AR_2025_c0349,0.709,TD,2025,Annual Report,Notes,,185,(c) EQUITY SECURITIES DESIGNATED AT FAIR VALUE THROUGH OTHER COMPREHENSIVE INCOME,h20,holdout,True,minilm,top-k + filter,TD,2025,0
+2,TD_AR_2025_c0350,0.702,TD,2025,Annual Report,Notes,,185,Equity Securities Designated at Fair Value Through Other Comprehensive Income,h20,holdout,True,minilm,top-k + filter,TD,2025,0
+3,TD_AIF_2025_c0005,0.694,TD,2025,Annual Information Form,Capital Structure,,6,Notes:,h20,holdout,True,minilm,top-k + filter,TD,2025,0
+4,TD_AR_2025_c0467,0.684,TD,2025,Annual Report,Notes,,228,N O T E 2 4 EARNINGS PER SHARE |,h20,holdout,True,minilm,top-k + filter,TD,2025,0
+5,TD_AR_2025_c0425,0.66,TD,2025,Annual Report,Notes,,215,Shares and Other Equity Instruments Issued and Outstanding and Treasury Instruments Held,h20,holdout,True,minilm,top-k + filter,TD,2025,0
+1,CIBC_AR_2024_c0031,0.711,CIBC,2024,Annual Report,MD&A,,23,Non-interest income,h21,holdout,True,minilm,top-k + filter,CIBC,2024,0
+2,CIBC_AR_2024_c0001,0.708,CIBC,2024,Annual Report,Front Matter,,4,Financial highlights,h21,holdout,True,minilm,top-k + filter,CIBC,2024,0
+3,CIBC_AR_2024_c0201,0.703,CIBC,2024,Annual Report,MD&A,,105,Federal Deposit Insurance Corporation (FDIC) Special Assessment,h21,holdout,True,minilm,top-k + filter,CIBC,2024,0
+4,CIBC_AR_2024_c0155,0.702,CIBC,2024,Annual Report,Risk Management,market,85,Risk measurement,h21,holdout,True,minilm,top-k + filter,CIBC,2024,0
+5,CIBC_AR_2024_c0069,0.7,CIBC,2024,Annual Report,MD&A,,43,2024 financial review,h21,holdout,True,minilm,top-k + filter,CIBC,2024,0
+1,RBC_AIF_2025_c0015,0.844,RBC,2025,Annual Information Form,Risk Factors,climate,14,Environmental and Social Policies,h22,holdout,True,minilm,top-k + filter,RBC,2025,0
+2,RBC_AR_2025_c0162,0.778,RBC,2025,Annual Report,Risk Management,regulatory,109,Sustainability-related legal and regulatory activity,h22,holdout,True,minilm,top-k + filter,RBC,2025,1
+3,RBC_AR_2025_c0019,0.773,RBC,2025,Annual Report,MD&A,regulatory,27,Regulatory environment,h22,holdout,True,minilm,top-k + filter,RBC,2025,0
+4,RBC_AR_2025_c0165,0.772,RBC,2025,Annual Report,Risk Management,climate,111,Environmental and social risk,h22,holdout,True,minilm,top-k + filter,RBC,2025,1
+5,RBC_AIF_2025_c0042,0.752,RBC,2025,Annual Information Form,Other,,34,APPENDIX B - EXPLANATION OF RATINGS AND OUTLOOK,h22,holdout,True,minilm,top-k + filter,RBC,2025,0
+1,BMO_AR_2024_c0103,0.786,BMO,2024,Annual Report,Risk Management,operational,71,Cyber and Information Security Risk,h23,holdout,True,minilm,top-k + filter,BMO,2024,1
+2,BMO_AR_2024_c0185,0.707,BMO,2024,Annual Report,Risk Management,operational,105,Technology Risk,h23,holdout,True,minilm,top-k + filter,BMO,2024,1
+3,BMO_AIF_2024_c0035,0.704,BMO,2024,Annual Information Form,Governance,,21,1.6 Financial Risk Management,h23,holdout,True,minilm,top-k + filter,BMO,2024,0
+4,BMO_AR_2024_c0175,0.691,BMO,2024,Annual Report,Risk Management,,102,Operational Non-Financial Risk,h23,holdout,True,minilm,top-k + filter,BMO,2024,1
+5,BMO_AIF_2024_c0007,0.684,BMO,2024,Annual Information Form,Business,climate,7,"Environmental, Social and Governance Issues",h23,holdout,True,minilm,top-k + filter,BMO,2024,0
+1,BNS_AR_2025_c0225,0.825,BNS,2025,Annual Report,Risk Management,regulatory,114,Principal Risks - Non-Financial,h24,holdout,True,minilm,top-k + filter,BNS,2025,1
+2,BNS_AIF_2025_c0044,0.731,BNS,2025,Annual Information Form,Governance,regulatory,32,Anti-Money Laundering (AML),h24,holdout,True,minilm,top-k + filter,BNS,2025,0
+3,BNS_AR_2025_c0150,0.725,BNS,2025,Annual Report,Risk Management,,85,Escalations,h24,holdout,True,minilm,top-k + filter,BNS,2025,1
+4,BNS_AR_2025_c0190,0.722,BNS,2025,Annual Report,Risk Management,,102,Investment portfolio risks,h24,holdout,True,minilm,top-k + filter,BNS,2025,0
+5,BNS_AR_2025_c0206,0.72,BNS,2025,Annual Report,Risk Management,liquidity,107,Encumbered assets,h24,holdout,True,minilm,top-k + filter,BNS,2025,0
+1,CIBC_AR_2025_c0154,0.833,CIBC,2025,Annual Report,Risk Management,,85,Restrictions on the flow of funds,h25,holdout,True,minilm,top-k + filter,CIBC,,0
+2,CIBC_AR_2024_c0167,0.831,CIBC,2024,Annual Report,Risk Management,,91,Restrictions on the flow of funds,h25,holdout,True,minilm,top-k + filter,CIBC,,0
+3,CIBC_AR_2024_c0172,0.825,CIBC,2024,Annual Report,Risk Management,liquidity,94,Funding,h25,holdout,True,minilm,top-k + filter,CIBC,,1
+4,CIBC_AR_2025_c0159,0.821,CIBC,2025,Annual Report,Risk Management,liquidity,88,Funding,h25,holdout,True,minilm,top-k + filter,CIBC,,1
+5,CIBC_AR_2025_c0416,0.77,CIBC,2025,Annual Report,Notes,credit,188,Note 26 Financial instruments - disclosures,h25,holdout,True,minilm,top-k + filter,CIBC,,1
+1,RBC_AR_2025_c0024,0.742,RBC,2025,Annual Report,MD&A,,29,Adjusted results,h26,holdout,True,minilm,top-k + filter,RBC,2025,0
+2,RBC_AR_2025_c0405,0.737,RBC,2025,Annual Report,Notes,,226,Weighted average assumptions,h26,holdout,True,minilm,top-k + filter,RBC,2025,0
+3,RBC_AIF_2025_c0042,0.726,RBC,2025,Annual Information Form,Other,,34,APPENDIX B - EXPLANATION OF RATINGS AND OUTLOOK,h26,holdout,True,minilm,top-k + filter,RBC,2025,0
+4,RBC_AR_2025_c0359,0.717,RBC,2025,Annual Report,Notes,credit,207,Lease payments,h26,holdout,True,minilm,top-k + filter,RBC,2025,0
+5,RBC_AR_2025_c0394,0.714,RBC,2025,Annual Report,Notes,,222,Maturity schedule,h26,holdout,True,minilm,top-k + filter,RBC,2025,0
+1,TD_AR_2025_c0022,0.744,TD,2025,Annual Report,MD&A,regulatory,25,Update on the Remediation of the U.S. Bank Secrecy Act/ Anti-Money Laundering Program and Enterprise AML Program,h27,holdout,True,minilm,top-k + filter,TD,2025,0
+2,TD_AR_2025_c0134,0.74,TD,2025,Annual Report,Risk Management,regulatory,85,Remediation of the Bank's U.S. BSA/AML Program and Enterprise AML Program,h27,holdout,True,minilm,top-k + filter,TD,2025,1
+3,TD_AR_2025_c0024,0.73,TD,2025,Annual Report,MD&A,regulatory,26,Strengthening of the Bank's Enterprise AML Program,h27,holdout,True,minilm,top-k + filter,TD,2025,1
+4,TD_AR_2025_c0132,0.713,TD,2025,Annual Report,Risk Management,regulatory,84,Remediation of the Bank's U.S. BSA/AML Program and Enterprise AML Program,h27,holdout,True,minilm,top-k + filter,TD,2025,1
+5,TD_AR_2025_c0067,0.697,TD,2025,Annual Report,MD&A,,50,REVIEW OF FINANCIAL PERFORMANCE,h27,holdout,True,minilm,top-k + filter,TD,2025,0
+1,BMO_AR_2024_c0271,0.793,BMO,2024,Annual Report,Notes,,150,"Interest, Dividend and Fee Income",h28,holdout,True,minilm,top-k + filter,BMO,2024,0
+2,BMO_AIF_2024_c0000,0.792,BMO,2024,Annual Information Form,Front Matter,,1,BANK OF MONTREAL,h28,holdout,True,minilm,top-k + filter,BMO,2024,0
+3,BMO_AR_2024_c0068,0.788,BMO,2024,Annual Report,MD&A,,55,Review of Fourth Quarter 2024 Performance,h28,holdout,True,minilm,top-k + filter,BMO,2024,0
+4,BMO_AR_2024_c0028,0.786,BMO,2024,Annual Report,MD&A,,28,2024 Financial Performance Review,h28,holdout,True,minilm,top-k + filter,BMO,2024,0
+5,BMO_AR_2024_c0018,0.78,BMO,2024,Annual Report,MD&A,,22,Financial Highlights,h28,holdout,True,minilm,top-k + filter,BMO,2024,1
+1,RBC_AR_2025_c0218,0.719,RBC,2025,Annual Report,MD&A,capital,137,Tier 1 capital and Tier 1 capital ratio,h29,holdout,True,minilm,top-k + filter,RBC,2024;2025,0
+2,RBC_AIF_2025_c0003,0.713,RBC,2025,Annual Information Form,Business,,6,Three Year History,h29,holdout,True,minilm,top-k + filter,RBC,2024;2025,0
+3,RBC_AR_2025_c0394,0.711,RBC,2025,Annual Report,Notes,,222,Maturity schedule,h29,holdout,True,minilm,top-k + filter,RBC,2024;2025,0
+4,RBC_AR_2024_c0230,0.71,RBC,2024,Annual Report,MD&A,capital,139,Tier 1 capital and Tier 1 capital ratio,h29,holdout,True,minilm,top-k + filter,RBC,2024;2025,0
+5,RBC_AR_2025_c0377,0.71,RBC,2025,Annual Report,Notes,market,215,Discount rates,h29,holdout,True,minilm,top-k + filter,RBC,2024;2025,0
+1,BNS_AR_2025_c0491,0.716,BNS,2025,Annual Report,Financial Statements,credit,230,(iii) Credit quality of retail exposures,h30,holdout,False,minilm,top-k + filter,BNS,2025,0
+2,BNS_AR_2025_c0175,0.714,BNS,2025,Annual Report,Risk Management,,97,"T47 Distribution of residential mortgages by remaining amortization periods, and by geographic areas (1)",h30,holdout,False,minilm,top-k + filter,BNS,2025,0
+3,BNS_AR_2025_c0176,0.687,BNS,2025,Annual Report,Risk Management,,97,Loan-to-value ratios,h30,holdout,False,minilm,top-k + filter,BNS,2025,0
+4,BNS_AR_2025_c0385,0.687,BNS,2025,Annual Report,Notes,credit,191,(c) Loan maturities,h30,holdout,False,minilm,top-k + filter,BNS,2025,0
+5,BNS_AR_2025_c0386,0.678,BNS,2025,Annual Report,Notes,credit,191,(c) Loan maturities,h30,holdout,False,minilm,top-k + filter,BNS,2025,0
+1,RBC_AR_2025_c0218,0.775,RBC,2025,Annual Report,MD&A,capital,137,Tier 1 capital and Tier 1 capital ratio,q01,tuning,True,minilm,MMR + filter,RBC,2025,0
+2,RBC_AR_2025_c0394,0.77,RBC,2025,Annual Report,Notes,,222,Maturity schedule,q01,tuning,True,minilm,MMR + filter,RBC,2025,0
+3,RBC_AR_2025_c0001,0.764,RBC,2025,Annual Report,Front Matter,,5,Financial performance metrics,q01,tuning,True,minilm,MMR + filter,RBC,2025,1
+4,RBC_AIF_2025_c0042,0.771,RBC,2025,Annual Information Form,Other,,34,APPENDIX B - EXPLANATION OF RATINGS AND OUTLOOK,q01,tuning,True,minilm,MMR + filter,RBC,2025,0
+5,RBC_AR_2025_c0030,0.713,RBC,2025,Annual Report,MD&A,,31,2025 vs. 2024,q01,tuning,True,minilm,MMR + filter,RBC,2025,0
+1,TD_AR_2025_c0225,0.782,TD,2025,Annual Report,Risk Management,liquidity,119,LIQUIDITY COVERAGE RATIO,q02,tuning,True,minilm,MMR + filter,TD,2025,1
+2,TD_AIF_2025_c0046,0.646,TD,2025,Annual Information Form,Other,,32,"Description of ratings, as disclosed by Moody's Investors Service on its public website",q02,tuning,True,minilm,MMR + filter,TD,2025,0
+3,TD_AR_2025_c0018,0.685,TD,2025,Annual Report,MD&A,,23,Medium-Term (Fiscal Year 2029) Targets 1,q02,tuning,True,minilm,MMR + filter,TD,2025,0
+4,TD_AR_2025_c0224,0.73,TD,2025,Annual Report,Risk Management,liquidity,118,LIQUIDITY COVERAGE RATIO,q02,tuning,True,minilm,MMR + filter,TD,2025,1
+5,TD_AR_2025_c0501,0.627,TD,2025,Annual Report,Notes,capital,240,Condensed Consolidated Balance Sheet 1,q02,tuning,True,minilm,MMR + filter,TD,2025,0
+1,BMO_AR_2024_c0074,0.825,BMO,2024,Annual Report,MD&A,credit,58,Provision for Credit Losses,q03,tuning,True,minilm,MMR + filter,BMO,2024,0
+2,BMO_AIF_2024_c0000,0.77,BMO,2024,Annual Information Form,Front Matter,,1,BANK OF MONTREAL,q03,tuning,True,minilm,MMR + filter,BMO,2024,0
+3,BMO_AR_2024_c0225,0.768,BMO,2024,Annual Report,MD&A,,125,Total Allowance for Credit Losses (1) (2),q03,tuning,True,minilm,MMR + filter,BMO,2024,0
+4,BMO_AR_2024_c0068,0.773,BMO,2024,Annual Report,MD&A,,55,Review of Fourth Quarter 2024 Performance,q03,tuning,True,minilm,MMR + filter,BMO,2024,0
+5,BMO_AR_2024_c0396,0.782,BMO,2024,Annual Report,Notes,credit,206,Inter-Group Allocations,q03,tuning,True,minilm,MMR + filter,BMO,2024,0
+1,BNS_AR_2025_c0154,0.795,BNS,2025,Annual Report,Risk Management,climate,88,Climate Change,q04,tuning,True,minilm,MMR + filter,BNS,2025,1
+2,BNS_AIF_2025_c0000,0.682,BNS,2025,Annual Information Form,Front Matter,,1,TABLE OF CONTENTS,q04,tuning,True,minilm,MMR + filter,BNS,2025,0
+3,BNS_AR_2025_c0181,0.684,BNS,2025,Annual Report,Risk Management,,99,Credit spread risk,q04,tuning,True,minilm,MMR + filter,BNS,2025,0
+4,BNS_AR_2025_c0229,0.749,BNS,2025,Annual Report,Risk Management,climate,115,"Environmental, Social and Governance Risk",q04,tuning,True,minilm,MMR + filter,BNS,2025,1
+5,BNS_AR_2025_c0007,0.674,BNS,2025,Annual Report,Front Matter,,12,Commitment #35:,q04,tuning,True,minilm,MMR + filter,BNS,2025,0
+1,CIBC_AR_2024_c0156,0.736,CIBC,2024,Annual Report,Risk Management,,85,Trading activities,q05,tuning,True,minilm,MMR + filter,CIBC,2024,0
+2,CIBC_AR_2024_c0433,0.716,CIBC,2024,Annual Report,Notes,capital,194,Legal provisions,q05,tuning,True,minilm,MMR + filter,CIBC,2024,0
+3,CIBC_AR_2024_c0466,0.693,CIBC,2024,Annual Report,Other,,209,Common shares,q05,tuning,True,minilm,MMR + filter,CIBC,2024,0
+4,CIBC_AR_2024_c0324,0.699,CIBC,2024,Annual Report,Notes,,153,Note 4 Securities,q05,tuning,True,minilm,MMR + filter,CIBC,2024,0
+5,CIBC_AIF_2024_c0011,0.669,CIBC,2024,Annual Information Form,Capital Structure,,10,MARKET FOR SECURITIES (1),q05,tuning,True,minilm,MMR + filter,CIBC,2024,0
+1,TD_AR_2024_c0016,0.793,TD,2024,Annual Report,MD&A,regulatory,23,SIGNIFICANT EVENTS,q06,tuning,True,minilm,MMR + filter,TD,2024,1
+2,TD_AR_2024_c0403,0.648,TD,2024,Annual Report,Notes,,205,Interest Rate Benchmark Reform,q06,tuning,True,minilm,MMR + filter,TD,2024,0
+3,TD_AR_2024_c0479,0.668,TD,2024,Annual Report,Notes,,230,(c) LEGAL AND REGULATORY MATTERS,q06,tuning,True,minilm,MMR + filter,TD,2024,0
+4,TD_AR_2024_c0139,0.715,TD,2024,Annual Report,Risk Management,regulatory,86,Global Resolution of the Investigations into the Bank's U.S. BSA/AML Program,q06,tuning,True,minilm,MMR + filter,TD,2024,1
+5,TD_AR_2024_c0478,0.719,TD,2024,Annual Report,Notes,regulatory,229,(c) LEGAL AND REGULATORY MATTERS,q06,tuning,True,minilm,MMR + filter,TD,2024,0
+1,RBC_AR_2024_c0160,0.729,RBC,2024,Annual Report,Risk Management,operational,105,Information technology and cybersecurity risk,q07,tuning,True,minilm,MMR + filter,RBC,2024,1
+2,RBC_AIF_2024_c0043,0.713,RBC,2024,Annual Information Form,Other,,35,APPENDIX B - EXPLANATION OF RATINGS AND OUTLOOK,q07,tuning,True,minilm,MMR + filter,RBC,2024,0
+3,RBC_AIF_2024_c0015,0.719,RBC,2024,Annual Information Form,Risk Factors,climate,14,Environmental and Social Policies,q07,tuning,True,minilm,MMR + filter,RBC,2024,0
+4,RBC_AR_2024_c0133,0.67,RBC,2024,Annual Report,Risk Management,,91,Risk tolerance,q07,tuning,True,minilm,MMR + filter,RBC,2024,0
+5,RBC_AR_2024_c0111,0.702,RBC,2024,Annual Report,Risk Management,credit,78,Retail credit risk,q07,tuning,True,minilm,MMR + filter,RBC,2024,0
+1,BMO_AIF_2025_c0044,0.784,BMO,2025,Annual Information Form,Governance,,24,"(b) Moody's Investors Service (""Moody's"")",q08,tuning,True,minilm,MMR + filter,BMO,2025,1
+2,BMO_AIF_2025_c0000,0.732,BMO,2025,Annual Information Form,Front Matter,,1,BANK OF MONTREAL,q08,tuning,True,minilm,MMR + filter,BMO,2025,0
+3,BMO_AR_2025_c0118,0.695,BMO,2025,Annual Report,Risk Management,credit,82,Credit Quality Information,q08,tuning,True,minilm,MMR + filter,BMO,2025,0
+4,BMO_AR_2025_c0117,0.712,BMO,2025,Annual Report,Risk Management,,82,Wholesale Borrower Risk Rating Scale,q08,tuning,True,minilm,MMR + filter,BMO,2025,0
+5,BMO_AR_2025_c0025,0.721,BMO,2025,Annual Report,MD&A,,30,2025 Financial Performance Review,q08,tuning,True,minilm,MMR + filter,BMO,2025,0
+1,CIBC_AR_2025_c0105,0.729,CIBC,2025,Annual Report,Risk Management,,63,Top and emerging risks,q09,tuning,True,minilm,MMR + filter,CIBC,2025,1
+2,CIBC_AR_2025_c0112,0.688,CIBC,2025,Annual Report,Risk Management,regulatory,65,"Anti-money laundering, anti-terrorist financing and sanctions",q09,tuning,True,minilm,MMR + filter,CIBC,2025,1
+3,CIBC_AR_2025_c0107,0.657,CIBC,2025,Annual Report,Risk Management,climate,63,Climate risk,q09,tuning,True,minilm,MMR + filter,CIBC,2025,1
+4,CIBC_AR_2025_c0111,0.599,CIBC,2025,Annual Report,Risk Management,operational,65,Third-party risk,q09,tuning,True,minilm,MMR + filter,CIBC,2025,1
+5,CIBC_AR_2025_c0109,0.613,CIBC,2025,Annual Report,Risk Management,,64,Disintermediation risk,q09,tuning,True,minilm,MMR + filter,CIBC,2025,1
+1,BNS_AR_2024_c0176,0.797,BNS,2024,Annual Report,Risk Management,market,94,Market Risk,q10,tuning,True,minilm,MMR + filter,BNS,2024,1
+2,BNS_AIF_2024_c0023,0.767,BNS,2024,Annual Information Form,Capital Structure,,17,Prior Sales,q10,tuning,True,minilm,MMR + filter,BNS,2024,0
+3,BNS_AR_2024_c0183,0.764,BNS,2024,Annual Report,Risk Management,market,96,T50 Structural interest sensitivity,q10,tuning,True,minilm,MMR + filter,BNS,2024,0
+4,BNS_AR_2024_c0450,0.759,BNS,2024,Annual Report,Notes,,213,Risk management,q10,tuning,True,minilm,MMR + filter,BNS,2024,0
+5,BNS_AR_2024_c0154,0.748,BNS,2024,Annual Report,Risk Management,credit,84,Principal Risks - Financial,q10,tuning,True,minilm,MMR + filter,BNS,2024,0
+1,RBC_AR_2025_c0090,0.742,RBC,2025,Annual Report,Risk Management,,71,Top and emerging risks,h11,holdout,True,minilm,MMR + filter,RBC,2025,1
+2,RBC_AR_2025_c0091,0.714,RBC,2025,Annual Report,Risk Management,,72,Top & emerging risks Description,h11,holdout,True,minilm,MMR + filter,RBC,2025,1
+3,RBC_AR_2025_c0095,0.688,RBC,2025,Annual Report,Risk Management,regulatory,74,Top & emerging risks Description,h11,holdout,True,minilm,MMR + filter,RBC,2025,1
+4,RBC_AR_2025_c0092,0.637,RBC,2025,Annual Report,Risk Management,operational,72,Top & emerging risks Description,h11,holdout,True,minilm,MMR + filter,RBC,2025,1
+5,RBC_AR_2025_c0093,0.579,RBC,2025,Annual Report,Risk Management,,73,Top & emerging risks Description,h11,holdout,True,minilm,MMR + filter,RBC,2025,1
+1,TD_AR_2024_c0134,0.774,TD,2024,Annual Report,Risk Management,,86,TOP AND EMERGING RISKS,h12,holdout,True,minilm,MMR + filter,TD,2024,1
+2,TD_AR_2024_c0135,0.726,TD,2024,Annual Report,Risk Management,liquidity,86,General Business and Economic Conditions,h12,holdout,True,minilm,MMR + filter,TD,2024,1
+3,TD_AR_2024_c0153,0.703,TD,2024,Annual Report,Risk Management,regulatory,91,Conduct Risk,h12,holdout,True,minilm,MMR + filter,TD,2024,1
+4,TD_AR_2024_c0139,0.663,TD,2024,Annual Report,Risk Management,regulatory,86,Global Resolution of the Investigations into the Bank's U.S. BSA/AML Program,h12,holdout,True,minilm,MMR + filter,TD,2024,1
+5,TD_AR_2024_c0146,0.649,TD,2024,Annual Report,Risk Management,,89,TD's Schwab Equity Investment and Schwab IDA Agreement Exposes the Bank to Certain Risks,h12,holdout,True,minilm,MMR + filter,TD,2024,1
+1,BMO_AR_2025_c0190,0.797,BMO,2025,Annual Report,MD&A,regulatory,113,Other Regulatory Developments,h13,holdout,True,minilm,MMR + filter,BMO,2025,0
+2,BMO_AR_2025_c0376,0.751,BMO,2025,Annual Report,Notes,climate,205,Sustainability Reporting,h13,holdout,True,minilm,MMR + filter,BMO,2025,0
+3,BMO_AIF_2025_c0037,0.76,BMO,2025,Annual Information Form,Governance,,20,1.6 Financial Risk Management,h13,holdout,True,minilm,MMR + filter,BMO,2025,0
+4,BMO_AR_2025_c0115,0.655,BMO,2025,Annual Report,Risk Management,,81,Retail Credit Probability of Default Bands by Risk Rating,h13,holdout,True,minilm,MMR + filter,BMO,2025,0
+5,BMO_AR_2025_c0010,0.739,BMO,2025,Annual Report,MD&A,,18,Regulatory Filings,h13,holdout,True,minilm,MMR + filter,BMO,2025,0
+1,BNS_AR_2024_c0241,0.797,BNS,2024,Annual Report,MD&A,regulatory,118,Regulatory Developments,h14,holdout,True,minilm,MMR + filter,BNS,2024,0
+2,BNS_AIF_2024_c0009,0.794,BNS,2024,Annual Information Form,Legal & Regulatory,climate,10,"Environmental, Social and Governance Strategies",h14,holdout,True,minilm,MMR + filter,BNS,2024,0
+3,BNS_AR_2024_c0149,0.726,BNS,2024,Annual Report,Risk Management,,82,Top and emerging risks,h14,holdout,True,minilm,MMR + filter,BNS,2024,1
+4,BNS_AR_2024_c0000,0.762,BNS,2024,Annual Report,Front Matter,,1,"SCOTIABANK'S VISION IS TO BE OUR CLIENTS' MOST TRUSTED FINANCIAL PARTNER AND DELIVER SUSTAINABLE, PROFITABLE GROWTH",h14,holdout,True,minilm,MMR + filter,BNS,2024,0
+5,BNS_AR_2024_c0012,0.748,BNS,2024,Annual Report,MD&A,,19,Management's Discussion & Analysis,h14,holdout,True,minilm,MMR + filter,BNS,2024,0
+1,TD_AR_2025_c0017,0.764,TD,2025,Annual Report,MD&A,,23,Fiscal Year 2026 Targets 1,h15,holdout,True,minilm,MMR + filter,TD,2025,0
+2,TD_AR_2025_c0329,0.691,TD,2025,Annual Report,Notes,,175,Fair Value Hierarchy for Assets and Liabilities not carried at Fair Value,h15,holdout,True,minilm,MMR + filter,TD,2025,0
+3,TD_AR_2025_c0375,0.702,TD,2025,Annual Report,Notes,credit,193,Incremental Lifetime ECLs Impact,h15,holdout,True,minilm,MMR + filter,TD,2025,0
+4,TD_AIF_2025_c0005,0.69,TD,2025,Annual Information Form,Capital Structure,,6,Notes:,h15,holdout,True,minilm,MMR + filter,TD,2025,0
+5,TD_AR_2025_c0104,0.694,TD,2025,Annual Report,MD&A,credit,70,ALLOWANCE FOR CREDIT LOSSES,h15,holdout,True,minilm,MMR + filter,TD,2025,0
+1,BNS_AIF_2025_c0002,0.84,BNS,2025,Annual Information Form,Business,,5,GENERAL DEVELOPMENT OF THE BANK'S BUSINESS,h16,holdout,True,minilm,MMR + filter,BNS,2025,0
+2,BNS_AR_2025_c0280,0.801,BNS,2025,Annual Report,MD&A,,133,T84 Condensed Consolidated Statement of Income,h16,holdout,True,minilm,MMR + filter,BNS,2025,1
+3,BNS_AR_2025_c0452,0.778,BNS,2025,Annual Report,Notes,,213,(b) Reconciliation to statutory rate,h16,holdout,True,minilm,MMR + filter,BNS,2025,0
+4,BNS_AR_2025_c0341,0.769,BNS,2025,Annual Report,Notes,,170,5 Cash and Deposits with Financial Institutions,h16,holdout,True,minilm,MMR + filter,BNS,2025,0
+5,BNS_AIF_2025_c0000,0.773,BNS,2025,Annual Information Form,Front Matter,,1,TABLE OF CONTENTS,h16,holdout,True,minilm,MMR + filter,BNS,2025,0
+1,CIBC_AIF_2025_c0005,0.77,CIBC,2025,Annual Information Form,Business,,6,4. Balance Sheet Strength,h17,holdout,True,minilm,MMR + filter,CIBC,2025,1
+2,CIBC_AR_2025_c0031,0.725,CIBC,2025,Annual Report,MD&A,,22,Fourth quarter review,h17,holdout,True,minilm,MMR + filter,CIBC,2025,0
+3,CIBC_AR_2025_c0385,0.69,CIBC,2025,Annual Report,Notes,,176,Principal actuarial assumptions,h17,holdout,True,minilm,MMR + filter,CIBC,2025,0
+4,CIBC_AR_2025_c0159,0.699,CIBC,2025,Annual Report,Risk Management,liquidity,88,Funding,h17,holdout,True,minilm,MMR + filter,CIBC,2025,0
+5,CIBC_AR_2025_c0294,0.721,CIBC,2025,Annual Report,Notes,,140,Fair value of financial instruments,h17,holdout,True,minilm,MMR + filter,CIBC,2025,0
+1,BMO_AIF_2025_c0000,0.79,BMO,2025,Annual Information Form,Front Matter,,1,BANK OF MONTREAL,h18,holdout,True,minilm,MMR + filter,BMO,2025,0
+2,BMO_AR_2025_c0014,0.732,BMO,2025,Annual Report,MD&A,capital,23,Common Equity Tier 1 Ratio,h18,holdout,True,minilm,MMR + filter,BMO,2025,1
+3,BMO_AR_2025_c0145,0.72,BMO,2025,Annual Report,Risk Management,liquidity,93,Net Unencumbered Liquid Assets by Legal Entity,h18,holdout,True,minilm,MMR + filter,BMO,2025,0
+4,BMO_AR_2025_c0307,0.729,BMO,2025,Annual Report,Notes,,172,Note 12: Deposits,h18,holdout,True,minilm,MMR + filter,BMO,2025,0
+5,BMO_AR_2025_c0190,0.714,BMO,2025,Annual Report,MD&A,regulatory,113,Other Regulatory Developments,h18,holdout,True,minilm,MMR + filter,BMO,2025,0
+1,TD_AR_2024_c0365,0.843,TD,2024,Annual Report,Notes,credit,190,(d) ALLOWANCE FOR CREDIT LOSSES,h19,holdout,True,minilm,MMR + filter,TD,2024,0
+2,TD_AR_2024_c0489,0.772,TD,2024,Annual Report,Notes,credit,233,"Results by Business Segment 1,2",h19,holdout,True,minilm,MMR + filter,TD,2024,1
+3,TD_AR_2024_c0353,0.785,TD,2024,Annual Report,Notes,,186,(d) DEBT SECURITIES NET REALIZED GAINS (LOSSES),h19,holdout,True,minilm,MMR + filter,TD,2024,0
+4,TD_AR_2024_c0088,0.752,TD,2024,Annual Report,MD&A,credit,62,PROVISION FOR CREDIT LOSSES,h19,holdout,True,minilm,MMR + filter,TD,2024,0
+5,TD_AR_2024_c0110,0.797,TD,2024,Annual Report,MD&A,credit,73,ALLOWANCE FOR CREDIT LOSSES,h19,holdout,True,minilm,MMR + filter,TD,2024,0
+1,TD_AR_2025_c0349,0.709,TD,2025,Annual Report,Notes,,185,(c) EQUITY SECURITIES DESIGNATED AT FAIR VALUE THROUGH OTHER COMPREHENSIVE INCOME,h20,holdout,True,minilm,MMR + filter,TD,2025,0
+2,TD_AR_2025_c0467,0.684,TD,2025,Annual Report,Notes,,228,N O T E 2 4 EARNINGS PER SHARE |,h20,holdout,True,minilm,MMR + filter,TD,2025,0
+3,TD_AIF_2025_c0005,0.694,TD,2025,Annual Information Form,Capital Structure,,6,Notes:,h20,holdout,True,minilm,MMR + filter,TD,2025,0
+4,TD_AR_2025_c0425,0.66,TD,2025,Annual Report,Notes,,215,Shares and Other Equity Instruments Issued and Outstanding and Treasury Instruments Held,h20,holdout,True,minilm,MMR + filter,TD,2025,0
+5,TD_AR_2025_c0005,0.646,TD,2025,Annual Report,Front Matter,,8,Return on Common Equity 3,h20,holdout,True,minilm,MMR + filter,TD,2025,0
+1,CIBC_AR_2024_c0031,0.711,CIBC,2024,Annual Report,MD&A,,23,Non-interest income,h21,holdout,True,minilm,MMR + filter,CIBC,2024,0
+2,CIBC_AR_2024_c0243,0.684,CIBC,2024,Annual Report,Other,,117,Master netting agreement,h21,holdout,True,minilm,MMR + filter,CIBC,2024,0
+3,CIBC_AR_2024_c0201,0.703,CIBC,2024,Annual Report,MD&A,,105,Federal Deposit Insurance Corporation (FDIC) Special Assessment,h21,holdout,True,minilm,MMR + filter,CIBC,2024,0
+4,CIBC_AR_2024_c0226,0.672,CIBC,2024,Annual Report,Other,credit,116,Risk and capital glossary,h21,holdout,True,minilm,MMR + filter,CIBC,2024,0
+5,CIBC_AIF_2024_c0020,0.667,CIBC,2024,Annual Information Form,Other,,12,TRANSFER AGENT AND REGISTRAR,h21,holdout,True,minilm,MMR + filter,CIBC,2024,0
+1,RBC_AIF_2025_c0015,0.844,RBC,2025,Annual Information Form,Risk Factors,climate,14,Environmental and Social Policies,h22,holdout,True,minilm,MMR + filter,RBC,2025,0
+2,RBC_AR_2025_c0162,0.778,RBC,2025,Annual Report,Risk Management,regulatory,109,Sustainability-related legal and regulatory activity,h22,holdout,True,minilm,MMR + filter,RBC,2025,1
+3,RBC_AR_2025_c0165,0.772,RBC,2025,Annual Report,Risk Management,climate,111,Environmental and social risk,h22,holdout,True,minilm,MMR + filter,RBC,2025,1
+4,RBC_AIF_2025_c0042,0.752,RBC,2025,Annual Information Form,Other,,34,APPENDIX B - EXPLANATION OF RATINGS AND OUTLOOK,h22,holdout,True,minilm,MMR + filter,RBC,2025,0
+5,RBC_AR_2025_c0019,0.773,RBC,2025,Annual Report,MD&A,regulatory,27,Regulatory environment,h22,holdout,True,minilm,MMR + filter,RBC,2025,0
+1,BMO_AR_2024_c0103,0.786,BMO,2024,Annual Report,Risk Management,operational,71,Cyber and Information Security Risk,h23,holdout,True,minilm,MMR + filter,BMO,2024,1
+2,BMO_AIF_2024_c0035,0.704,BMO,2024,Annual Information Form,Governance,,21,1.6 Financial Risk Management,h23,holdout,True,minilm,MMR + filter,BMO,2024,0
+3,BMO_AR_2024_c0175,0.691,BMO,2024,Annual Report,Risk Management,,102,Operational Non-Financial Risk,h23,holdout,True,minilm,MMR + filter,BMO,2024,1
+4,BMO_AR_2024_c0185,0.707,BMO,2024,Annual Report,Risk Management,operational,105,Technology Risk,h23,holdout,True,minilm,MMR + filter,BMO,2024,1
+5,BMO_AIF_2024_c0007,0.684,BMO,2024,Annual Information Form,Business,climate,7,"Environmental, Social and Governance Issues",h23,holdout,True,minilm,MMR + filter,BMO,2024,0
+1,BNS_AR_2025_c0225,0.825,BNS,2025,Annual Report,Risk Management,regulatory,114,Principal Risks - Non-Financial,h24,holdout,True,minilm,MMR + filter,BNS,2025,1
+2,BNS_AR_2025_c0061,0.709,BNS,2025,Annual Report,MD&A,,43,Total revenue,h24,holdout,True,minilm,MMR + filter,BNS,2025,0
+3,BNS_AR_2025_c0206,0.72,BNS,2025,Annual Report,Risk Management,liquidity,107,Encumbered assets,h24,holdout,True,minilm,MMR + filter,BNS,2025,0
+4,BNS_AIF_2025_c0030,0.719,BNS,2025,Annual Information Form,Legal & Regulatory,,22,LEGAL PROCEEDINGS AND REGULATORY ACTIONS,h24,holdout,True,minilm,MMR + filter,BNS,2025,0
+5,BNS_AR_2025_c0150,0.725,BNS,2025,Annual Report,Risk Management,,85,Escalations,h24,holdout,True,minilm,MMR + filter,BNS,2025,1
+1,CIBC_AR_2025_c0154,0.833,CIBC,2025,Annual Report,Risk Management,,85,Restrictions on the flow of funds,h25,holdout,True,minilm,MMR + filter,CIBC,,0
+2,CIBC_AR_2024_c0172,0.825,CIBC,2024,Annual Report,Risk Management,liquidity,94,Funding,h25,holdout,True,minilm,MMR + filter,CIBC,,1
+3,CIBC_AR_2025_c0345,0.767,CIBC,2025,Annual Report,Notes,market,161,Market risk,h25,holdout,True,minilm,MMR + filter,CIBC,,0
+4,CIBC_AR_2024_c0163,0.766,CIBC,2024,Annual Report,Risk Management,liquidity,89,Liquidity risk,h25,holdout,True,minilm,MMR + filter,CIBC,,1
+5,CIBC_AR_2025_c0416,0.77,CIBC,2025,Annual Report,Notes,credit,188,Note 26 Financial instruments - disclosures,h25,holdout,True,minilm,MMR + filter,CIBC,,1
+1,RBC_AR_2025_c0024,0.742,RBC,2025,Annual Report,MD&A,,29,Adjusted results,h26,holdout,True,minilm,MMR + filter,RBC,2025,0
+2,RBC_AR_2025_c0116,0.696,RBC,2025,Annual Report,Risk Management,market,86,2025 vs. 2024,h26,holdout,True,minilm,MMR + filter,RBC,2025,1
+3,RBC_AIF_2025_c0042,0.726,RBC,2025,Annual Information Form,Other,,34,APPENDIX B - EXPLANATION OF RATINGS AND OUTLOOK,h26,holdout,True,minilm,MMR + filter,RBC,2025,0
+4,RBC_AR_2025_c0359,0.717,RBC,2025,Annual Report,Notes,credit,207,Lease payments,h26,holdout,True,minilm,MMR + filter,RBC,2025,0
+5,RBC_AR_2025_c0405,0.737,RBC,2025,Annual Report,Notes,,226,Weighted average assumptions,h26,holdout,True,minilm,MMR + filter,RBC,2025,0
+1,TD_AR_2025_c0022,0.744,TD,2025,Annual Report,MD&A,regulatory,25,Update on the Remediation of the U.S. Bank Secrecy Act/ Anti-Money Laundering Program and Enterprise AML Program,h27,holdout,True,minilm,MMR + filter,TD,2025,0
+2,TD_AR_2025_c0067,0.697,TD,2025,Annual Report,MD&A,,50,REVIEW OF FINANCIAL PERFORMANCE,h27,holdout,True,minilm,MMR + filter,TD,2025,0
+3,TD_AR_2025_c0134,0.74,TD,2025,Annual Report,Risk Management,regulatory,85,Remediation of the Bank's U.S. BSA/AML Program and Enterprise AML Program,h27,holdout,True,minilm,MMR + filter,TD,2025,1
+4,TD_AR_2025_c0024,0.73,TD,2025,Annual Report,MD&A,regulatory,26,Strengthening of the Bank's Enterprise AML Program,h27,holdout,True,minilm,MMR + filter,TD,2025,1
+5,TD_AR_2025_c0132,0.713,TD,2025,Annual Report,Risk Management,regulatory,84,Remediation of the Bank's U.S. BSA/AML Program and Enterprise AML Program,h27,holdout,True,minilm,MMR + filter,TD,2025,1
+1,BMO_AR_2024_c0271,0.793,BMO,2024,Annual Report,Notes,,150,"Interest, Dividend and Fee Income",h28,holdout,True,minilm,MMR + filter,BMO,2024,0
+2,BMO_AIF_2024_c0000,0.792,BMO,2024,Annual Information Form,Front Matter,,1,BANK OF MONTREAL,h28,holdout,True,minilm,MMR + filter,BMO,2024,0
+3,BMO_AR_2024_c0068,0.788,BMO,2024,Annual Report,MD&A,,55,Review of Fourth Quarter 2024 Performance,h28,holdout,True,minilm,MMR + filter,BMO,2024,0
+4,BMO_AR_2024_c0028,0.786,BMO,2024,Annual Report,MD&A,,28,2024 Financial Performance Review,h28,holdout,True,minilm,MMR + filter,BMO,2024,0
+5,BMO_AR_2024_c0397,0.767,BMO,2024,Annual Report,Notes,,206,Geographic Information,h28,holdout,True,minilm,MMR + filter,BMO,2024,1
+1,RBC_AR_2025_c0218,0.719,RBC,2025,Annual Report,MD&A,capital,137,Tier 1 capital and Tier 1 capital ratio,h29,holdout,True,minilm,MMR + filter,RBC,2024;2025,0
+2,RBC_AIF_2025_c0003,0.713,RBC,2025,Annual Information Form,Business,,6,Three Year History,h29,holdout,True,minilm,MMR + filter,RBC,2024;2025,0
+3,RBC_AR_2025_c0394,0.711,RBC,2025,Annual Report,Notes,,222,Maturity schedule,h29,holdout,True,minilm,MMR + filter,RBC,2024;2025,0
+4,RBC_AR_2025_c0290,0.677,RBC,2025,Annual Report,Notes,liquidity,174,Transfers between fair value hierarchy levels for instruments carried at fair value on a recurring basis,h29,holdout,True,minilm,MMR + filter,RBC,2024;2025,0
+5,RBC_AR_2024_c0353,0.686,RBC,2024,Annual Report,Notes,market,203,Interest rate benchmark reform,h29,holdout,True,minilm,MMR + filter,RBC,2024;2025,0
+1,BNS_AR_2025_c0491,0.716,BNS,2025,Annual Report,Financial Statements,credit,230,(iii) Credit quality of retail exposures,h30,holdout,False,minilm,MMR + filter,BNS,2025,0
+2,BNS_AR_2025_c0175,0.714,BNS,2025,Annual Report,Risk Management,,97,"T47 Distribution of residential mortgages by remaining amortization periods, and by geographic areas (1)",h30,holdout,False,minilm,MMR + filter,BNS,2025,0
+3,BNS_AR_2025_c0042,0.664,BNS,2025,Annual Report,MD&A,,33,Impact of Closed Divestitures,h30,holdout,False,minilm,MMR + filter,BNS,2025,0
+4,BNS_AR_2025_c0255,0.662,BNS,2025,Annual Report,MD&A,credit,124,T65 Gross impaired loans by geographic segment,h30,holdout,False,minilm,MMR + filter,BNS,2025,0
+5,BNS_AR_2025_c0137,0.66,BNS,2025,Annual Report,Capital Management,operational,76,Securitizations,h30,holdout,False,minilm,MMR + filter,BNS,2025,0
+1,RBC_AR_2025_c0174,0.774,RBC,2025,Annual Report,Capital Management,capital,116,"Regulatory capital, TLAC available, RWA, capital and TLAC ratios",q01,tuning,True,qwen3,top-k,RBC,2025,1
+2,RBC_AR_2025_c0023,0.767,RBC,2025,Annual Report,MD&A,,28,Financial performance,q01,tuning,True,qwen3,top-k,RBC,2025,1
+3,CIBC_AR_2025_c0016,0.761,CIBC,2025,Annual Report,MD&A,capital,16,1. Common Equity Tier 1 (CET1) ratio,q01,tuning,True,qwen3,top-k,RBC,2025,0
+4,RBC_AR_2025_c0001,0.747,RBC,2025,Annual Report,Front Matter,,5,Financial performance metrics,q01,tuning,True,qwen3,top-k,RBC,2025,1
+5,RBC_AR_2025_c0173,0.731,RBC,2025,Annual Report,Capital Management,capital,116,"Regulatory capital, TLAC available, RWA, capital and TLAC ratios",q01,tuning,True,qwen3,top-k,RBC,2025,1
+1,TD_AR_2025_c0224,0.779,TD,2025,Annual Report,Risk Management,liquidity,118,LIQUIDITY COVERAGE RATIO,q02,tuning,True,qwen3,top-k,TD,2025,1
+2,TD_AR_2025_c0225,0.776,TD,2025,Annual Report,Risk Management,liquidity,119,LIQUIDITY COVERAGE RATIO,q02,tuning,True,qwen3,top-k,TD,2025,1
+3,TD_AR_2024_c0223,0.761,TD,2024,Annual Report,Risk Management,liquidity,120,LIQUIDITY COVERAGE RATIO,q02,tuning,True,qwen3,top-k,TD,2025,0
+4,TD_AR_2024_c0213,0.732,TD,2024,Annual Report,Risk Management,liquidity,115,Liquidity Risk,q02,tuning,True,qwen3,top-k,TD,2025,0
+5,TD_AR_2024_c0214,0.71,TD,2024,Annual Report,Risk Management,liquidity,116,HOW TD MANAGES LIQUIDITY RISK,q02,tuning,True,qwen3,top-k,TD,2025,0
+1,BMO_AR_2025_c0069,0.818,BMO,2025,Annual Report,MD&A,credit,57,Provision for Credit Losses,q03,tuning,True,qwen3,top-k,BMO,2024,1
+2,BMO_AR_2024_c0074,0.784,BMO,2024,Annual Report,MD&A,credit,58,Provision for Credit Losses,q03,tuning,True,qwen3,top-k,BMO,2024,0
+3,BMO_AR_2024_c0037,0.772,BMO,2024,Annual Report,MD&A,,32,Total Provision for Credit Losses,q03,tuning,True,qwen3,top-k,BMO,2024,1
+4,BMO_AR_2024_c0069,0.772,BMO,2024,Annual Report,MD&A,credit,56,Provision for Credit Losses,q03,tuning,True,qwen3,top-k,BMO,2024,0
+5,BMO_AR_2024_c0062,0.75,BMO,2024,Annual Report,MD&A,,51,Revenue by Line of Business (teb) (2),q03,tuning,True,qwen3,top-k,BMO,2024,0
+1,BNS_AR_2024_c0225,0.753,BNS,2024,Annual Report,Risk Management,climate,111,Risk Management,q04,tuning,True,qwen3,top-k,BNS,2025,0
+2,BNS_AR_2025_c0230,0.753,BNS,2025,Annual Report,Risk Management,climate,116,Risk Management,q04,tuning,True,qwen3,top-k,BNS,2025,1
+3,BNS_AR_2024_c0008,0.707,BNS,2024,Annual Report,Front Matter,,15,SOCIAL,q04,tuning,True,qwen3,top-k,BNS,2025,0
+4,BNS_AR_2025_c0008,0.687,BNS,2025,Annual Report,Front Matter,,14,Our thanks,q04,tuning,True,qwen3,top-k,BNS,2025,1
+5,BNS_AR_2024_c0007,0.685,BNS,2024,Annual Report,Front Matter,climate,15,ESG Highlights,q04,tuning,True,qwen3,top-k,BNS,2025,0
+1,CIBC_AR_2024_c0157,0.758,CIBC,2024,Annual Report,Risk Management,market,85,Value-at-risk,q05,tuning,True,qwen3,top-k,CIBC,2024,1
+2,CIBC_AR_2024_c0282,0.722,CIBC,2024,Annual Report,Financial Statements,,132,Consolidated statement of cash flows,q05,tuning,True,qwen3,top-k,CIBC,2024,0
+3,CIBC_AR_2024_c0319,0.719,CIBC,2024,Annual Report,Notes,,150,Financial instruments carried on the consolidated balance sheet at fair value,q05,tuning,True,qwen3,top-k,CIBC,2024,0
+4,CIBC_AR_2024_c0317,0.717,CIBC,2024,Annual Report,Notes,,149,Financial instruments carried on the consolidated balance sheet at fair value,q05,tuning,True,qwen3,top-k,CIBC,2024,0
+5,RBC_AR_2024_c0125,0.715,RBC,2024,Annual Report,Risk Management,market,86,2024 vs. 2023,q05,tuning,True,qwen3,top-k,CIBC,2024,0
+1,TD_AR_2024_c0016,0.817,TD,2024,Annual Report,MD&A,regulatory,23,SIGNIFICANT EVENTS,q06,tuning,True,qwen3,top-k,TD,2024,1
+2,TD_AR_2024_c0138,0.807,TD,2024,Annual Report,Risk Management,regulatory,86,Global Resolution of the Investigations into the Bank's U.S. BSA/AML Program,q06,tuning,True,qwen3,top-k,TD,2024,1
+3,TD_AR_2024_c0139,0.775,TD,2024,Annual Report,Risk Management,regulatory,86,Global Resolution of the Investigations into the Bank's U.S. BSA/AML Program,q06,tuning,True,qwen3,top-k,TD,2024,1
+4,TD_AR_2024_c0017,0.774,TD,2024,Annual Report,MD&A,,23,Key Terms of the Global Resolution,q06,tuning,True,qwen3,top-k,TD,2024,1
+5,TD_AIF_2024_c0038,0.763,TD,2024,Annual Information Form,Legal & Regulatory,,26,LEGAL PROCEEDINGS AND REGULATORY ACTIONS,q06,tuning,True,qwen3,top-k,TD,2024,0
+1,RBC_AR_2024_c0167,0.801,RBC,2024,Annual Report,Risk Management,,108,Overview of other risks,q07,tuning,True,qwen3,top-k,RBC,2024,0
+2,RBC_AIF_2024_c0014,0.762,RBC,2024,Annual Information Form,Risk Factors,,14,Risk Factors,q07,tuning,True,qwen3,top-k,RBC,2024,0
+3,RBC_AR_2025_c0160,0.757,RBC,2025,Annual Report,Risk Management,,109,Overview of other risks,q07,tuning,True,qwen3,top-k,RBC,2024,0
+4,RBC_AR_2024_c0160,0.757,RBC,2024,Annual Report,Risk Management,operational,105,Information technology and cybersecurity risk,q07,tuning,True,qwen3,top-k,RBC,2024,1
+5,RBC_AR_2024_c0016,0.75,RBC,2024,Annual Report,MD&A,,22,Table of contents,q07,tuning,True,qwen3,top-k,RBC,2024,0
+1,BMO_AIF_2025_c0022,0.817,BMO,2025,Annual Information Form,Capital Structure,,12,Ratings,q08,tuning,True,qwen3,top-k,BMO,2025,1
+2,BMO_AIF_2024_c0018,0.777,BMO,2024,Annual Information Form,Capital Structure,,12,Ratings,q08,tuning,True,qwen3,top-k,BMO,2025,0
+3,BMO_AR_2025_c0117,0.74,BMO,2025,Annual Report,Risk Management,,82,Wholesale Borrower Risk Rating Scale,q08,tuning,True,qwen3,top-k,BMO,2025,0
+4,BMO_AIF_2025_c0000,0.739,BMO,2025,Annual Information Form,Front Matter,,1,BANK OF MONTREAL,q08,tuning,True,qwen3,top-k,BMO,2025,0
+5,BMO_AR_2025_c0149,0.714,BMO,2025,Annual Report,Risk Management,regulatory,95,Regulatory Developments,q08,tuning,True,qwen3,top-k,BMO,2025,0
+1,CIBC_AIF_2025_c0003,0.806,CIBC,2025,Annual Information Form,Risk Factors,,5,Risk Factors,q09,tuning,True,qwen3,top-k,CIBC,2025,0
+2,CIBC_AR_2025_c0344,0.778,CIBC,2025,Annual Report,Notes,,161,Risk,q09,tuning,True,qwen3,top-k,CIBC,2025,0
+3,CIBC_AIF_2024_c0003,0.742,CIBC,2024,Annual Information Form,Risk Factors,,5,Risk Factors,q09,tuning,True,qwen3,top-k,CIBC,2025,0
+4,CIBC_AR_2025_c0407,0.734,CIBC,2025,Annual Report,Notes,credit,184,Credit exposure by country of ultimate risk,q09,tuning,True,qwen3,top-k,CIBC,2025,0
+5,CIBC_AR_2024_c0064,0.723,CIBC,2024,Annual Report,MD&A,,41,Our focus for 2025,q09,tuning,True,qwen3,top-k,CIBC,2025,0
+1,BNS_AR_2024_c0182,0.711,BNS,2024,Annual Report,Risk Management,market,96,Management's Discussion and Analysis,q10,tuning,True,qwen3,top-k,BNS,2024,1
+2,BNS_AR_2024_c0183,0.696,BNS,2024,Annual Report,Risk Management,market,96,T50 Structural interest sensitivity,q10,tuning,True,qwen3,top-k,BNS,2024,0
+3,BNS_AR_2025_c0188,0.691,BNS,2025,Annual Report,Risk Management,market,101,T50 Structural interest sensitivity*,q10,tuning,True,qwen3,top-k,BNS,2024,0
+4,BNS_AR_2025_c0187,0.681,BNS,2025,Annual Report,Risk Management,market,100,Interest rate risk,q10,tuning,True,qwen3,top-k,BNS,2024,0
+5,BNS_AR_2024_c0363,0.673,BNS,2024,Annual Report,Notes,market,179,Equity risk,q10,tuning,True,qwen3,top-k,BNS,2024,0
+1,RBC_AR_2025_c0160,0.854,RBC,2025,Annual Report,Risk Management,,109,Overview of other risks,h11,holdout,True,qwen3,top-k,RBC,2025,0
+2,RBC_AIF_2025_c0014,0.806,RBC,2025,Annual Information Form,Risk Factors,,14,Risk Factors,h11,holdout,True,qwen3,top-k,RBC,2025,0
+3,RBC_AR_2024_c0167,0.795,RBC,2024,Annual Report,Risk Management,,108,Overview of other risks,h11,holdout,True,qwen3,top-k,RBC,2025,0
+4,RBC_AR_2025_c0015,0.785,RBC,2025,Annual Report,MD&A,,24,Table of contents,h11,holdout,True,qwen3,top-k,RBC,2025,0
+5,RBC_AR_2025_c0004,0.763,RBC,2025,Annual Report,Front Matter,,6,Our 2025 results,h11,holdout,True,qwen3,top-k,RBC,2025,0
+1,TD_AR_2024_c0134,0.828,TD,2024,Annual Report,Risk Management,,86,TOP AND EMERGING RISKS,h12,holdout,True,qwen3,top-k,TD,2024,1
+2,TD_AIF_2024_c0007,0.82,TD,2024,Annual Information Form,Risk Factors,,6,Risk Factors,h12,holdout,True,qwen3,top-k,TD,2024,0
+3,TD_AR_2024_c0133,0.806,TD,2024,Annual Report,Risk Management,,86,RISK FACTORS AND MANAGEMENT,h12,holdout,True,qwen3,top-k,TD,2024,1
+4,TD_AR_2024_c0149,0.798,TD,2024,Annual Report,Risk Management,operational,90,Data Risk,h12,holdout,True,qwen3,top-k,TD,2024,1
+5,TD_AR_2025_c0129,0.776,TD,2025,Annual Report,Risk Management,,84,TOP AND EMERGING RISKS,h12,holdout,True,qwen3,top-k,TD,2024,0
+1,BMO_AR_2024_c0101,0.802,BMO,2024,Annual Report,Risk Management,,70,Risks That May Affect Future Results,h13,holdout,True,qwen3,top-k,BMO,2025,0
+2,BMO_AR_2025_c0010,0.789,BMO,2025,Annual Report,MD&A,,18,Regulatory Filings,h13,holdout,True,qwen3,top-k,BMO,2025,0
+3,BMO_AR_2025_c0096,0.78,BMO,2025,Annual Report,Risk Management,,69,Risks That May Affect Future Results,h13,holdout,True,qwen3,top-k,BMO,2025,1
+4,BMO_AIF_2025_c0012,0.778,BMO,2025,Annual Information Form,Risk Factors,,7,Risk Factors,h13,holdout,True,qwen3,top-k,BMO,2025,0
+5,BMO_AR_2024_c0011,0.755,BMO,2024,Annual Report,MD&A,,16,Regulatory Filings,h13,holdout,True,qwen3,top-k,BMO,2025,0
+1,BNS_AR_2024_c0005,0.73,BNS,2024,Annual Report,Front Matter,,11,Looking Ahead,h14,holdout,True,qwen3,top-k,BNS,2024,0
+2,BNS_AR_2024_c0220,0.701,BNS,2024,Annual Report,Risk Management,regulatory,109,Principal Risks - Non-Financial,h14,holdout,True,qwen3,top-k,BNS,2024,0
+3,BNS_AR_2024_c0000,0.695,BNS,2024,Annual Report,Front Matter,,1,"SCOTIABANK'S VISION IS TO BE OUR CLIENTS' MOST TRUSTED FINANCIAL PARTNER AND DELIVER SUSTAINABLE, PROFITABLE GROWTH",h14,holdout,True,qwen3,top-k,BNS,2024,0
+4,BNS_AR_2024_c0228,0.694,BNS,2024,Annual Report,Risk Management,reputational,111,Reputational Risk,h14,holdout,True,qwen3,top-k,BNS,2024,0
+5,BNS_AR_2025_c0225,0.678,BNS,2025,Annual Report,Risk Management,regulatory,114,Principal Risks - Non-Financial,h14,holdout,True,qwen3,top-k,BNS,2024,0
+1,TD_AR_2025_c0506,0.747,TD,2025,Annual Report,Notes,capital,242,Other Statistics - IFRS Reported 1,h15,holdout,True,qwen3,top-k,TD,2025,1
+2,TD_AR_2025_c0495,0.742,TD,2025,Annual Report,Notes,capital,237,Regulatory Capital Position,h15,holdout,True,qwen3,top-k,TD,2025,1
+3,TD_AR_2025_c0110,0.741,TD,2025,Annual Report,MD&A,,74,Capital Position,h15,holdout,True,qwen3,top-k,TD,2025,1
+4,TD_AR_2025_c0001,0.733,TD,2025,Annual Report,Front Matter,,4,Financial performance and shareholder value,h15,holdout,True,qwen3,top-k,TD,2025,1
+5,TD_AR_2025_c0018,0.73,TD,2025,Annual Report,MD&A,,23,Medium-Term (Fiscal Year 2029) Targets 1,h15,holdout,True,qwen3,top-k,TD,2025,0
+1,BNS_AR_2025_c0000,0.725,BNS,2025,Annual Report,Front Matter,,1,2025 ANNUAL REPORT,h16,holdout,True,qwen3,top-k,BNS,2025,0
+2,BNS_AR_2025_c0072,0.707,BNS,2025,Annual Report,MD&A,,48,T23A Adjusted Canadian Banking financial performance (1),h16,holdout,True,qwen3,top-k,BNS,2025,0
+3,BNS_AR_2025_c0019,0.697,BNS,2025,Annual Report,MD&A,,24,"For the year ended October 31, 2025 (1)",h16,holdout,True,qwen3,top-k,BNS,2025,1
+4,BNS_AR_2025_c0309,0.696,BNS,2025,Annual Report,Financial Statements,,151,Consolidated Statement of Comprehensive Income,h16,holdout,True,qwen3,top-k,BNS,2025,1
+5,BNS_AR_2025_c0308,0.694,BNS,2025,Annual Report,Financial Statements,,150,Consolidated Statement of Income,h16,holdout,True,qwen3,top-k,BNS,2025,1
+1,CIBC_AIF_2025_c0005,0.815,CIBC,2025,Annual Information Form,Business,,6,4. Balance Sheet Strength,h17,holdout,True,qwen3,top-k,CIBC,2025,1
+2,CIBC_AR_2025_c0431,0.748,CIBC,2025,Annual Report,Notes,capital,196,Select financial measures,h17,holdout,True,qwen3,top-k,CIBC,2025,0
+3,CIBC_AR_2025_c0427,0.747,CIBC,2025,Annual Report,Notes,capital,194,Select financial measures,h17,holdout,True,qwen3,top-k,CIBC,2025,0
+4,CIBC_AR_2025_c0018,0.742,CIBC,2025,Annual Report,MD&A,,17,Financial highlights,h17,holdout,True,qwen3,top-k,CIBC,2025,1
+5,CIBC_AR_2025_c0155,0.728,CIBC,2025,Annual Report,Risk Management,liquidity,85,Liquidity coverage ratio,h17,holdout,True,qwen3,top-k,CIBC,2025,1
+1,BMO_AR_2025_c0014,0.857,BMO,2025,Annual Report,MD&A,capital,23,Common Equity Tier 1 Ratio,h18,holdout,True,qwen3,top-k,BMO,2025,1
+2,BMO_AR_2024_c0016,0.818,BMO,2024,Annual Report,MD&A,capital,21,Common Equity Tier 1 Ratio,h18,holdout,True,qwen3,top-k,BMO,2025,0
+3,BMO_AR_2025_c0085,0.797,BMO,2025,Annual Report,Capital Management,capital,63,Regulatory Capital and Total Loss Absorbing Capacity Review,h18,holdout,True,qwen3,top-k,BMO,2025,1
+4,BMO_AR_2024_c0090,0.756,BMO,2024,Annual Report,Capital Management,capital,64,Regulatory Capital and Total Loss Absorbing Capacity Review,h18,holdout,True,qwen3,top-k,BMO,2025,0
+5,BMO_AR_2025_c0337,0.733,BMO,2025,Annual Report,Notes,capital,187,"Regulatory Capital and Total Loss Absorbing Capacity Measures, Risk-Weighted Assets and Leverage Exposures (1)",h18,holdout,True,qwen3,top-k,BMO,2025,1
+1,TD_AR_2024_c0365,0.738,TD,2024,Annual Report,Notes,credit,190,(d) ALLOWANCE FOR CREDIT LOSSES,h19,holdout,True,qwen3,top-k,TD,2024,0
+2,TD_AR_2024_c0366,0.723,TD,2024,Annual Report,Notes,credit,190,Allowance for Credit Losses,h19,holdout,True,qwen3,top-k,TD,2024,1
+3,TD_AR_2024_c0088,0.712,TD,2024,Annual Report,MD&A,credit,62,PROVISION FOR CREDIT LOSSES,h19,holdout,True,qwen3,top-k,TD,2024,0
+4,TD_AR_2024_c0114,0.697,TD,2024,Annual Report,MD&A,credit,75,PROVISION FOR CREDIT LOSSES,h19,holdout,True,qwen3,top-k,TD,2024,1
+5,TD_AR_2024_c0115,0.689,TD,2024,Annual Report,MD&A,credit,76,"| T A B L E 3 7 PROVISION FOR CREDIT LOSSES BY GEOGRAPHY 1,2,3",h19,holdout,True,qwen3,top-k,TD,2024,1
+1,TD_AIF_2025_c0004,0.771,TD,2025,Annual Information Form,Capital Structure,,6,DIVIDENDS 1,h20,holdout,True,qwen3,top-k,TD,2025,1
+2,TD_AR_2025_c0505,0.712,TD,2025,Annual Report,Notes,capital,242,Ten-year Statistical Review,h20,holdout,True,qwen3,top-k,TD,2025,0
+3,TD_AR_2025_c0291,0.708,TD,2025,Annual Report,Financial Statements,,155,Consolidated Statement of Income,h20,holdout,True,qwen3,top-k,TD,2025,0
+4,TD_AR_2024_c0437,0.704,TD,2024,Annual Report,Notes,,216,DIVIDENDS,h20,holdout,True,qwen3,top-k,TD,2025,0
+5,TD_AR_2025_c0001,0.7,TD,2025,Annual Report,Front Matter,,4,Financial performance and shareholder value,h20,holdout,True,qwen3,top-k,TD,2025,0
+1,CIBC_AIF_2024_c0010,0.713,CIBC,2024,Annual Information Form,Capital Structure,liquidity,8,Liquidity and Credit Ratings,h21,holdout,True,qwen3,top-k,CIBC,2024,1
+2,CIBC_AIF_2024_c0024,0.708,CIBC,2024,Annual Information Form,Other,,15,Fitch,h21,holdout,True,qwen3,top-k,CIBC,2024,0
+3,CIBC_AIF_2025_c0010,0.7,CIBC,2025,Annual Information Form,Capital Structure,liquidity,8,Liquidity and Credit Ratings,h21,holdout,True,qwen3,top-k,CIBC,2024,0
+4,CIBC_AIF_2024_c0027,0.698,CIBC,2024,Annual Information Form,Other,,16,Short-term debt,h21,holdout,True,qwen3,top-k,CIBC,2024,0
+5,CIBC_AIF_2024_c0023,0.679,CIBC,2024,Annual Information Form,Other,,14,ADDITIONAL INFORMATION,h21,holdout,True,qwen3,top-k,CIBC,2024,0
+1,RBC_AR_2025_c0160,0.802,RBC,2025,Annual Report,Risk Management,,109,Overview of other risks,h22,holdout,True,qwen3,top-k,RBC,2025,0
+2,RBC_AR_2024_c0176,0.787,RBC,2024,Annual Report,Risk Management,climate,112,Climate risk,h22,holdout,True,qwen3,top-k,RBC,2025,0
+3,RBC_AR_2025_c0167,0.772,RBC,2025,Annual Report,Risk Management,climate,112,Climate-related risk,h22,holdout,True,qwen3,top-k,RBC,2025,1
+4,RBC_AR_2024_c0167,0.756,RBC,2024,Annual Report,Risk Management,,108,Overview of other risks,h22,holdout,True,qwen3,top-k,RBC,2025,0
+5,RBC_AIF_2025_c0014,0.754,RBC,2025,Annual Information Form,Risk Factors,,14,Risk Factors,h22,holdout,True,qwen3,top-k,RBC,2025,0
+1,BMO_AR_2024_c0103,0.874,BMO,2024,Annual Report,Risk Management,operational,71,Cyber and Information Security Risk,h23,holdout,True,qwen3,top-k,BMO,2024,1
+2,BMO_AR_2025_c0169,0.816,BMO,2025,Annual Report,Risk Management,operational,102,Information Security (including Cyber) Risk,h23,holdout,True,qwen3,top-k,BMO,2024,0
+3,BMO_AR_2024_c0181,0.806,BMO,2024,Annual Report,Risk Management,operational,104,Business Continuity Risk,h23,holdout,True,qwen3,top-k,BMO,2024,1
+4,BMO_AR_2025_c0097,0.791,BMO,2025,Annual Report,Risk Management,operational,70,Cyber and Information Security Risk,h23,holdout,True,qwen3,top-k,BMO,2024,0
+5,BMO_AR_2024_c0101,0.718,BMO,2024,Annual Report,Risk Management,,70,Risks That May Affect Future Results,h23,holdout,True,qwen3,top-k,BMO,2024,0
+1,BNS_AR_2025_c0225,0.87,BNS,2025,Annual Report,Risk Management,regulatory,114,Principal Risks - Non-Financial,h24,holdout,True,qwen3,top-k,BNS,2025,1
+2,BNS_AR_2024_c0220,0.861,BNS,2024,Annual Report,Risk Management,regulatory,109,Principal Risks - Non-Financial,h24,holdout,True,qwen3,top-k,BNS,2025,0
+3,BMO_AR_2025_c0165,0.717,BMO,2025,Annual Report,Risk Management,regulatory,101,"Anti-Money Laundering, Terrorist Financing and Sanctions Risk",h24,holdout,True,qwen3,top-k,BNS,2025,0
+4,CIBC_AR_2025_c0112,0.711,CIBC,2025,Annual Report,Risk Management,regulatory,65,"Anti-money laundering, anti-terrorist financing and sanctions",h24,holdout,True,qwen3,top-k,BNS,2025,0
+5,BMO_AR_2024_c0179,0.704,BMO,2024,Annual Report,Risk Management,regulatory,103,"Anti-Money Laundering, Terrorist Financing and Sanctions Risk",h24,holdout,True,qwen3,top-k,BNS,2025,0
+1,CIBC_AR_2024_c0163,0.86,CIBC,2024,Annual Report,Risk Management,liquidity,89,Liquidity risk,h25,holdout,True,qwen3,top-k,CIBC,,1
+2,CIBC_AR_2025_c0150,0.852,CIBC,2025,Annual Report,Risk Management,liquidity,83,Liquidity risk,h25,holdout,True,qwen3,top-k,CIBC,,1
+3,CIBC_AR_2024_c0164,0.795,CIBC,2024,Annual Report,Risk Management,,89,Risk appetite,h25,holdout,True,qwen3,top-k,CIBC,,1
+4,CIBC_AR_2025_c0151,0.788,CIBC,2025,Annual Report,Risk Management,,83,Risk appetite,h25,holdout,True,qwen3,top-k,CIBC,,1
+5,CIBC_AR_2024_c0172,0.777,CIBC,2024,Annual Report,Risk Management,liquidity,94,Funding,h25,holdout,True,qwen3,top-k,CIBC,,1
+1,RBC_AR_2025_c0116,0.731,RBC,2025,Annual Report,Risk Management,market,86,2025 vs. 2024,h26,holdout,True,qwen3,top-k,RBC,2025,1
+2,RBC_AR_2025_c0004,0.719,RBC,2025,Annual Report,Front Matter,,6,Our 2025 results,h26,holdout,True,qwen3,top-k,RBC,2025,0
+3,RBC_AR_2025_c0115,0.708,RBC,2025,Annual Report,Risk Management,market,86,Market risk measures - FVTPL positions,h26,holdout,True,qwen3,top-k,RBC,2025,1
+4,RBC_AR_2025_c0067,0.696,RBC,2025,Annual Report,MD&A,,54,Financial performance,h26,holdout,True,qwen3,top-k,RBC,2025,0
+5,RBC_AR_2024_c0125,0.683,RBC,2024,Annual Report,Risk Management,market,86,2024 vs. 2023,h26,holdout,True,qwen3,top-k,RBC,2025,0
+1,TD_AR_2025_c0006,0.841,TD,2025,Annual Report,Front Matter,regulatory,9,A Closer Look: Progress on TD's Anti-Money Laundering (AML) Program,h27,holdout,True,qwen3,top-k,TD,2025,0
+2,TD_AR_2025_c0132,0.757,TD,2025,Annual Report,Risk Management,regulatory,84,Remediation of the Bank's U.S. BSA/AML Program and Enterprise AML Program,h27,holdout,True,qwen3,top-k,TD,2025,1
+3,TD_AR_2024_c0067,0.75,TD,2024,Annual Report,MD&A,,51,KEY PRIORITIES FOR 2025,h27,holdout,True,qwen3,top-k,TD,2025,0
+4,TD_AR_2025_c0021,0.747,TD,2025,Annual Report,MD&A,regulatory,24,UPDATE ON THE REMEDIATION OF THE U.S. BANK SECRECY ACT/ANTI-MONEY LAUNDERING PROGRAM AND ENTERPRISE AML PROGRAM,h27,holdout,True,qwen3,top-k,TD,2025,1
+5,TD_AR_2024_c0023,0.744,TD,2024,Annual Report,MD&A,regulatory,27,Remediation of U.S. BSA/AML Program,h27,holdout,True,qwen3,top-k,TD,2025,0
+1,BMO_AR_2024_c0246,0.747,BMO,2024,Annual Report,Financial Statements,,136,Consolidated Statement of Income,h28,holdout,True,qwen3,top-k,BMO,2024,1
+2,BMO_AR_2025_c0068,0.737,BMO,2025,Annual Report,MD&A,,56,Net Income,h28,holdout,True,qwen3,top-k,BMO,2024,0
+3,BMO_AR_2024_c0028,0.726,BMO,2024,Annual Report,MD&A,,28,2024 Financial Performance Review,h28,holdout,True,qwen3,top-k,BMO,2024,0
+4,BMO_AR_2024_c0061,0.724,BMO,2024,Annual Report,MD&A,,51,BMO Capital Markets (1),h28,holdout,True,qwen3,top-k,BMO,2024,0
+5,BMO_AR_2024_c0018,0.712,BMO,2024,Annual Report,MD&A,,22,Financial Highlights,h28,holdout,True,qwen3,top-k,BMO,2024,1
+1,RBC_AR_2025_c0023,0.761,RBC,2025,Annual Report,MD&A,,28,Financial performance,h29,holdout,True,qwen3,top-k,RBC,2024;2025,1
+2,RBC_AR_2025_c0176,0.74,RBC,2025,Annual Report,Capital Management,capital,118,2025 vs. 2024,h29,holdout,True,qwen3,top-k,RBC,2024;2025,0
+3,CIBC_AR_2025_c0016,0.738,CIBC,2025,Annual Report,MD&A,capital,16,1. Common Equity Tier 1 (CET1) ratio,h29,holdout,True,qwen3,top-k,RBC,2024;2025,0
+4,RBC_AR_2025_c0174,0.737,RBC,2025,Annual Report,Capital Management,capital,116,"Regulatory capital, TLAC available, RWA, capital and TLAC ratios",h29,holdout,True,qwen3,top-k,RBC,2024;2025,1
+5,CIBC_AR_2025_c0080,0.728,CIBC,2025,Annual Report,Capital Management,capital,48,CET1 ratio,h29,holdout,True,qwen3,top-k,RBC,2024;2025,0
+1,BNS_AR_2025_c0003,0.682,BNS,2025,Annual Report,Front Matter,,5,Grow and Scale in Priority Markets,h30,holdout,False,qwen3,top-k,BNS,2025,0
+2,BNS_AR_2025_c0069,0.633,BNS,2025,Annual Report,MD&A,,47,Canadian Banking,h30,holdout,False,qwen3,top-k,BNS,2025,0
+3,BNS_AR_2025_c0384,0.629,BNS,2025,Annual Report,Notes,credit,190,(b) Loans and acceptances outstanding by geography (1),h30,holdout,False,qwen3,top-k,BNS,2025,0
+4,BNS_AR_2024_c0005,0.617,BNS,2024,Annual Report,Front Matter,,11,Looking Ahead,h30,holdout,False,qwen3,top-k,BNS,2025,0
+5,BNS_AIF_2025_c0003,0.616,BNS,2025,Annual Information Form,Business,,5,DESCRIPTION OF THE BANK'S BUSINESS,h30,holdout,False,qwen3,top-k,BNS,2025,0
+1,RBC_AR_2025_c0174,0.776,RBC,2025,Annual Report,Capital Management,capital,116,"Regulatory capital, TLAC available, RWA, capital and TLAC ratios",q01,tuning,True,qwen3,MMR,RBC,2025,1
+2,RBC_AR_2025_c0023,0.768,RBC,2025,Annual Report,MD&A,,28,Financial performance,q01,tuning,True,qwen3,MMR,RBC,2025,1
+3,CIBC_AR_2025_c0016,0.762,CIBC,2025,Annual Report,MD&A,capital,16,1. Common Equity Tier 1 (CET1) ratio,q01,tuning,True,qwen3,MMR,RBC,2025,0
+4,RBC_AR_2025_c0394,0.708,RBC,2025,Annual Report,Notes,,222,Maturity schedule,q01,tuning,True,qwen3,MMR,RBC,2025,0
+5,RBC_AR_2025_c0004,0.726,RBC,2025,Annual Report,Front Matter,,6,Our 2025 results,q01,tuning,True,qwen3,MMR,RBC,2025,0
+1,TD_AR_2025_c0224,0.779,TD,2025,Annual Report,Risk Management,liquidity,118,LIQUIDITY COVERAGE RATIO,q02,tuning,True,qwen3,MMR,TD,2025,1
+2,TD_AR_2025_c0278,0.647,TD,2025,Annual Report,Other,,146,FINANCIAL RESULTS,q02,tuning,True,qwen3,MMR,TD,2025,0
+3,TD_AR_2025_c0217,0.696,TD,2025,Annual Report,Risk Management,liquidity,115,T A B L E 4 6 SUMMARY OF LIQUID ASSETS BY TYPE AND CURRENCY |,q02,tuning,True,qwen3,MMR,TD,2025,0
+4,TD_AR_2024_c0213,0.732,TD,2024,Annual Report,Risk Management,liquidity,115,Liquidity Risk,q02,tuning,True,qwen3,MMR,TD,2025,0
+5,TD_AR_2025_c0495,0.705,TD,2025,Annual Report,Notes,capital,237,Regulatory Capital Position,q02,tuning,True,qwen3,MMR,TD,2025,0
+1,BMO_AR_2025_c0069,0.819,BMO,2025,Annual Report,MD&A,credit,57,Provision for Credit Losses,q03,tuning,True,qwen3,MMR,BMO,2024,1
+2,BMO_AR_2024_c0062,0.75,BMO,2024,Annual Report,MD&A,,51,Revenue by Line of Business (teb) (2),q03,tuning,True,qwen3,MMR,BMO,2024,0
+3,BMO_AR_2024_c0069,0.773,BMO,2024,Annual Report,MD&A,credit,56,Provision for Credit Losses,q03,tuning,True,qwen3,MMR,BMO,2024,0
+4,BMO_AR_2024_c0063,0.745,BMO,2024,Annual Report,MD&A,,53,"Corporate Services, including Technology and Operations (1)",q03,tuning,True,qwen3,MMR,BMO,2024,0
+5,BMO_AR_2024_c0282,0.699,BMO,2024,Annual Report,Notes,credit,154,Credit Risk Exposure,q03,tuning,True,qwen3,MMR,BMO,2024,0
+1,BNS_AR_2025_c0230,0.756,BNS,2025,Annual Report,Risk Management,climate,116,Risk Management,q04,tuning,True,qwen3,MMR,BNS,2025,1
+2,BNS_AR_2024_c0005,0.685,BNS,2024,Annual Report,Front Matter,,11,Looking Ahead,q04,tuning,True,qwen3,MMR,BNS,2025,0
+3,CIBC_AR_2025_c0107,0.681,CIBC,2025,Annual Report,Risk Management,climate,63,Climate risk,q04,tuning,True,qwen3,MMR,BNS,2025,0
+4,BNS_AR_2024_c0008,0.709,BNS,2024,Annual Report,Front Matter,,15,SOCIAL,q04,tuning,True,qwen3,MMR,BNS,2025,0
+5,BNS_AR_2025_c0233,0.662,BNS,2025,Annual Report,Risk Management,reputational,117,Reputational Risk,q04,tuning,True,qwen3,MMR,BNS,2025,0
+1,CIBC_AR_2024_c0157,0.758,CIBC,2024,Annual Report,Risk Management,market,85,Value-at-risk,q05,tuning,True,qwen3,MMR,CIBC,2024,1
+2,CIBC_AR_2024_c0282,0.723,CIBC,2024,Annual Report,Financial Statements,,132,Consolidated statement of cash flows,q05,tuning,True,qwen3,MMR,CIBC,2024,0
+3,RBC_AR_2024_c0125,0.716,RBC,2024,Annual Report,Risk Management,market,86,2024 vs. 2023,q05,tuning,True,qwen3,MMR,CIBC,2024,0
+4,CIBC_AR_2024_c0158,0.696,CIBC,2024,Annual Report,Risk Management,market,86,Back-testing,q05,tuning,True,qwen3,MMR,CIBC,2024,1
+5,CIBC_AR_2024_c0317,0.719,CIBC,2024,Annual Report,Notes,,149,Financial instruments carried on the consolidated balance sheet at fair value,q05,tuning,True,qwen3,MMR,CIBC,2024,0
+1,TD_AR_2024_c0016,0.815,TD,2024,Annual Report,MD&A,regulatory,23,SIGNIFICANT EVENTS,q06,tuning,True,qwen3,MMR,TD,2024,1
+2,TD_AR_2024_c0005,0.723,TD,2024,Annual Report,Front Matter,,7,People & Talent,q06,tuning,True,qwen3,MMR,TD,2024,0
+3,TD_AIF_2024_c0038,0.762,TD,2024,Annual Information Form,Legal & Regulatory,,26,LEGAL PROCEEDINGS AND REGULATORY ACTIONS,q06,tuning,True,qwen3,MMR,TD,2024,0
+4,TD_AR_2024_c0138,0.805,TD,2024,Annual Report,Risk Management,regulatory,86,Global Resolution of the Investigations into the Bank's U.S. BSA/AML Program,q06,tuning,True,qwen3,MMR,TD,2024,1
+5,TD_AR_2024_c0017,0.774,TD,2024,Annual Report,MD&A,,23,Key Terms of the Global Resolution,q06,tuning,True,qwen3,MMR,TD,2024,1
+1,RBC_AR_2024_c0167,0.801,RBC,2024,Annual Report,Risk Management,,108,Overview of other risks,q07,tuning,True,qwen3,MMR,RBC,2024,0
+2,CIBC_AR_2024_c0119,0.697,CIBC,2024,Annual Report,Risk Management,operational,70,"Technology, information and cyber security risk",q07,tuning,True,qwen3,MMR,RBC,2024,0
+3,RBC_AR_2024_c0160,0.756,RBC,2024,Annual Report,Risk Management,operational,105,Information technology and cybersecurity risk,q07,tuning,True,qwen3,MMR,RBC,2024,1
+4,RBC_AR_2024_c0096,0.746,RBC,2024,Annual Report,Risk Management,regulatory,69,Top & emerging risks Description,q07,tuning,True,qwen3,MMR,RBC,2024,1
+5,RBC_AR_2024_c0016,0.751,RBC,2024,Annual Report,MD&A,,22,Table of contents,q07,tuning,True,qwen3,MMR,RBC,2024,0
+1,BMO_AIF_2025_c0022,0.817,BMO,2025,Annual Information Form,Capital Structure,,12,Ratings,q08,tuning,True,qwen3,MMR,BMO,2025,1
+2,BMO_AIF_2025_c0000,0.738,BMO,2025,Annual Information Form,Front Matter,,1,BANK OF MONTREAL,q08,tuning,True,qwen3,MMR,BMO,2025,0
+3,BMO_AR_2025_c0117,0.739,BMO,2025,Annual Report,Risk Management,,82,Wholesale Borrower Risk Rating Scale,q08,tuning,True,qwen3,MMR,BMO,2025,0
+4,TD_AIF_2025_c0046,0.708,TD,2025,Annual Information Form,Other,,32,"Description of ratings, as disclosed by Moody's Investors Service on its public website",q08,tuning,True,qwen3,MMR,BMO,2025,0
+5,BMO_AR_2025_c0260,0.714,BMO,2025,Annual Report,Notes,credit,151,Credit Risk Exposure,q08,tuning,True,qwen3,MMR,BMO,2025,0
+1,CIBC_AIF_2025_c0003,0.808,CIBC,2025,Annual Information Form,Risk Factors,,5,Risk Factors,q09,tuning,True,qwen3,MMR,CIBC,2025,0
+2,RBC_AR_2025_c0092,0.693,RBC,2025,Annual Report,Risk Management,operational,72,Top & emerging risks Description,q09,tuning,True,qwen3,MMR,CIBC,2025,0
+3,CIBC_AR_2025_c0407,0.736,CIBC,2025,Annual Report,Notes,credit,184,Credit exposure by country of ultimate risk,q09,tuning,True,qwen3,MMR,CIBC,2025,0
+4,CIBC_AR_2025_c0105,0.703,CIBC,2025,Annual Report,Risk Management,,63,Top and emerging risks,q09,tuning,True,qwen3,MMR,CIBC,2025,1
+5,CIBC_AR_2025_c0005,0.71,CIBC,2025,Annual Report,Front Matter,,8,Continuity and commitment to our strategy,q09,tuning,True,qwen3,MMR,CIBC,2025,0
+1,BNS_AR_2024_c0182,0.711,BNS,2024,Annual Report,Risk Management,market,96,Management's Discussion and Analysis,q10,tuning,True,qwen3,MMR,BNS,2024,1
+2,BNS_AIF_2024_c0003,0.662,BNS,2024,Annual Information Form,Business,,5,DESCRIPTION OF THE BANK'S BUSINESS,q10,tuning,True,qwen3,MMR,BNS,2024,0
+3,BNS_AR_2024_c0225,0.67,BNS,2024,Annual Report,Risk Management,climate,111,Risk Management,q10,tuning,True,qwen3,MMR,BNS,2024,0
+4,BNS_AR_2024_c0195,0.653,BNS,2024,Annual Report,Risk Management,market,99,Derivative instruments and structured transactions,q10,tuning,True,qwen3,MMR,BNS,2024,0
+5,BNS_AR_2024_c0363,0.674,BNS,2024,Annual Report,Notes,market,179,Equity risk,q10,tuning,True,qwen3,MMR,BNS,2024,0
+1,RBC_AR_2025_c0160,0.858,RBC,2025,Annual Report,Risk Management,,109,Overview of other risks,h11,holdout,True,qwen3,MMR,RBC,2025,0
+2,RBC_AR_2025_c0004,0.764,RBC,2025,Annual Report,Front Matter,,6,Our 2025 results,h11,holdout,True,qwen3,MMR,RBC,2025,0
+3,RBC_AR_2025_c0095,0.74,RBC,2025,Annual Report,Risk Management,regulatory,74,Top & emerging risks Description,h11,holdout,True,qwen3,MMR,RBC,2025,1
+4,RBC_AR_2025_c0015,0.788,RBC,2025,Annual Report,MD&A,,24,Table of contents,h11,holdout,True,qwen3,MMR,RBC,2025,0
+5,RBC_AR_2025_c0091,0.712,RBC,2025,Annual Report,Risk Management,,72,Top & emerging risks Description,h11,holdout,True,qwen3,MMR,RBC,2025,1
+1,TD_AR_2024_c0134,0.827,TD,2024,Annual Report,Risk Management,,86,TOP AND EMERGING RISKS,h12,holdout,True,qwen3,MMR,TD,2024,1
+2,TD_AR_2024_c0277,0.762,TD,2024,Annual Report,MD&A,,148,FINANCIAL RESULTS,h12,holdout,True,qwen3,MMR,TD,2024,0
+3,TD_AR_2024_c0133,0.805,TD,2024,Annual Report,Risk Management,,86,RISK FACTORS AND MANAGEMENT,h12,holdout,True,qwen3,MMR,TD,2024,1
+4,TD_AR_2024_c0149,0.798,TD,2024,Annual Report,Risk Management,operational,90,Data Risk,h12,holdout,True,qwen3,MMR,TD,2024,1
+5,TD_AIF_2024_c0007,0.82,TD,2024,Annual Information Form,Risk Factors,,6,Risk Factors,h12,holdout,True,qwen3,MMR,TD,2024,0
+1,BMO_AR_2024_c0101,0.801,BMO,2024,Annual Report,Risk Management,,70,Risks That May Affect Future Results,h13,holdout,True,qwen3,MMR,BMO,2025,0
+2,BMO_AR_2025_c0043,0.696,BMO,2025,Annual Report,MD&A,,40,Business Environment and Outlook,h13,holdout,True,qwen3,MMR,BMO,2025,0
+3,BMO_AR_2025_c0010,0.79,BMO,2025,Annual Report,MD&A,,18,Regulatory Filings,h13,holdout,True,qwen3,MMR,BMO,2025,0
+4,BMO_AIF_2025_c0012,0.78,BMO,2025,Annual Information Form,Risk Factors,,7,Risk Factors,h13,holdout,True,qwen3,MMR,BMO,2025,0
+5,BMO_AR_2025_c0096,0.782,BMO,2025,Annual Report,Risk Management,,69,Risks That May Affect Future Results,h13,holdout,True,qwen3,MMR,BMO,2025,1
+1,BNS_AR_2024_c0005,0.731,BNS,2024,Annual Report,Front Matter,,11,Looking Ahead,h14,holdout,True,qwen3,MMR,BNS,2024,0
+2,BNS_AR_2024_c0149,0.674,BNS,2024,Annual Report,Risk Management,,82,Top and emerging risks,h14,holdout,True,qwen3,MMR,BNS,2024,1
+3,BNS_AR_2024_c0220,0.699,BNS,2024,Annual Report,Risk Management,regulatory,109,Principal Risks - Non-Financial,h14,holdout,True,qwen3,MMR,BNS,2024,0
+4,BNS_AR_2024_c0012,0.668,BNS,2024,Annual Report,MD&A,,19,Management's Discussion & Analysis,h14,holdout,True,qwen3,MMR,BNS,2024,0
+5,BNS_AR_2024_c0228,0.694,BNS,2024,Annual Report,Risk Management,reputational,111,Reputational Risk,h14,holdout,True,qwen3,MMR,BNS,2024,0
+1,TD_AR_2025_c0506,0.747,TD,2025,Annual Report,Notes,capital,242,Other Statistics - IFRS Reported 1,h15,holdout,True,qwen3,MMR,TD,2025,1
+2,CIBC_AR_2025_c0016,0.715,CIBC,2025,Annual Report,MD&A,capital,16,1. Common Equity Tier 1 (CET1) ratio,h15,holdout,True,qwen3,MMR,TD,2025,0
+3,TD_AR_2025_c0004,0.715,TD,2025,Annual Report,Front Matter,,7,Chair of the Board's Message,h15,holdout,True,qwen3,MMR,TD,2025,0
+4,TD_AR_2025_c0018,0.73,TD,2025,Annual Report,MD&A,,23,Medium-Term (Fiscal Year 2029) Targets 1,h15,holdout,True,qwen3,MMR,TD,2025,0
+5,TD_AR_2025_c0507,0.707,TD,2025,Annual Report,Notes,capital,242,Other Statistics - IFRS Reported 1,h15,holdout,True,qwen3,MMR,TD,2025,0
+1,BNS_AR_2025_c0000,0.724,BNS,2025,Annual Report,Front Matter,,1,2025 ANNUAL REPORT,h16,holdout,True,qwen3,MMR,BNS,2025,0
+2,BNS_AR_2025_c0269,0.679,BNS,2025,Annual Report,MD&A,,130,T77 Provision for income and other taxes,h16,holdout,True,qwen3,MMR,BNS,2025,0
+3,BNS_AR_2025_c0309,0.698,BNS,2025,Annual Report,Financial Statements,,151,Consolidated Statement of Comprehensive Income,h16,holdout,True,qwen3,MMR,BNS,2025,1
+4,BNS_AR_2025_c0473,0.658,BNS,2025,Annual Report,Notes,,222,Scotiabank principal pension plan,h16,holdout,True,qwen3,MMR,BNS,2025,0
+5,BNS_AR_2025_c0025,0.682,BNS,2025,Annual Report,MD&A,,27,Canadian Banking,h16,holdout,True,qwen3,MMR,BNS,2025,0
+1,CIBC_AIF_2025_c0005,0.815,CIBC,2025,Annual Information Form,Business,,6,4. Balance Sheet Strength,h17,holdout,True,qwen3,MMR,CIBC,2025,1
+2,CIBC_AR_2025_c0159,0.722,CIBC,2025,Annual Report,Risk Management,liquidity,88,Funding,h17,holdout,True,qwen3,MMR,CIBC,2025,0
+3,CIBC_AR_2025_c0063,0.726,CIBC,2025,Annual Report,MD&A,,41,Results (1),h17,holdout,True,qwen3,MMR,CIBC,2025,0
+4,CIBC_AR_2025_c0019,0.707,CIBC,2025,Annual Report,MD&A,,17,Financial highlights,h17,holdout,True,qwen3,MMR,CIBC,2025,0
+5,CIBC_AR_2025_c0427,0.747,CIBC,2025,Annual Report,Notes,capital,194,Select financial measures,h17,holdout,True,qwen3,MMR,CIBC,2025,0
+1,BMO_AR_2025_c0014,0.859,BMO,2025,Annual Report,MD&A,capital,23,Common Equity Tier 1 Ratio,h18,holdout,True,qwen3,MMR,BMO,2025,1
+2,BMO_AR_2025_c0085,0.8,BMO,2025,Annual Report,Capital Management,capital,63,Regulatory Capital and Total Loss Absorbing Capacity Review,h18,holdout,True,qwen3,MMR,BMO,2025,1
+3,BMO_AR_2024_c0016,0.818,BMO,2024,Annual Report,MD&A,capital,21,Common Equity Tier 1 Ratio,h18,holdout,True,qwen3,MMR,BMO,2025,0
+4,BMO_AR_2025_c0010,0.704,BMO,2025,Annual Report,MD&A,,18,Regulatory Filings,h18,holdout,True,qwen3,MMR,BMO,2025,0
+5,BMO_AR_2025_c0198,0.713,BMO,2025,Annual Report,MD&A,,117,TABLE 61 (continued),h18,holdout,True,qwen3,MMR,BMO,2025,0
+1,TD_AR_2024_c0365,0.738,TD,2024,Annual Report,Notes,credit,190,(d) ALLOWANCE FOR CREDIT LOSSES,h19,holdout,True,qwen3,MMR,TD,2024,0
+2,TD_AR_2024_c0027,0.675,TD,2024,Annual Report,MD&A,,30,b) Restructuring Charges,h19,holdout,True,qwen3,MMR,TD,2024,0
+3,TD_AR_2024_c0088,0.71,TD,2024,Annual Report,MD&A,credit,62,PROVISION FOR CREDIT LOSSES,h19,holdout,True,qwen3,MMR,TD,2024,0
+4,TD_AR_2024_c0291,0.676,TD,2024,Annual Report,Financial Statements,,158,Consolidated Statement of Comprehensive Income,h19,holdout,True,qwen3,MMR,TD,2024,0
+5,TD_AR_2024_c0221,0.663,TD,2024,Annual Report,Risk Management,liquidity,120,CREDIT RATINGS,h19,holdout,True,qwen3,MMR,TD,2024,0
+1,TD_AIF_2025_c0004,0.773,TD,2025,Annual Information Form,Capital Structure,,6,DIVIDENDS 1,h20,holdout,True,qwen3,MMR,TD,2025,1
+2,TD_AR_2025_c0504,0.663,TD,2025,Annual Report,Notes,capital,241,Condensed Consolidated Statement of Income - Reported 1,h20,holdout,True,qwen3,MMR,TD,2025,0
+3,TD_AR_2025_c0001,0.702,TD,2025,Annual Report,Front Matter,,4,Financial performance and shareholder value,h20,holdout,True,qwen3,MMR,TD,2025,0
+4,TD_AR_2025_c0505,0.715,TD,2025,Annual Report,Notes,capital,242,Ten-year Statistical Review,h20,holdout,True,qwen3,MMR,TD,2025,0
+5,TD_AR_2025_c0463,0.656,TD,2025,Annual Report,Notes,,226,Provision for (Recovery of) Income Taxes,h20,holdout,True,qwen3,MMR,TD,2025,0
+1,CIBC_AIF_2024_c0010,0.715,CIBC,2024,Annual Information Form,Capital Structure,liquidity,8,Liquidity and Credit Ratings,h21,holdout,True,qwen3,MMR,CIBC,2024,1
+2,CIBC_AR_2024_c0029,0.646,CIBC,2024,Annual Report,MD&A,,22,2024 Financial results review,h21,holdout,True,qwen3,MMR,CIBC,2024,0
+3,CIBC_AR_2024_c0181,0.655,CIBC,2024,Annual Report,Risk Management,regulatory,97,Anti-money laundering/anti-terrorist financing,h21,holdout,True,qwen3,MMR,CIBC,2024,0
+4,CIBC_AIF_2024_c0024,0.71,CIBC,2024,Annual Information Form,Other,,15,Fitch,h21,holdout,True,qwen3,MMR,CIBC,2024,0
+5,CIBC_AR_2024_c0283,0.659,CIBC,2024,Annual Report,Notes,,133,Notes to the consolidated financial statements,h21,holdout,True,qwen3,MMR,CIBC,2024,0
+1,RBC_AR_2025_c0160,0.808,RBC,2025,Annual Report,Risk Management,,109,Overview of other risks,h22,holdout,True,qwen3,MMR,RBC,2025,0
+2,RBC_AR_2024_c0176,0.789,RBC,2024,Annual Report,Risk Management,climate,112,Climate risk,h22,holdout,True,qwen3,MMR,RBC,2025,0
+3,RBC_AR_2025_c0007,0.711,RBC,2025,Annual Report,Front Matter,,10,Thank you,h22,holdout,True,qwen3,MMR,RBC,2025,0
+4,CIBC_AIF_2025_c0002,0.679,CIBC,2025,Annual Information Form,Business,climate,5,Environmental and Social Policies,h22,holdout,True,qwen3,MMR,RBC,2025,0
+5,RBC_AR_2025_c0015,0.757,RBC,2025,Annual Report,MD&A,,24,Table of contents,h22,holdout,True,qwen3,MMR,RBC,2025,0
+1,BMO_AR_2024_c0103,0.874,BMO,2024,Annual Report,Risk Management,operational,71,Cyber and Information Security Risk,h23,holdout,True,qwen3,MMR,BMO,2024,1
+2,BMO_AR_2025_c0169,0.816,BMO,2025,Annual Report,Risk Management,operational,102,Information Security (including Cyber) Risk,h23,holdout,True,qwen3,MMR,BMO,2024,0
+3,BMO_AR_2024_c0181,0.808,BMO,2024,Annual Report,Risk Management,operational,104,Business Continuity Risk,h23,holdout,True,qwen3,MMR,BMO,2024,1
+4,BMO_AIF_2024_c0008,0.701,BMO,2024,Annual Information Form,Risk Factors,,7,Risk Factors,h23,holdout,True,qwen3,MMR,BMO,2024,0
+5,BMO_AR_2024_c0406,0.703,BMO,2024,Annual Report,Other,operational,210,Personal Information Security,h23,holdout,True,qwen3,MMR,BMO,2024,0
+1,BNS_AR_2025_c0225,0.871,BNS,2025,Annual Report,Risk Management,regulatory,114,Principal Risks - Non-Financial,h24,holdout,True,qwen3,MMR,BNS,2025,1
+2,BNS_AR_2024_c0220,0.859,BNS,2024,Annual Report,Risk Management,regulatory,109,Principal Risks - Non-Financial,h24,holdout,True,qwen3,MMR,BNS,2025,0
+3,BNS_AR_2024_c0005,0.67,BNS,2024,Annual Report,Front Matter,,11,Looking Ahead,h24,holdout,True,qwen3,MMR,BNS,2025,0
+4,CIBC_AR_2025_c0112,0.71,CIBC,2025,Annual Report,Risk Management,regulatory,65,"Anti-money laundering, anti-terrorist financing and sanctions",h24,holdout,True,qwen3,MMR,BNS,2025,0
+5,BNS_AR_2024_c0225,0.657,BNS,2024,Annual Report,Risk Management,climate,111,Risk Management,h24,holdout,True,qwen3,MMR,BNS,2025,0
+1,CIBC_AR_2024_c0163,0.858,CIBC,2024,Annual Report,Risk Management,liquidity,89,Liquidity risk,h25,holdout,True,qwen3,MMR,CIBC,,1
+2,CIBC_AR_2025_c0344,0.753,CIBC,2025,Annual Report,Notes,,161,Risk,h25,holdout,True,qwen3,MMR,CIBC,,0
+3,CIBC_AR_2025_c0159,0.774,CIBC,2025,Annual Report,Risk Management,liquidity,88,Funding,h25,holdout,True,qwen3,MMR,CIBC,,1
+4,CIBC_AR_2024_c0164,0.795,CIBC,2024,Annual Report,Risk Management,,89,Risk appetite,h25,holdout,True,qwen3,MMR,CIBC,,1
+5,CIBC_AIF_2024_c0010,0.711,CIBC,2024,Annual Information Form,Capital Structure,liquidity,8,Liquidity and Credit Ratings,h25,holdout,True,qwen3,MMR,CIBC,,0
+1,RBC_AR_2025_c0116,0.732,RBC,2025,Annual Report,Risk Management,market,86,2025 vs. 2024,h26,holdout,True,qwen3,MMR,RBC,2025,1
+2,RBC_AR_2025_c0004,0.721,RBC,2025,Annual Report,Front Matter,,6,Our 2025 results,h26,holdout,True,qwen3,MMR,RBC,2025,0
+3,RBC_AIF_2025_c0025,0.682,RBC,2025,Annual Information Form,Capital Structure,,21,Trading Price and Volume,h26,holdout,True,qwen3,MMR,RBC,2025,0
+4,RBC_AR_2025_c0115,0.709,RBC,2025,Annual Report,Risk Management,market,86,Market risk measures - FVTPL positions,h26,holdout,True,qwen3,MMR,RBC,2025,1
+5,RBC_AR_2025_c0160,0.68,RBC,2025,Annual Report,Risk Management,,109,Overview of other risks,h26,holdout,True,qwen3,MMR,RBC,2025,0
+1,TD_AR_2025_c0006,0.844,TD,2025,Annual Report,Front Matter,regulatory,9,A Closer Look: Progress on TD's Anti-Money Laundering (AML) Program,h27,holdout,True,qwen3,MMR,TD,2025,0
+2,TD_AR_2024_c0067,0.751,TD,2024,Annual Report,MD&A,,51,KEY PRIORITIES FOR 2025,h27,holdout,True,qwen3,MMR,TD,2025,0
+3,TD_AR_2025_c0474,0.734,TD,2025,Annual Report,Notes,regulatory,229,(c) LEGAL AND REGULATORY MATTERS,h27,holdout,True,qwen3,MMR,TD,2025,0
+4,TD_AR_2025_c0004,0.744,TD,2025,Annual Report,Front Matter,,7,Chair of the Board's Message,h27,holdout,True,qwen3,MMR,TD,2025,0
+5,TD_AR_2025_c0021,0.75,TD,2025,Annual Report,MD&A,regulatory,24,UPDATE ON THE REMEDIATION OF THE U.S. BANK SECRECY ACT/ANTI-MONEY LAUNDERING PROGRAM AND ENTERPRISE AML PROGRAM,h27,holdout,True,qwen3,MMR,TD,2025,1
+1,BMO_AR_2024_c0246,0.749,BMO,2024,Annual Report,Financial Statements,,136,Consolidated Statement of Income,h28,holdout,True,qwen3,MMR,BMO,2024,1
+2,BMO_AR_2025_c0068,0.739,BMO,2025,Annual Report,MD&A,,56,Net Income,h28,holdout,True,qwen3,MMR,BMO,2024,0
+3,BMO_AR_2024_c0028,0.728,BMO,2024,Annual Report,MD&A,,28,2024 Financial Performance Review,h28,holdout,True,qwen3,MMR,BMO,2024,0
+4,BMO_AR_2024_c0052,0.704,BMO,2024,Annual Report,MD&A,,42,2024 Achievements,h28,holdout,True,qwen3,MMR,BMO,2024,0
+5,BMO_AR_2024_c0062,0.711,BMO,2024,Annual Report,MD&A,,51,Revenue by Line of Business (teb) (2),h28,holdout,True,qwen3,MMR,BMO,2024,0
+1,RBC_AR_2025_c0023,0.759,RBC,2025,Annual Report,MD&A,,28,Financial performance,h29,holdout,True,qwen3,MMR,RBC,2024;2025,1
+2,CIBC_AR_2025_c0016,0.735,CIBC,2025,Annual Report,MD&A,capital,16,1. Common Equity Tier 1 (CET1) ratio,h29,holdout,True,qwen3,MMR,RBC,2024;2025,0
+3,RBC_AR_2025_c0174,0.737,RBC,2025,Annual Report,Capital Management,capital,116,"Regulatory capital, TLAC available, RWA, capital and TLAC ratios",h29,holdout,True,qwen3,MMR,RBC,2024;2025,1
+4,RBC_AR_2025_c0176,0.738,RBC,2025,Annual Report,Capital Management,capital,118,2025 vs. 2024,h29,holdout,True,qwen3,MMR,RBC,2024;2025,0
+5,RBC_AR_2024_c0017,0.699,RBC,2024,Annual Report,MD&A,,23,Overview and outlook,h29,holdout,True,qwen3,MMR,RBC,2024;2025,0
+1,BNS_AR_2025_c0003,0.681,BNS,2025,Annual Report,Front Matter,,5,Grow and Scale in Priority Markets,h30,holdout,False,qwen3,MMR,BNS,2025,0
+2,BNS_AR_2025_c0175,0.6,BNS,2025,Annual Report,Risk Management,,97,"T47 Distribution of residential mortgages by remaining amortization periods, and by geographic areas (1)",h30,holdout,False,qwen3,MMR,BNS,2025,0
+3,BNS_AR_2025_c0497,0.599,BNS,2025,Annual Report,Financial Statements,,231,CrediScotia Financiera,h30,holdout,False,qwen3,MMR,BNS,2025,0
+4,BNS_AR_2025_c0473,0.606,BNS,2025,Annual Report,Notes,,222,Scotiabank principal pension plan,h30,holdout,False,qwen3,MMR,BNS,2025,0
+5,BNS_AR_2025_c0054,0.586,BNS,2025,Annual Report,MD&A,,38,T18 Net write-offs (1) as a percentage of average net loans and acceptances (2),h30,holdout,False,qwen3,MMR,BNS,2025,0
+1,RBC_AR_2025_c0174,0.774,RBC,2025,Annual Report,Capital Management,capital,116,"Regulatory capital, TLAC available, RWA, capital and TLAC ratios",q01,tuning,True,qwen3,top-k + filter,RBC,2025,1
+2,RBC_AR_2025_c0023,0.767,RBC,2025,Annual Report,MD&A,,28,Financial performance,q01,tuning,True,qwen3,top-k + filter,RBC,2025,1
+3,RBC_AR_2025_c0001,0.747,RBC,2025,Annual Report,Front Matter,,5,Financial performance metrics,q01,tuning,True,qwen3,top-k + filter,RBC,2025,1
+4,RBC_AR_2025_c0173,0.731,RBC,2025,Annual Report,Capital Management,capital,116,"Regulatory capital, TLAC available, RWA, capital and TLAC ratios",q01,tuning,True,qwen3,top-k + filter,RBC,2025,1
+5,RBC_AR_2025_c0176,0.731,RBC,2025,Annual Report,Capital Management,capital,118,2025 vs. 2024,q01,tuning,True,qwen3,top-k + filter,RBC,2025,0
+1,TD_AR_2025_c0224,0.779,TD,2025,Annual Report,Risk Management,liquidity,118,LIQUIDITY COVERAGE RATIO,q02,tuning,True,qwen3,top-k + filter,TD,2025,1
+2,TD_AR_2025_c0225,0.776,TD,2025,Annual Report,Risk Management,liquidity,119,LIQUIDITY COVERAGE RATIO,q02,tuning,True,qwen3,top-k + filter,TD,2025,1
+3,TD_AR_2025_c0495,0.704,TD,2025,Annual Report,Notes,capital,237,Regulatory Capital Position,q02,tuning,True,qwen3,top-k + filter,TD,2025,0
+4,TD_AR_2025_c0214,0.702,TD,2025,Annual Report,Risk Management,liquidity,114,Liquidity Risk,q02,tuning,True,qwen3,top-k + filter,TD,2025,1
+5,TD_AR_2025_c0217,0.696,TD,2025,Annual Report,Risk Management,liquidity,115,T A B L E 4 6 SUMMARY OF LIQUID ASSETS BY TYPE AND CURRENCY |,q02,tuning,True,qwen3,top-k + filter,TD,2025,0
+1,BMO_AR_2024_c0074,0.784,BMO,2024,Annual Report,MD&A,credit,58,Provision for Credit Losses,q03,tuning,True,qwen3,top-k + filter,BMO,2024,0
+2,BMO_AR_2024_c0037,0.772,BMO,2024,Annual Report,MD&A,,32,Total Provision for Credit Losses,q03,tuning,True,qwen3,top-k + filter,BMO,2024,1
+3,BMO_AR_2024_c0069,0.772,BMO,2024,Annual Report,MD&A,credit,56,Provision for Credit Losses,q03,tuning,True,qwen3,top-k + filter,BMO,2024,0
+4,BMO_AR_2024_c0062,0.75,BMO,2024,Annual Report,MD&A,,51,Revenue by Line of Business (teb) (2),q03,tuning,True,qwen3,top-k + filter,BMO,2024,0
+5,BMO_AR_2024_c0063,0.742,BMO,2024,Annual Report,MD&A,,53,"Corporate Services, including Technology and Operations (1)",q03,tuning,True,qwen3,top-k + filter,BMO,2024,0
+1,BNS_AR_2025_c0230,0.753,BNS,2025,Annual Report,Risk Management,climate,116,Risk Management,q04,tuning,True,qwen3,top-k + filter,BNS,2025,1
+2,BNS_AR_2025_c0008,0.687,BNS,2025,Annual Report,Front Matter,,14,Our thanks,q04,tuning,True,qwen3,top-k + filter,BNS,2025,1
+3,BNS_AR_2025_c0007,0.677,BNS,2025,Annual Report,Front Matter,,12,Commitment #35:,q04,tuning,True,qwen3,top-k + filter,BNS,2025,0
+4,BNS_AR_2025_c0154,0.675,BNS,2025,Annual Report,Risk Management,climate,88,Climate Change,q04,tuning,True,qwen3,top-k + filter,BNS,2025,1
+5,BNS_AR_2025_c0002,0.671,BNS,2025,Annual Report,Front Matter,,3,CEO's Message to Shareholders,q04,tuning,True,qwen3,top-k + filter,BNS,2025,0
+1,CIBC_AR_2024_c0157,0.758,CIBC,2024,Annual Report,Risk Management,market,85,Value-at-risk,q05,tuning,True,qwen3,top-k + filter,CIBC,2024,1
+2,CIBC_AR_2024_c0282,0.722,CIBC,2024,Annual Report,Financial Statements,,132,Consolidated statement of cash flows,q05,tuning,True,qwen3,top-k + filter,CIBC,2024,0
+3,CIBC_AR_2024_c0319,0.719,CIBC,2024,Annual Report,Notes,,150,Financial instruments carried on the consolidated balance sheet at fair value,q05,tuning,True,qwen3,top-k + filter,CIBC,2024,0
+4,CIBC_AR_2024_c0317,0.717,CIBC,2024,Annual Report,Notes,,149,Financial instruments carried on the consolidated balance sheet at fair value,q05,tuning,True,qwen3,top-k + filter,CIBC,2024,0
+5,CIBC_AR_2024_c0314,0.7,CIBC,2024,Annual Report,Notes,,147,Fair value of financial instruments,q05,tuning,True,qwen3,top-k + filter,CIBC,2024,0
+1,TD_AR_2024_c0016,0.817,TD,2024,Annual Report,MD&A,regulatory,23,SIGNIFICANT EVENTS,q06,tuning,True,qwen3,top-k + filter,TD,2024,1
+2,TD_AR_2024_c0138,0.807,TD,2024,Annual Report,Risk Management,regulatory,86,Global Resolution of the Investigations into the Bank's U.S. BSA/AML Program,q06,tuning,True,qwen3,top-k + filter,TD,2024,1
+3,TD_AR_2024_c0139,0.775,TD,2024,Annual Report,Risk Management,regulatory,86,Global Resolution of the Investigations into the Bank's U.S. BSA/AML Program,q06,tuning,True,qwen3,top-k + filter,TD,2024,1
+4,TD_AR_2024_c0017,0.774,TD,2024,Annual Report,MD&A,,23,Key Terms of the Global Resolution,q06,tuning,True,qwen3,top-k + filter,TD,2024,1
+5,TD_AIF_2024_c0038,0.763,TD,2024,Annual Information Form,Legal & Regulatory,,26,LEGAL PROCEEDINGS AND REGULATORY ACTIONS,q06,tuning,True,qwen3,top-k + filter,TD,2024,0
+1,RBC_AR_2024_c0160,0.757,RBC,2024,Annual Report,Risk Management,operational,105,Information technology and cybersecurity risk,q07,tuning,True,qwen3,top-k + filter,RBC,2024,1
+2,RBC_AR_2024_c0016,0.75,RBC,2024,Annual Report,MD&A,,22,Table of contents,q07,tuning,True,qwen3,top-k + filter,RBC,2024,0
+3,RBC_AR_2024_c0096,0.748,RBC,2024,Annual Report,Risk Management,regulatory,69,Top & emerging risks Description,q07,tuning,True,qwen3,top-k + filter,RBC,2024,1
+4,RBC_AR_2024_c0091,0.73,RBC,2024,Annual Report,Risk Management,,66,Risk management,q07,tuning,True,qwen3,top-k + filter,RBC,2024,0
+5,RBC_AR_2024_c0097,0.713,RBC,2024,Annual Report,Risk Management,,69,Overview,q07,tuning,True,qwen3,top-k + filter,RBC,2024,0
+1,BMO_AIF_2025_c0022,0.817,BMO,2025,Annual Information Form,Capital Structure,,12,Ratings,q08,tuning,True,qwen3,top-k + filter,BMO,2025,1
+2,BMO_AR_2025_c0117,0.74,BMO,2025,Annual Report,Risk Management,,82,Wholesale Borrower Risk Rating Scale,q08,tuning,True,qwen3,top-k + filter,BMO,2025,0
+3,BMO_AIF_2025_c0000,0.739,BMO,2025,Annual Information Form,Front Matter,,1,BANK OF MONTREAL,q08,tuning,True,qwen3,top-k + filter,BMO,2025,0
+4,BMO_AR_2025_c0149,0.714,BMO,2025,Annual Report,Risk Management,regulatory,95,Regulatory Developments,q08,tuning,True,qwen3,top-k + filter,BMO,2025,0
+5,BMO_AR_2025_c0260,0.713,BMO,2025,Annual Report,Notes,credit,151,Credit Risk Exposure,q08,tuning,True,qwen3,top-k + filter,BMO,2025,0
+1,CIBC_AR_2025_c0112,0.701,CIBC,2025,Annual Report,Risk Management,regulatory,65,"Anti-money laundering, anti-terrorist financing and sanctions",q09,tuning,True,qwen3,top-k + filter,CIBC,2025,1
+2,CIBC_AR_2025_c0105,0.701,CIBC,2025,Annual Report,Risk Management,,63,Top and emerging risks,q09,tuning,True,qwen3,top-k + filter,CIBC,2025,1
+3,CIBC_AR_2025_c0108,0.699,CIBC,2025,Annual Report,Risk Management,operational,64,Information and cyber security risk,q09,tuning,True,qwen3,top-k + filter,CIBC,2025,1
+4,CIBC_AR_2025_c0107,0.675,CIBC,2025,Annual Report,Risk Management,climate,63,Climate risk,q09,tuning,True,qwen3,top-k + filter,CIBC,2025,1
+5,CIBC_AR_2025_c0111,0.658,CIBC,2025,Annual Report,Risk Management,operational,65,Third-party risk,q09,tuning,True,qwen3,top-k + filter,CIBC,2025,1
+1,BNS_AR_2024_c0182,0.711,BNS,2024,Annual Report,Risk Management,market,96,Management's Discussion and Analysis,q10,tuning,True,qwen3,top-k + filter,BNS,2024,1
+2,BNS_AR_2024_c0183,0.696,BNS,2024,Annual Report,Risk Management,market,96,T50 Structural interest sensitivity,q10,tuning,True,qwen3,top-k + filter,BNS,2024,0
+3,BNS_AR_2024_c0363,0.673,BNS,2024,Annual Report,Notes,market,179,Equity risk,q10,tuning,True,qwen3,top-k + filter,BNS,2024,0
+4,BNS_AR_2024_c0459,0.672,BNS,2024,Annual Report,Notes,,218,30 Operating Segments,q10,tuning,True,qwen3,top-k + filter,BNS,2024,0
+5,BNS_AR_2024_c0225,0.67,BNS,2024,Annual Report,Risk Management,climate,111,Risk Management,q10,tuning,True,qwen3,top-k + filter,BNS,2024,0
+1,RBC_AR_2025_c0095,0.738,RBC,2025,Annual Report,Risk Management,regulatory,74,Top & emerging risks Description,h11,holdout,True,qwen3,top-k + filter,RBC,2025,1
+2,RBC_AR_2025_c0090,0.73,RBC,2025,Annual Report,Risk Management,,71,Top and emerging risks,h11,holdout,True,qwen3,top-k + filter,RBC,2025,1
+3,RBC_AR_2025_c0091,0.712,RBC,2025,Annual Report,Risk Management,,72,Top & emerging risks Description,h11,holdout,True,qwen3,top-k + filter,RBC,2025,1
+4,RBC_AR_2025_c0092,0.687,RBC,2025,Annual Report,Risk Management,operational,72,Top & emerging risks Description,h11,holdout,True,qwen3,top-k + filter,RBC,2025,1
+5,RBC_AR_2025_c0094,0.665,RBC,2025,Annual Report,Risk Management,climate,73,Environmental and social (E&S) risk,h11,holdout,True,qwen3,top-k + filter,RBC,2025,1
+1,TD_AR_2024_c0134,0.828,TD,2024,Annual Report,Risk Management,,86,TOP AND EMERGING RISKS,h12,holdout,True,qwen3,top-k + filter,TD,2024,1
+2,TD_AR_2024_c0149,0.798,TD,2024,Annual Report,Risk Management,operational,90,Data Risk,h12,holdout,True,qwen3,top-k + filter,TD,2024,1
+3,TD_AR_2024_c0135,0.74,TD,2024,Annual Report,Risk Management,liquidity,86,General Business and Economic Conditions,h12,holdout,True,qwen3,top-k + filter,TD,2024,1
+4,TD_AR_2024_c0145,0.73,TD,2024,Annual Report,Risk Management,regulatory,89,Executing on Long-Term Strategies and Shorter-Term Key Strategic Priorities,h12,holdout,True,qwen3,top-k + filter,TD,2024,1
+5,TD_AR_2024_c0153,0.721,TD,2024,Annual Report,Risk Management,regulatory,91,Conduct Risk,h12,holdout,True,qwen3,top-k + filter,TD,2024,1
+1,BMO_AR_2025_c0010,0.789,BMO,2025,Annual Report,MD&A,,18,Regulatory Filings,h13,holdout,True,qwen3,top-k + filter,BMO,2025,0
+2,BMO_AR_2025_c0096,0.78,BMO,2025,Annual Report,Risk Management,,69,Risks That May Affect Future Results,h13,holdout,True,qwen3,top-k + filter,BMO,2025,1
+3,BMO_AR_2025_c0098,0.732,BMO,2025,Annual Report,Risk Management,climate,70,Environmental and Social Risk,h13,holdout,True,qwen3,top-k + filter,BMO,2025,1
+4,BMO_AR_2025_c0039,0.729,BMO,2025,Annual Report,MD&A,,37,2025 Strategic Priorities and Achievements,h13,holdout,True,qwen3,top-k + filter,BMO,2025,0
+5,BMO_AR_2025_c0000,0.723,BMO,2025,Annual Report,Front Matter,,1,2025 ANNUAL REPORT TO SHAREHOLDERS,h13,holdout,True,qwen3,top-k + filter,BMO,2025,0
+1,BNS_AR_2024_c0005,0.73,BNS,2024,Annual Report,Front Matter,,11,Looking Ahead,h14,holdout,True,qwen3,top-k + filter,BNS,2024,0
+2,BNS_AR_2024_c0220,0.701,BNS,2024,Annual Report,Risk Management,regulatory,109,Principal Risks - Non-Financial,h14,holdout,True,qwen3,top-k + filter,BNS,2024,0
+3,BNS_AR_2024_c0000,0.695,BNS,2024,Annual Report,Front Matter,,1,"SCOTIABANK'S VISION IS TO BE OUR CLIENTS' MOST TRUSTED FINANCIAL PARTNER AND DELIVER SUSTAINABLE, PROFITABLE GROWTH",h14,holdout,True,qwen3,top-k + filter,BNS,2024,0
+4,BNS_AR_2024_c0228,0.694,BNS,2024,Annual Report,Risk Management,reputational,111,Reputational Risk,h14,holdout,True,qwen3,top-k + filter,BNS,2024,0
+5,BNS_AR_2024_c0149,0.675,BNS,2024,Annual Report,Risk Management,,82,Top and emerging risks,h14,holdout,True,qwen3,top-k + filter,BNS,2024,1
+1,TD_AR_2025_c0506,0.747,TD,2025,Annual Report,Notes,capital,242,Other Statistics - IFRS Reported 1,h15,holdout,True,qwen3,top-k + filter,TD,2025,1
+2,TD_AR_2025_c0495,0.742,TD,2025,Annual Report,Notes,capital,237,Regulatory Capital Position,h15,holdout,True,qwen3,top-k + filter,TD,2025,1
+3,TD_AR_2025_c0110,0.741,TD,2025,Annual Report,MD&A,,74,Capital Position,h15,holdout,True,qwen3,top-k + filter,TD,2025,1
+4,TD_AR_2025_c0001,0.733,TD,2025,Annual Report,Front Matter,,4,Financial performance and shareholder value,h15,holdout,True,qwen3,top-k + filter,TD,2025,1
+5,TD_AR_2025_c0018,0.73,TD,2025,Annual Report,MD&A,,23,Medium-Term (Fiscal Year 2029) Targets 1,h15,holdout,True,qwen3,top-k + filter,TD,2025,0
+1,BNS_AR_2025_c0000,0.725,BNS,2025,Annual Report,Front Matter,,1,2025 ANNUAL REPORT,h16,holdout,True,qwen3,top-k + filter,BNS,2025,0
+2,BNS_AR_2025_c0072,0.707,BNS,2025,Annual Report,MD&A,,48,T23A Adjusted Canadian Banking financial performance (1),h16,holdout,True,qwen3,top-k + filter,BNS,2025,0
+3,BNS_AR_2025_c0019,0.697,BNS,2025,Annual Report,MD&A,,24,"For the year ended October 31, 2025 (1)",h16,holdout,True,qwen3,top-k + filter,BNS,2025,1
+4,BNS_AR_2025_c0309,0.696,BNS,2025,Annual Report,Financial Statements,,151,Consolidated Statement of Comprehensive Income,h16,holdout,True,qwen3,top-k + filter,BNS,2025,1
+5,BNS_AR_2025_c0308,0.694,BNS,2025,Annual Report,Financial Statements,,150,Consolidated Statement of Income,h16,holdout,True,qwen3,top-k + filter,BNS,2025,1
+1,CIBC_AIF_2025_c0005,0.815,CIBC,2025,Annual Information Form,Business,,6,4. Balance Sheet Strength,h17,holdout,True,qwen3,top-k + filter,CIBC,2025,1
+2,CIBC_AR_2025_c0431,0.748,CIBC,2025,Annual Report,Notes,capital,196,Select financial measures,h17,holdout,True,qwen3,top-k + filter,CIBC,2025,0
+3,CIBC_AR_2025_c0427,0.747,CIBC,2025,Annual Report,Notes,capital,194,Select financial measures,h17,holdout,True,qwen3,top-k + filter,CIBC,2025,0
+4,CIBC_AR_2025_c0018,0.742,CIBC,2025,Annual Report,MD&A,,17,Financial highlights,h17,holdout,True,qwen3,top-k + filter,CIBC,2025,1
+5,CIBC_AR_2025_c0155,0.728,CIBC,2025,Annual Report,Risk Management,liquidity,85,Liquidity coverage ratio,h17,holdout,True,qwen3,top-k + filter,CIBC,2025,1
+1,BMO_AR_2025_c0014,0.857,BMO,2025,Annual Report,MD&A,capital,23,Common Equity Tier 1 Ratio,h18,holdout,True,qwen3,top-k + filter,BMO,2025,1
+2,BMO_AR_2025_c0085,0.797,BMO,2025,Annual Report,Capital Management,capital,63,Regulatory Capital and Total Loss Absorbing Capacity Review,h18,holdout,True,qwen3,top-k + filter,BMO,2025,1
+3,BMO_AR_2025_c0337,0.733,BMO,2025,Annual Report,Notes,capital,187,"Regulatory Capital and Total Loss Absorbing Capacity Measures, Risk-Weighted Assets and Leverage Exposures (1)",h18,holdout,True,qwen3,top-k + filter,BMO,2025,1
+4,BMO_AR_2025_c0086,0.73,BMO,2025,Annual Report,Capital Management,capital,64,Regulatory Capital and TLAC (1),h18,holdout,True,qwen3,top-k + filter,BMO,2025,0
+5,BMO_AR_2025_c0198,0.711,BMO,2025,Annual Report,MD&A,,117,TABLE 61 (continued),h18,holdout,True,qwen3,top-k + filter,BMO,2025,0
+1,TD_AR_2024_c0365,0.738,TD,2024,Annual Report,Notes,credit,190,(d) ALLOWANCE FOR CREDIT LOSSES,h19,holdout,True,qwen3,top-k + filter,TD,2024,0
+2,TD_AR_2024_c0366,0.723,TD,2024,Annual Report,Notes,credit,190,Allowance for Credit Losses,h19,holdout,True,qwen3,top-k + filter,TD,2024,1
+3,TD_AR_2024_c0088,0.712,TD,2024,Annual Report,MD&A,credit,62,PROVISION FOR CREDIT LOSSES,h19,holdout,True,qwen3,top-k + filter,TD,2024,0
+4,TD_AR_2024_c0114,0.697,TD,2024,Annual Report,MD&A,credit,75,PROVISION FOR CREDIT LOSSES,h19,holdout,True,qwen3,top-k + filter,TD,2024,1
+5,TD_AR_2024_c0115,0.689,TD,2024,Annual Report,MD&A,credit,76,"| T A B L E 3 7 PROVISION FOR CREDIT LOSSES BY GEOGRAPHY 1,2,3",h19,holdout,True,qwen3,top-k + filter,TD,2024,1
+1,TD_AIF_2025_c0004,0.771,TD,2025,Annual Information Form,Capital Structure,,6,DIVIDENDS 1,h20,holdout,True,qwen3,top-k + filter,TD,2025,1
+2,TD_AR_2025_c0505,0.712,TD,2025,Annual Report,Notes,capital,242,Ten-year Statistical Review,h20,holdout,True,qwen3,top-k + filter,TD,2025,0
+3,TD_AR_2025_c0291,0.708,TD,2025,Annual Report,Financial Statements,,155,Consolidated Statement of Income,h20,holdout,True,qwen3,top-k + filter,TD,2025,0
+4,TD_AR_2025_c0001,0.7,TD,2025,Annual Report,Front Matter,,4,Financial performance and shareholder value,h20,holdout,True,qwen3,top-k + filter,TD,2025,0
+5,TD_AR_2025_c0468,0.692,TD,2025,Annual Report,Notes,,228,Basic and Diluted Earnings Per Share,h20,holdout,True,qwen3,top-k + filter,TD,2025,0
+1,CIBC_AIF_2024_c0010,0.713,CIBC,2024,Annual Information Form,Capital Structure,liquidity,8,Liquidity and Credit Ratings,h21,holdout,True,qwen3,top-k + filter,CIBC,2024,1
+2,CIBC_AIF_2024_c0024,0.708,CIBC,2024,Annual Information Form,Other,,15,Fitch,h21,holdout,True,qwen3,top-k + filter,CIBC,2024,0
+3,CIBC_AIF_2024_c0027,0.698,CIBC,2024,Annual Information Form,Other,,16,Short-term debt,h21,holdout,True,qwen3,top-k + filter,CIBC,2024,0
+4,CIBC_AIF_2024_c0023,0.679,CIBC,2024,Annual Information Form,Other,,14,ADDITIONAL INFORMATION,h21,holdout,True,qwen3,top-k + filter,CIBC,2024,0
+5,CIBC_AR_2024_c0058,0.667,CIBC,2024,Annual Report,MD&A,,38,2024 financial review,h21,holdout,True,qwen3,top-k + filter,CIBC,2024,0
+1,RBC_AR_2025_c0167,0.772,RBC,2025,Annual Report,Risk Management,climate,112,Climate-related risk,h22,holdout,True,qwen3,top-k + filter,RBC,2025,1
+2,RBC_AR_2025_c0015,0.753,RBC,2025,Annual Report,MD&A,,24,Table of contents,h22,holdout,True,qwen3,top-k + filter,RBC,2025,0
+3,RBC_AIF_2025_c0015,0.73,RBC,2025,Annual Information Form,Risk Factors,climate,14,Environmental and Social Policies,h22,holdout,True,qwen3,top-k + filter,RBC,2025,0
+4,RBC_AR_2025_c0004,0.717,RBC,2025,Annual Report,Front Matter,,6,Our 2025 results,h22,holdout,True,qwen3,top-k + filter,RBC,2025,0
+5,RBC_AR_2025_c0007,0.709,RBC,2025,Annual Report,Front Matter,,10,Thank you,h22,holdout,True,qwen3,top-k + filter,RBC,2025,0
+1,BMO_AR_2024_c0103,0.874,BMO,2024,Annual Report,Risk Management,operational,71,Cyber and Information Security Risk,h23,holdout,True,qwen3,top-k + filter,BMO,2024,1
+2,BMO_AR_2024_c0181,0.806,BMO,2024,Annual Report,Risk Management,operational,104,Business Continuity Risk,h23,holdout,True,qwen3,top-k + filter,BMO,2024,1
+3,BMO_AR_2024_c0101,0.718,BMO,2024,Annual Report,Risk Management,,70,Risks That May Affect Future Results,h23,holdout,True,qwen3,top-k + filter,BMO,2024,0
+4,BMO_AR_2024_c0185,0.688,BMO,2024,Annual Report,Risk Management,operational,105,Technology Risk,h23,holdout,True,qwen3,top-k + filter,BMO,2024,1
+5,BMO_AR_2024_c0104,0.687,BMO,2024,Annual Report,Risk Management,,71,Technology Resilience and Innovation Risk,h23,holdout,True,qwen3,top-k + filter,BMO,2024,0
+1,BNS_AR_2025_c0225,0.87,BNS,2025,Annual Report,Risk Management,regulatory,114,Principal Risks - Non-Financial,h24,holdout,True,qwen3,top-k + filter,BNS,2025,1
+2,BNS_AR_2025_c0006,0.667,BNS,2025,Annual Report,Front Matter,,10,2025 Awards and Recognitions,h24,holdout,True,qwen3,top-k + filter,BNS,2025,0
+3,BNS_AIF_2025_c0044,0.666,BNS,2025,Annual Information Form,Governance,regulatory,32,Anti-Money Laundering (AML),h24,holdout,True,qwen3,top-k + filter,BNS,2025,0
+4,BNS_AR_2025_c0147,0.665,BNS,2025,Annual Report,Risk Management,,83,Keeping the Bank Safe,h24,holdout,True,qwen3,top-k + filter,BNS,2025,0
+5,BNS_AR_2025_c0007,0.655,BNS,2025,Annual Report,Front Matter,,12,Commitment #35:,h24,holdout,True,qwen3,top-k + filter,BNS,2025,0
+1,CIBC_AR_2024_c0163,0.86,CIBC,2024,Annual Report,Risk Management,liquidity,89,Liquidity risk,h25,holdout,True,qwen3,top-k + filter,CIBC,,1
+2,CIBC_AR_2025_c0150,0.852,CIBC,2025,Annual Report,Risk Management,liquidity,83,Liquidity risk,h25,holdout,True,qwen3,top-k + filter,CIBC,,1
+3,CIBC_AR_2024_c0164,0.795,CIBC,2024,Annual Report,Risk Management,,89,Risk appetite,h25,holdout,True,qwen3,top-k + filter,CIBC,,1
+4,CIBC_AR_2025_c0151,0.788,CIBC,2025,Annual Report,Risk Management,,83,Risk appetite,h25,holdout,True,qwen3,top-k + filter,CIBC,,1
+5,CIBC_AR_2024_c0172,0.777,CIBC,2024,Annual Report,Risk Management,liquidity,94,Funding,h25,holdout,True,qwen3,top-k + filter,CIBC,,1
+1,RBC_AR_2025_c0116,0.731,RBC,2025,Annual Report,Risk Management,market,86,2025 vs. 2024,h26,holdout,True,qwen3,top-k + filter,RBC,2025,1
+2,RBC_AR_2025_c0004,0.719,RBC,2025,Annual Report,Front Matter,,6,Our 2025 results,h26,holdout,True,qwen3,top-k + filter,RBC,2025,0
+3,RBC_AR_2025_c0115,0.708,RBC,2025,Annual Report,Risk Management,market,86,Market risk measures - FVTPL positions,h26,holdout,True,qwen3,top-k + filter,RBC,2025,1
+4,RBC_AR_2025_c0067,0.696,RBC,2025,Annual Report,MD&A,,54,Financial performance,h26,holdout,True,qwen3,top-k + filter,RBC,2025,0
+5,RBC_AR_2025_c0222,0.682,RBC,2025,Annual Report,MD&A,market,137,Value-at-Risk (VaR),h26,holdout,True,qwen3,top-k + filter,RBC,2025,0
+1,TD_AR_2025_c0006,0.841,TD,2025,Annual Report,Front Matter,regulatory,9,A Closer Look: Progress on TD's Anti-Money Laundering (AML) Program,h27,holdout,True,qwen3,top-k + filter,TD,2025,0
+2,TD_AR_2025_c0132,0.757,TD,2025,Annual Report,Risk Management,regulatory,84,Remediation of the Bank's U.S. BSA/AML Program and Enterprise AML Program,h27,holdout,True,qwen3,top-k + filter,TD,2025,1
+3,TD_AR_2025_c0021,0.747,TD,2025,Annual Report,MD&A,regulatory,24,UPDATE ON THE REMEDIATION OF THE U.S. BANK SECRECY ACT/ANTI-MONEY LAUNDERING PROGRAM AND ENTERPRISE AML PROGRAM,h27,holdout,True,qwen3,top-k + filter,TD,2025,1
+4,TD_AR_2025_c0004,0.744,TD,2025,Annual Report,Front Matter,,7,Chair of the Board's Message,h27,holdout,True,qwen3,top-k + filter,TD,2025,0
+5,TD_AR_2025_c0024,0.736,TD,2025,Annual Report,MD&A,regulatory,26,Strengthening of the Bank's Enterprise AML Program,h27,holdout,True,qwen3,top-k + filter,TD,2025,1
+1,BMO_AR_2024_c0246,0.747,BMO,2024,Annual Report,Financial Statements,,136,Consolidated Statement of Income,h28,holdout,True,qwen3,top-k + filter,BMO,2024,1
+2,BMO_AR_2024_c0028,0.726,BMO,2024,Annual Report,MD&A,,28,2024 Financial Performance Review,h28,holdout,True,qwen3,top-k + filter,BMO,2024,0
+3,BMO_AR_2024_c0061,0.724,BMO,2024,Annual Report,MD&A,,51,BMO Capital Markets (1),h28,holdout,True,qwen3,top-k + filter,BMO,2024,0
+4,BMO_AR_2024_c0018,0.712,BMO,2024,Annual Report,MD&A,,22,Financial Highlights,h28,holdout,True,qwen3,top-k + filter,BMO,2024,1
+5,BMO_AR_2024_c0065,0.712,BMO,2024,Annual Report,MD&A,,54,TABLE 22,h28,holdout,True,qwen3,top-k + filter,BMO,2024,0
+1,RBC_AR_2025_c0023,0.761,RBC,2025,Annual Report,MD&A,,28,Financial performance,h29,holdout,True,qwen3,top-k + filter,RBC,2024;2025,1
+2,RBC_AR_2025_c0176,0.74,RBC,2025,Annual Report,Capital Management,capital,118,2025 vs. 2024,h29,holdout,True,qwen3,top-k + filter,RBC,2024;2025,0
+3,RBC_AR_2025_c0174,0.737,RBC,2025,Annual Report,Capital Management,capital,116,"Regulatory capital, TLAC available, RWA, capital and TLAC ratios",h29,holdout,True,qwen3,top-k + filter,RBC,2024;2025,1
+4,RBC_AR_2024_c0029,0.709,RBC,2024,Annual Report,MD&A,,27,Financial performance,h29,holdout,True,qwen3,top-k + filter,RBC,2024;2025,1
+5,RBC_AR_2024_c0183,0.705,RBC,2024,Annual Report,Capital Management,capital,117,"Regulatory capital, TLAC available, RWA, capital and TLAC ratios",h29,holdout,True,qwen3,top-k + filter,RBC,2024;2025,0
+1,BNS_AR_2025_c0003,0.682,BNS,2025,Annual Report,Front Matter,,5,Grow and Scale in Priority Markets,h30,holdout,False,qwen3,top-k + filter,BNS,2025,0
+2,BNS_AR_2025_c0069,0.633,BNS,2025,Annual Report,MD&A,,47,Canadian Banking,h30,holdout,False,qwen3,top-k + filter,BNS,2025,0
+3,BNS_AR_2025_c0384,0.629,BNS,2025,Annual Report,Notes,credit,190,(b) Loans and acceptances outstanding by geography (1),h30,holdout,False,qwen3,top-k + filter,BNS,2025,0
+4,BNS_AIF_2025_c0003,0.616,BNS,2025,Annual Information Form,Business,,5,DESCRIPTION OF THE BANK'S BUSINESS,h30,holdout,False,qwen3,top-k + filter,BNS,2025,0
+5,BNS_AR_2025_c0005,0.61,BNS,2025,Annual Report,Front Matter,,8,2025 Awards and Recognitions,h30,holdout,False,qwen3,top-k + filter,BNS,2025,0
+1,RBC_AR_2025_c0174,0.776,RBC,2025,Annual Report,Capital Management,capital,116,"Regulatory capital, TLAC available, RWA, capital and TLAC ratios",q01,tuning,True,qwen3,MMR + filter,RBC,2025,1
+2,RBC_AR_2025_c0023,0.768,RBC,2025,Annual Report,MD&A,,28,Financial performance,q01,tuning,True,qwen3,MMR + filter,RBC,2025,1
+3,RBC_AR_2025_c0394,0.708,RBC,2025,Annual Report,Notes,,222,Maturity schedule,q01,tuning,True,qwen3,MMR + filter,RBC,2025,0
+4,RBC_AR_2025_c0004,0.726,RBC,2025,Annual Report,Front Matter,,6,Our 2025 results,q01,tuning,True,qwen3,MMR + filter,RBC,2025,0
+5,RBC_AR_2025_c0001,0.749,RBC,2025,Annual Report,Front Matter,,5,Financial performance metrics,q01,tuning,True,qwen3,MMR + filter,RBC,2025,1
+1,TD_AR_2025_c0224,0.779,TD,2025,Annual Report,Risk Management,liquidity,118,LIQUIDITY COVERAGE RATIO,q02,tuning,True,qwen3,MMR + filter,TD,2025,1
+2,TD_AR_2025_c0495,0.705,TD,2025,Annual Report,Notes,capital,237,Regulatory Capital Position,q02,tuning,True,qwen3,MMR + filter,TD,2025,0
+3,TD_AR_2025_c0214,0.703,TD,2025,Annual Report,Risk Management,liquidity,114,Liquidity Risk,q02,tuning,True,qwen3,MMR + filter,TD,2025,1
+4,TD_AR_2025_c0217,0.696,TD,2025,Annual Report,Risk Management,liquidity,115,T A B L E 4 6 SUMMARY OF LIQUID ASSETS BY TYPE AND CURRENCY |,q02,tuning,True,qwen3,MMR + filter,TD,2025,0
+5,TD_AR_2025_c0225,0.778,TD,2025,Annual Report,Risk Management,liquidity,119,LIQUIDITY COVERAGE RATIO,q02,tuning,True,qwen3,MMR + filter,TD,2025,1
+1,BMO_AR_2024_c0074,0.787,BMO,2024,Annual Report,MD&A,credit,58,Provision for Credit Losses,q03,tuning,True,qwen3,MMR + filter,BMO,2024,0
+2,BMO_AR_2024_c0062,0.75,BMO,2024,Annual Report,MD&A,,51,Revenue by Line of Business (teb) (2),q03,tuning,True,qwen3,MMR + filter,BMO,2024,0
+3,BMO_AR_2024_c0282,0.699,BMO,2024,Annual Report,Notes,credit,154,Credit Risk Exposure,q03,tuning,True,qwen3,MMR + filter,BMO,2024,0
+4,BMO_AR_2024_c0069,0.773,BMO,2024,Annual Report,MD&A,credit,56,Provision for Credit Losses,q03,tuning,True,qwen3,MMR + filter,BMO,2024,0
+5,BMO_AR_2024_c0063,0.745,BMO,2024,Annual Report,MD&A,,53,"Corporate Services, including Technology and Operations (1)",q03,tuning,True,qwen3,MMR + filter,BMO,2024,0
+1,BNS_AR_2025_c0230,0.756,BNS,2025,Annual Report,Risk Management,climate,116,Risk Management,q04,tuning,True,qwen3,MMR + filter,BNS,2025,1
+2,BNS_AR_2025_c0002,0.673,BNS,2025,Annual Report,Front Matter,,3,CEO's Message to Shareholders,q04,tuning,True,qwen3,MMR + filter,BNS,2025,0
+3,BNS_AR_2025_c0233,0.662,BNS,2025,Annual Report,Risk Management,reputational,117,Reputational Risk,q04,tuning,True,qwen3,MMR + filter,BNS,2025,0
+4,BNS_AR_2025_c0154,0.677,BNS,2025,Annual Report,Risk Management,climate,88,Climate Change,q04,tuning,True,qwen3,MMR + filter,BNS,2025,1
+5,BNS_AR_2025_c0008,0.688,BNS,2025,Annual Report,Front Matter,,14,Our thanks,q04,tuning,True,qwen3,MMR + filter,BNS,2025,1
+1,CIBC_AR_2024_c0157,0.758,CIBC,2024,Annual Report,Risk Management,market,85,Value-at-risk,q05,tuning,True,qwen3,MMR + filter,CIBC,2024,1
+2,CIBC_AR_2024_c0282,0.723,CIBC,2024,Annual Report,Financial Statements,,132,Consolidated statement of cash flows,q05,tuning,True,qwen3,MMR + filter,CIBC,2024,0
+3,CIBC_AR_2024_c0158,0.696,CIBC,2024,Annual Report,Risk Management,market,86,Back-testing,q05,tuning,True,qwen3,MMR + filter,CIBC,2024,1
+4,CIBC_AR_2024_c0230,0.658,CIBC,2024,Annual Report,Other,,116,Comprehensive approach for securities financing transactions,q05,tuning,True,qwen3,MMR + filter,CIBC,2024,0
+5,CIBC_AR_2024_c0317,0.719,CIBC,2024,Annual Report,Notes,,149,Financial instruments carried on the consolidated balance sheet at fair value,q05,tuning,True,qwen3,MMR + filter,CIBC,2024,0
+1,TD_AR_2024_c0016,0.815,TD,2024,Annual Report,MD&A,regulatory,23,SIGNIFICANT EVENTS,q06,tuning,True,qwen3,MMR + filter,TD,2024,1
+2,TD_AR_2024_c0005,0.723,TD,2024,Annual Report,Front Matter,,7,People & Talent,q06,tuning,True,qwen3,MMR + filter,TD,2024,0
+3,TD_AIF_2024_c0038,0.762,TD,2024,Annual Information Form,Legal & Regulatory,,26,LEGAL PROCEEDINGS AND REGULATORY ACTIONS,q06,tuning,True,qwen3,MMR + filter,TD,2024,0
+4,TD_AR_2024_c0138,0.805,TD,2024,Annual Report,Risk Management,regulatory,86,Global Resolution of the Investigations into the Bank's U.S. BSA/AML Program,q06,tuning,True,qwen3,MMR + filter,TD,2024,1
+5,TD_AR_2024_c0017,0.774,TD,2024,Annual Report,MD&A,,23,Key Terms of the Global Resolution,q06,tuning,True,qwen3,MMR + filter,TD,2024,1
+1,RBC_AR_2024_c0160,0.756,RBC,2024,Annual Report,Risk Management,operational,105,Information technology and cybersecurity risk,q07,tuning,True,qwen3,MMR + filter,RBC,2024,1
+2,RBC_AR_2024_c0016,0.751,RBC,2024,Annual Report,MD&A,,22,Table of contents,q07,tuning,True,qwen3,MMR + filter,RBC,2024,0
+3,RBC_AR_2024_c0096,0.746,RBC,2024,Annual Report,Risk Management,regulatory,69,Top & emerging risks Description,q07,tuning,True,qwen3,MMR + filter,RBC,2024,1
+4,RBC_AR_2024_c0097,0.714,RBC,2024,Annual Report,Risk Management,,69,Overview,q07,tuning,True,qwen3,MMR + filter,RBC,2024,0
+5,RBC_AR_2024_c0176,0.707,RBC,2024,Annual Report,Risk Management,climate,112,Climate risk,q07,tuning,True,qwen3,MMR + filter,RBC,2024,0
+1,BMO_AIF_2025_c0022,0.817,BMO,2025,Annual Information Form,Capital Structure,,12,Ratings,q08,tuning,True,qwen3,MMR + filter,BMO,2025,1
+2,BMO_AIF_2025_c0000,0.738,BMO,2025,Annual Information Form,Front Matter,,1,BANK OF MONTREAL,q08,tuning,True,qwen3,MMR + filter,BMO,2025,0
+3,BMO_AR_2025_c0117,0.739,BMO,2025,Annual Report,Risk Management,,82,Wholesale Borrower Risk Rating Scale,q08,tuning,True,qwen3,MMR + filter,BMO,2025,0
+4,BMO_AR_2025_c0260,0.714,BMO,2025,Annual Report,Notes,credit,151,Credit Risk Exposure,q08,tuning,True,qwen3,MMR + filter,BMO,2025,0
+5,BMO_AR_2025_c0010,0.707,BMO,2025,Annual Report,MD&A,,18,Regulatory Filings,q08,tuning,True,qwen3,MMR + filter,BMO,2025,0
+1,CIBC_AR_2025_c0105,0.703,CIBC,2025,Annual Report,Risk Management,,63,Top and emerging risks,q09,tuning,True,qwen3,MMR + filter,CIBC,2025,1
+2,CIBC_AR_2025_c0108,0.7,CIBC,2025,Annual Report,Risk Management,operational,64,Information and cyber security risk,q09,tuning,True,qwen3,MMR + filter,CIBC,2025,1
+3,CIBC_AR_2025_c0112,0.701,CIBC,2025,Annual Report,Risk Management,regulatory,65,"Anti-money laundering, anti-terrorist financing and sanctions",q09,tuning,True,qwen3,MMR + filter,CIBC,2025,1
+4,CIBC_AR_2025_c0107,0.675,CIBC,2025,Annual Report,Risk Management,climate,63,Climate risk,q09,tuning,True,qwen3,MMR + filter,CIBC,2025,1
+5,CIBC_AR_2025_c0109,0.629,CIBC,2025,Annual Report,Risk Management,,64,Disintermediation risk,q09,tuning,True,qwen3,MMR + filter,CIBC,2025,1
+1,BNS_AR_2024_c0182,0.711,BNS,2024,Annual Report,Risk Management,market,96,Management's Discussion and Analysis,q10,tuning,True,qwen3,MMR + filter,BNS,2024,1
+2,BNS_AIF_2024_c0003,0.662,BNS,2024,Annual Information Form,Business,,5,DESCRIPTION OF THE BANK'S BUSINESS,q10,tuning,True,qwen3,MMR + filter,BNS,2024,0
+3,BNS_AR_2024_c0225,0.67,BNS,2024,Annual Report,Risk Management,climate,111,Risk Management,q10,tuning,True,qwen3,MMR + filter,BNS,2024,0
+4,BNS_AR_2024_c0195,0.653,BNS,2024,Annual Report,Risk Management,market,99,Derivative instruments and structured transactions,q10,tuning,True,qwen3,MMR + filter,BNS,2024,0
+5,BNS_AR_2024_c0363,0.674,BNS,2024,Annual Report,Notes,market,179,Equity risk,q10,tuning,True,qwen3,MMR + filter,BNS,2024,0
+1,RBC_AR_2025_c0095,0.74,RBC,2025,Annual Report,Risk Management,regulatory,74,Top & emerging risks Description,h11,holdout,True,qwen3,MMR + filter,RBC,2025,1
+2,RBC_AR_2025_c0091,0.712,RBC,2025,Annual Report,Risk Management,,72,Top & emerging risks Description,h11,holdout,True,qwen3,MMR + filter,RBC,2025,1
+3,RBC_AR_2025_c0090,0.73,RBC,2025,Annual Report,Risk Management,,71,Top and emerging risks,h11,holdout,True,qwen3,MMR + filter,RBC,2025,1
+4,RBC_AR_2025_c0094,0.665,RBC,2025,Annual Report,Risk Management,climate,73,Environmental and social (E&S) risk,h11,holdout,True,qwen3,MMR + filter,RBC,2025,1
+5,RBC_AR_2025_c0092,0.687,RBC,2025,Annual Report,Risk Management,operational,72,Top & emerging risks Description,h11,holdout,True,qwen3,MMR + filter,RBC,2025,1
+1,TD_AR_2024_c0134,0.827,TD,2024,Annual Report,Risk Management,,86,TOP AND EMERGING RISKS,h12,holdout,True,qwen3,MMR + filter,TD,2024,1
+2,TD_AR_2024_c0149,0.798,TD,2024,Annual Report,Risk Management,operational,90,Data Risk,h12,holdout,True,qwen3,MMR + filter,TD,2024,1
+3,TD_AR_2024_c0135,0.742,TD,2024,Annual Report,Risk Management,liquidity,86,General Business and Economic Conditions,h12,holdout,True,qwen3,MMR + filter,TD,2024,1
+4,TD_AR_2024_c0145,0.73,TD,2024,Annual Report,Risk Management,regulatory,89,Executing on Long-Term Strategies and Shorter-Term Key Strategic Priorities,h12,holdout,True,qwen3,MMR + filter,TD,2024,1
+5,TD_AR_2024_c0153,0.722,TD,2024,Annual Report,Risk Management,regulatory,91,Conduct Risk,h12,holdout,True,qwen3,MMR + filter,TD,2024,1
+1,BMO_AR_2025_c0010,0.79,BMO,2025,Annual Report,MD&A,,18,Regulatory Filings,h13,holdout,True,qwen3,MMR + filter,BMO,2025,0
+2,BMO_AR_2025_c0096,0.782,BMO,2025,Annual Report,Risk Management,,69,Risks That May Affect Future Results,h13,holdout,True,qwen3,MMR + filter,BMO,2025,1
+3,BMO_AR_2025_c0311,0.683,BMO,2025,Annual Report,Notes,,173,Insurance Results,h13,holdout,True,qwen3,MMR + filter,BMO,2025,0
+4,BMO_AR_2025_c0098,0.734,BMO,2025,Annual Report,Risk Management,climate,70,Environmental and Social Risk,h13,holdout,True,qwen3,MMR + filter,BMO,2025,1
+5,BMO_AR_2025_c0025,0.712,BMO,2025,Annual Report,MD&A,,30,2025 Financial Performance Review,h13,holdout,True,qwen3,MMR + filter,BMO,2025,0
+1,BNS_AR_2024_c0005,0.731,BNS,2024,Annual Report,Front Matter,,11,Looking Ahead,h14,holdout,True,qwen3,MMR + filter,BNS,2024,0
+2,BNS_AR_2024_c0149,0.674,BNS,2024,Annual Report,Risk Management,,82,Top and emerging risks,h14,holdout,True,qwen3,MMR + filter,BNS,2024,1
+3,BNS_AR_2024_c0220,0.699,BNS,2024,Annual Report,Risk Management,regulatory,109,Principal Risks - Non-Financial,h14,holdout,True,qwen3,MMR + filter,BNS,2024,0
+4,BNS_AR_2024_c0012,0.668,BNS,2024,Annual Report,MD&A,,19,Management's Discussion & Analysis,h14,holdout,True,qwen3,MMR + filter,BNS,2024,0
+5,BNS_AR_2024_c0228,0.694,BNS,2024,Annual Report,Risk Management,reputational,111,Reputational Risk,h14,holdout,True,qwen3,MMR + filter,BNS,2024,0
+1,TD_AR_2025_c0506,0.747,TD,2025,Annual Report,Notes,capital,242,Other Statistics - IFRS Reported 1,h15,holdout,True,qwen3,MMR + filter,TD,2025,1
+2,TD_AR_2025_c0004,0.715,TD,2025,Annual Report,Front Matter,,7,Chair of the Board's Message,h15,holdout,True,qwen3,MMR + filter,TD,2025,0
+3,TD_AR_2025_c0018,0.73,TD,2025,Annual Report,MD&A,,23,Medium-Term (Fiscal Year 2029) Targets 1,h15,holdout,True,qwen3,MMR + filter,TD,2025,0
+4,TD_AR_2025_c0507,0.707,TD,2025,Annual Report,Notes,capital,242,Other Statistics - IFRS Reported 1,h15,holdout,True,qwen3,MMR + filter,TD,2025,0
+5,TD_AR_2025_c0005,0.7,TD,2025,Annual Report,Front Matter,,8,Return on Common Equity 3,h15,holdout,True,qwen3,MMR + filter,TD,2025,1
+1,BNS_AR_2025_c0000,0.724,BNS,2025,Annual Report,Front Matter,,1,2025 ANNUAL REPORT,h16,holdout,True,qwen3,MMR + filter,BNS,2025,0
+2,BNS_AR_2025_c0269,0.679,BNS,2025,Annual Report,MD&A,,130,T77 Provision for income and other taxes,h16,holdout,True,qwen3,MMR + filter,BNS,2025,0
+3,BNS_AR_2025_c0309,0.698,BNS,2025,Annual Report,Financial Statements,,151,Consolidated Statement of Comprehensive Income,h16,holdout,True,qwen3,MMR + filter,BNS,2025,1
+4,BNS_AR_2025_c0473,0.658,BNS,2025,Annual Report,Notes,,222,Scotiabank principal pension plan,h16,holdout,True,qwen3,MMR + filter,BNS,2025,0
+5,BNS_AR_2025_c0025,0.682,BNS,2025,Annual Report,MD&A,,27,Canadian Banking,h16,holdout,True,qwen3,MMR + filter,BNS,2025,0
+1,CIBC_AIF_2025_c0005,0.815,CIBC,2025,Annual Information Form,Business,,6,4. Balance Sheet Strength,h17,holdout,True,qwen3,MMR + filter,CIBC,2025,1
+2,CIBC_AR_2025_c0159,0.722,CIBC,2025,Annual Report,Risk Management,liquidity,88,Funding,h17,holdout,True,qwen3,MMR + filter,CIBC,2025,0
+3,CIBC_AR_2025_c0063,0.726,CIBC,2025,Annual Report,MD&A,,41,Results (1),h17,holdout,True,qwen3,MMR + filter,CIBC,2025,0
+4,CIBC_AR_2025_c0019,0.707,CIBC,2025,Annual Report,MD&A,,17,Financial highlights,h17,holdout,True,qwen3,MMR + filter,CIBC,2025,0
+5,CIBC_AR_2025_c0427,0.747,CIBC,2025,Annual Report,Notes,capital,194,Select financial measures,h17,holdout,True,qwen3,MMR + filter,CIBC,2025,0
+1,BMO_AR_2025_c0014,0.859,BMO,2025,Annual Report,MD&A,capital,23,Common Equity Tier 1 Ratio,h18,holdout,True,qwen3,MMR + filter,BMO,2025,1
+2,BMO_AR_2025_c0085,0.8,BMO,2025,Annual Report,Capital Management,capital,63,Regulatory Capital and Total Loss Absorbing Capacity Review,h18,holdout,True,qwen3,MMR + filter,BMO,2025,1
+3,BMO_AR_2025_c0010,0.704,BMO,2025,Annual Report,MD&A,,18,Regulatory Filings,h18,holdout,True,qwen3,MMR + filter,BMO,2025,0
+4,BMO_AR_2025_c0198,0.713,BMO,2025,Annual Report,MD&A,,117,TABLE 61 (continued),h18,holdout,True,qwen3,MMR + filter,BMO,2025,0
+5,BMO_AR_2025_c0005,0.692,BMO,2025,Annual Report,Front Matter,,10,FINANCIAL PERFORMANCE,h18,holdout,True,qwen3,MMR + filter,BMO,2025,1
+1,TD_AR_2024_c0365,0.738,TD,2024,Annual Report,Notes,credit,190,(d) ALLOWANCE FOR CREDIT LOSSES,h19,holdout,True,qwen3,MMR + filter,TD,2024,0
+2,TD_AR_2024_c0027,0.675,TD,2024,Annual Report,MD&A,,30,b) Restructuring Charges,h19,holdout,True,qwen3,MMR + filter,TD,2024,0
+3,TD_AR_2024_c0088,0.71,TD,2024,Annual Report,MD&A,credit,62,PROVISION FOR CREDIT LOSSES,h19,holdout,True,qwen3,MMR + filter,TD,2024,0
+4,TD_AR_2024_c0291,0.676,TD,2024,Annual Report,Financial Statements,,158,Consolidated Statement of Comprehensive Income,h19,holdout,True,qwen3,MMR + filter,TD,2024,0
+5,TD_AR_2024_c0221,0.663,TD,2024,Annual Report,Risk Management,liquidity,120,CREDIT RATINGS,h19,holdout,True,qwen3,MMR + filter,TD,2024,0
+1,TD_AIF_2025_c0004,0.773,TD,2025,Annual Information Form,Capital Structure,,6,DIVIDENDS 1,h20,holdout,True,qwen3,MMR + filter,TD,2025,1
+2,TD_AR_2025_c0001,0.702,TD,2025,Annual Report,Front Matter,,4,Financial performance and shareholder value,h20,holdout,True,qwen3,MMR + filter,TD,2025,0
+3,TD_AR_2025_c0505,0.715,TD,2025,Annual Report,Notes,capital,242,Ten-year Statistical Review,h20,holdout,True,qwen3,MMR + filter,TD,2025,0
+4,TD_AR_2025_c0463,0.656,TD,2025,Annual Report,Notes,,226,Provision for (Recovery of) Income Taxes,h20,holdout,True,qwen3,MMR + filter,TD,2025,0
+5,TD_AIF_2025_c0000,0.691,TD,2025,Annual Information Form,Front Matter,,1,The Toronto-Dominion Bank,h20,holdout,True,qwen3,MMR + filter,TD,2025,0
+1,CIBC_AIF_2024_c0010,0.715,CIBC,2024,Annual Information Form,Capital Structure,liquidity,8,Liquidity and Credit Ratings,h21,holdout,True,qwen3,MMR + filter,CIBC,2024,1
+2,CIBC_AR_2024_c0029,0.646,CIBC,2024,Annual Report,MD&A,,22,2024 Financial results review,h21,holdout,True,qwen3,MMR + filter,CIBC,2024,0
+3,CIBC_AR_2024_c0181,0.655,CIBC,2024,Annual Report,Risk Management,regulatory,97,Anti-money laundering/anti-terrorist financing,h21,holdout,True,qwen3,MMR + filter,CIBC,2024,0
+4,CIBC_AIF_2024_c0024,0.71,CIBC,2024,Annual Information Form,Other,,15,Fitch,h21,holdout,True,qwen3,MMR + filter,CIBC,2024,0
+5,CIBC_AR_2024_c0283,0.659,CIBC,2024,Annual Report,Notes,,133,Notes to the consolidated financial statements,h21,holdout,True,qwen3,MMR + filter,CIBC,2024,0
+1,RBC_AR_2025_c0167,0.773,RBC,2025,Annual Report,Risk Management,climate,112,Climate-related risk,h22,holdout,True,qwen3,MMR + filter,RBC,2025,1
+2,RBC_AR_2025_c0004,0.72,RBC,2025,Annual Report,Front Matter,,6,Our 2025 results,h22,holdout,True,qwen3,MMR + filter,RBC,2025,0
+3,RBC_AR_2025_c0015,0.757,RBC,2025,Annual Report,MD&A,,24,Table of contents,h22,holdout,True,qwen3,MMR + filter,RBC,2025,0
+4,RBC_AIF_2025_c0015,0.733,RBC,2025,Annual Information Form,Risk Factors,climate,14,Environmental and Social Policies,h22,holdout,True,qwen3,MMR + filter,RBC,2025,0
+5,RBC_AR_2025_c0391,0.659,RBC,2025,Annual Report,Notes,,221,Sensitivity analysis,h22,holdout,True,qwen3,MMR + filter,RBC,2025,0
+1,BMO_AR_2024_c0103,0.874,BMO,2024,Annual Report,Risk Management,operational,71,Cyber and Information Security Risk,h23,holdout,True,qwen3,MMR + filter,BMO,2024,1
+2,BMO_AR_2024_c0181,0.808,BMO,2024,Annual Report,Risk Management,operational,104,Business Continuity Risk,h23,holdout,True,qwen3,MMR + filter,BMO,2024,1
+3,BMO_AR_2024_c0101,0.716,BMO,2024,Annual Report,Risk Management,,70,Risks That May Affect Future Results,h23,holdout,True,qwen3,MMR + filter,BMO,2024,0
+4,BMO_AIF_2024_c0000,0.635,BMO,2024,Annual Information Form,Front Matter,,1,BANK OF MONTREAL,h23,holdout,True,qwen3,MMR + filter,BMO,2024,0
+5,BMO_AR_2024_c0011,0.685,BMO,2024,Annual Report,MD&A,,16,Regulatory Filings,h23,holdout,True,qwen3,MMR + filter,BMO,2024,0
+1,BNS_AR_2025_c0225,0.871,BNS,2025,Annual Report,Risk Management,regulatory,114,Principal Risks - Non-Financial,h24,holdout,True,qwen3,MMR + filter,BNS,2025,1
+2,BNS_AR_2025_c0006,0.668,BNS,2025,Annual Report,Front Matter,,10,2025 Awards and Recognitions,h24,holdout,True,qwen3,MMR + filter,BNS,2025,0
+3,BNS_AR_2025_c0230,0.645,BNS,2025,Annual Report,Risk Management,climate,116,Risk Management,h24,holdout,True,qwen3,MMR + filter,BNS,2025,0
+4,BNS_AR_2025_c0000,0.628,BNS,2025,Annual Report,Front Matter,,1,2025 ANNUAL REPORT,h24,holdout,True,qwen3,MMR + filter,BNS,2025,0
+5,BNS_AIF_2025_c0003,0.621,BNS,2025,Annual Information Form,Business,,5,DESCRIPTION OF THE BANK'S BUSINESS,h24,holdout,True,qwen3,MMR + filter,BNS,2025,0
+1,CIBC_AR_2024_c0163,0.858,CIBC,2024,Annual Report,Risk Management,liquidity,89,Liquidity risk,h25,holdout,True,qwen3,MMR + filter,CIBC,,1
+2,CIBC_AR_2025_c0159,0.774,CIBC,2025,Annual Report,Risk Management,liquidity,88,Funding,h25,holdout,True,qwen3,MMR + filter,CIBC,,1
+3,CIBC_AR_2024_c0283,0.712,CIBC,2024,Annual Report,Notes,,133,Notes to the consolidated financial statements,h25,holdout,True,qwen3,MMR + filter,CIBC,,0
+4,CIBC_AR_2024_c0164,0.795,CIBC,2024,Annual Report,Risk Management,,89,Risk appetite,h25,holdout,True,qwen3,MMR + filter,CIBC,,1
+5,CIBC_AR_2024_c0104,0.742,CIBC,2024,Annual Report,Capital Management,credit,61,Management of risk,h25,holdout,True,qwen3,MMR + filter,CIBC,,1
+1,RBC_AR_2025_c0116,0.732,RBC,2025,Annual Report,Risk Management,market,86,2025 vs. 2024,h26,holdout,True,qwen3,MMR + filter,RBC,2025,1
+2,RBC_AR_2025_c0004,0.721,RBC,2025,Annual Report,Front Matter,,6,Our 2025 results,h26,holdout,True,qwen3,MMR + filter,RBC,2025,0
+3,RBC_AIF_2025_c0025,0.682,RBC,2025,Annual Information Form,Capital Structure,,21,Trading Price and Volume,h26,holdout,True,qwen3,MMR + filter,RBC,2025,0
+4,RBC_AR_2025_c0115,0.709,RBC,2025,Annual Report,Risk Management,market,86,Market risk measures - FVTPL positions,h26,holdout,True,qwen3,MMR + filter,RBC,2025,1
+5,RBC_AR_2025_c0033,0.667,RBC,2025,Annual Report,MD&A,,32,2025 vs. 2024,h26,holdout,True,qwen3,MMR + filter,RBC,2025,0
+1,TD_AR_2025_c0006,0.844,TD,2025,Annual Report,Front Matter,regulatory,9,A Closer Look: Progress on TD's Anti-Money Laundering (AML) Program,h27,holdout,True,qwen3,MMR + filter,TD,2025,0
+2,TD_AR_2025_c0474,0.734,TD,2025,Annual Report,Notes,regulatory,229,(c) LEGAL AND REGULATORY MATTERS,h27,holdout,True,qwen3,MMR + filter,TD,2025,0
+3,TD_AR_2025_c0004,0.744,TD,2025,Annual Report,Front Matter,,7,Chair of the Board's Message,h27,holdout,True,qwen3,MMR + filter,TD,2025,0
+4,TD_AR_2025_c0132,0.757,TD,2025,Annual Report,Risk Management,regulatory,84,Remediation of the Bank's U.S. BSA/AML Program and Enterprise AML Program,h27,holdout,True,qwen3,MMR + filter,TD,2025,1
+5,TD_AR_2025_c0014,0.711,TD,2025,Annual Report,MD&A,,20,Management's Discussion and Analysis,h27,holdout,True,qwen3,MMR + filter,TD,2025,0
+1,BMO_AR_2024_c0246,0.749,BMO,2024,Annual Report,Financial Statements,,136,Consolidated Statement of Income,h28,holdout,True,qwen3,MMR + filter,BMO,2024,1
+2,BMO_AR_2024_c0028,0.728,BMO,2024,Annual Report,MD&A,,28,2024 Financial Performance Review,h28,holdout,True,qwen3,MMR + filter,BMO,2024,0
+3,BMO_AR_2024_c0052,0.704,BMO,2024,Annual Report,MD&A,,42,2024 Achievements,h28,holdout,True,qwen3,MMR + filter,BMO,2024,0
+4,BMO_AR_2024_c0062,0.711,BMO,2024,Annual Report,MD&A,,51,Revenue by Line of Business (teb) (2),h28,holdout,True,qwen3,MMR + filter,BMO,2024,0
+5,BMO_AR_2024_c0029,0.697,BMO,2024,Annual Report,MD&A,,28,Foreign Exchange,h28,holdout,True,qwen3,MMR + filter,BMO,2024,0
+1,RBC_AR_2025_c0023,0.759,RBC,2025,Annual Report,MD&A,,28,Financial performance,h29,holdout,True,qwen3,MMR + filter,RBC,2024;2025,1
+2,RBC_AR_2024_c0215,0.674,RBC,2024,Annual Report,MD&A,capital,137,Common Equity Tier 1 (CET1) capital,h29,holdout,True,qwen3,MMR + filter,RBC,2024;2025,0
+3,RBC_AR_2025_c0174,0.737,RBC,2025,Annual Report,Capital Management,capital,116,"Regulatory capital, TLAC available, RWA, capital and TLAC ratios",h29,holdout,True,qwen3,MMR + filter,RBC,2024;2025,1
+4,RBC_AR_2025_c0176,0.738,RBC,2025,Annual Report,Capital Management,capital,118,2025 vs. 2024,h29,holdout,True,qwen3,MMR + filter,RBC,2024;2025,0
+5,RBC_AR_2024_c0017,0.699,RBC,2024,Annual Report,MD&A,,23,Overview and outlook,h29,holdout,True,qwen3,MMR + filter,RBC,2024;2025,0
+1,BNS_AR_2025_c0003,0.681,BNS,2025,Annual Report,Front Matter,,5,Grow and Scale in Priority Markets,h30,holdout,False,qwen3,MMR + filter,BNS,2025,0
+2,BNS_AR_2025_c0175,0.6,BNS,2025,Annual Report,Risk Management,,97,"T47 Distribution of residential mortgages by remaining amortization periods, and by geographic areas (1)",h30,holdout,False,qwen3,MMR + filter,BNS,2025,0
+3,BNS_AR_2025_c0497,0.599,BNS,2025,Annual Report,Financial Statements,,231,CrediScotia Financiera,h30,holdout,False,qwen3,MMR + filter,BNS,2025,0
+4,BNS_AIF_2025_c0028,0.579,BNS,2025,Annual Information Form,Governance,,22,Shareholdings of Management,h30,holdout,False,qwen3,MMR + filter,BNS,2025,0
+5,BNS_AR_2025_c0000,0.59,BNS,2025,Annual Report,Front Matter,,1,2025 ANNUAL REPORT,h30,holdout,False,qwen3,MMR + filter,BNS,2025,0

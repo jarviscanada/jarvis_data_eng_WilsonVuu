@@ -1,0 +1,9 @@
+,hit_at_3,hit_at_3,mrr_at_3,mrr_at_3,precision_at_3,precision_at_3,fell_back,fell_back
+split,tuning,holdout,tuning,holdout,tuning,holdout,tuning,holdout
+variant,,,,,,,,
+nb02: question + regex filter,1.0,0.95,0.95,0.89,0.57,0.63,0,0
+question + llm filter,1.0,0.95,0.95,0.92,0.57,0.65,0,0
+rewrite + regex filter,1.0,0.95,1.0,0.86,0.57,0.54,0,0
+rewrite + llm filter,1.0,0.89,1.0,0.81,0.57,0.54,0,0
+rewrite + llm filter + section,1.0,0.89,1.0,0.81,0.63,0.56,0,0
+question + hybrid filter,1.0,1.0,0.95,0.97,0.57,0.7,0,0

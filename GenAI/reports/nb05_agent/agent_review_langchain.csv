@@ -1,0 +1,85 @@
+version,id,question,tools_used,citations_grounded,answer,correct,grounded,complete,notes,labelled_by
+langchain,a1,What new risks did RBC add in 2025 that were not in 2024?,"get_section, get_section, compare_sections",1/1,"Based on the comparison of RBC's 'Top and emerging risks' sections for 2024 and 2025:
+
+- In 2025, RBC added ""Risks around the ability of Canadian households to meet debt obligations"" as a new risk. This was not mentioned in their 2024 report [RBC, Annual Report 2025, p. 72].
+
+No other new risks were identified for RBC in 2025 compared to 2024 based on the provided sections.
+
+The comparison also highlighted that some risks remained consistent between the two years, such as ""Business and economic conditions,"" ""Geopolitical uncertainty,"" and ""Environmental and social risk.""",0,1,0,"Same mistake as nb05 v2: says household-debt risk is new in 2025, but 2024 has 'Canadian housing and household indebtedness'. The real new heading is 'IT, cyber and third-party risks'.",Claude
+langchain,a2,How does TD's credit risk language compare to BMO's in their most recent annual reports?,compare_sections,4/4,"In their most recent annual reports for fiscal year 2025, TD and BMO both emphasize the importance of managing credit risk comprehensively.
+
+- **TD's Credit Risk Management**:
+[TD, Annual Report 2025, p. 101] ""Credit risk is the risk of loss if a borrower or counterparty in a transaction fails to meet its agreed payment obligations.""
+[TD, Annual Report 2025, p. 97] ""The Bank's primary objective is to be methodical in its credit risk assessment so that the Bank can understand, select, and manage its exposures to reduce significant fluctuations in earnings.""
+
+- **BMO's Credit Risk Management**:
+[BMO, Annual Report 2025, p. 78] ""Credit and Counterparty Risk is the potential for financial loss due to the failure of an obligor (i.e., a borrower, endorser, guarantor or counterparty) to repay a loan or honour another predetermined financial obligation.""
+[BMO, Annual Report 2025, p. 154] ""Credit and counterparty risk underlies every lending activity that we enter into, and also arises in the holding of investment securities, transactions related to trading and other capital markets products, and activities related to securitization.""
+
+Both banks highlight the importance of a comprehensive approach to credit risk management, with TD focusing on understanding, selecting, and managing exposures to reduce earnings fluctuations, while BMO emphasizes that effective credit and counterparty risk management is integral to their success.",2,2,0,"Accurate quotes of TD and BMO credit-risk definitions, 4 citations all grounded; side by side rather than a real contrast (same as v2).",Claude
+langchain,a3,Which of the Big Five banks has the most detailed climate risk disclosure?,compare_sections,5/6,"RBC has the most detailed climate risk disclosure among the Big Five banks for fiscal year 2025. This is evidenced by its comprehensive definition of climate-related risk as both transition and physical risks [RBC, Annual Report 2025, p. 112]. RBC also discusses environmental and social risk factors in detail, which are closely related to the impacts of climate change [RBC, Annual Report 2025, p. 111]. In contrast, while TD provides a broad overview of environmental and social risks including climate-related risks [TD, Annual Report 2025, pp. 91-92], its discussion is less detailed compared to RBC's. BMO covers both physical and transition risks but does not provide as much detail on the integration into risk management processes or specific strategies for managing these risks [BMO, Annual Report 2025, p. 109]. Similarly, BNS focuses more on regulatory compliance and potential impacts of climate change on operations rather than a detailed strategy for managing climate-related risks [BNS, Annual Report 2025, pp. 88-116]. CIBC provides an overview of its approach to climate risk management but lacks the depth in defining specific types of risks like transition and physical risks as comprehensively as RBC does [CIBC, Annual Report 2025, p. 93].",1,1,1,"One compare_sections call for all 5 banks; 'RBC most detailed' is a judgment from 2 passages per bank; 1 made-up label ([BNS, ... pp. 88-116]) that nb05 v2's citation guard had caught.",Claude
+langchain,a4,How did Scotiabank's provision for credit losses change over the past 4 quarters?,"get_filing_list, search_filings",4/4,"- For Global Wealth Management segment, the provision for credit losses was $14 million in Q4 2025 compared to $27 million in Q3 2025. The decrease is due to a lower provision on impaired loans from $24 million to $5 million [BNS, Annual Report 2025, p. 57].
+- For International Banking segment, the provision for credit losses was $2,309 million in Q4 2025 compared to $2,293 million in Q3 2025. The increase is mainly due to retail portfolio growth and unfavourable macroeconomic outlook [BNS, Annual Report 2025, p. 53].
+- For Global Banking and Markets segment, the provision for credit losses was $97 million in Q4 2025 compared to $47 million in Q3 2025. The increase is primarily due to credit quality migration [BNS, Annual Report 2025, p. 60].
+- For T70 Provision for Credit Losses, the total provision for credit losses was $4,714 million in Q4 2025 compared to $4,051 million in Q3 2025. The increase is mainly due to higher provisions on performing loans and impaired loans [BNS, Annual Report 2025, p. 126].",0,0,0,"Worse than v2: labels full-year segment figures 'Q4 2025 vs Q3 2025' (invented quarters); the 4,714 vs 4,051 total is fiscal 2025 vs 2024. Quarterly table never retrieved.",Claude
+langchain,a5,Which banks mention AI risk or OSFI E-23 in their most recent filings?,"get_filing_list, search_filings, search_filings",1/2,"RBC mentions AI risk and OSFI E-23 in their most recent filings (fiscal year 2025). Specifically, RBC discusses AI risk under the topic of ""Security and responsible AI"" on page 17 of its Annual Report [RBC, Annual Report 2025, p. 17]. Additionally, OSFI E-23 is mentioned in connection with regulatory developments on page 110 of the same document [RBC, Annual Report 2025, p. 110].",1,1,0,"Same as v2: RBC AI risk + OSFI E-23 (p.110, real); p.17 label made up; only RBC checked.",Claude
+langchain,q09,What are CIBC's top and emerging risks in 2025?,get_section,5/5,"CIBC's top and emerging risks in 2025 include:
+- Trade policy uncertainty [CIBC, Annual Report 2025, p. 63]
+- Canadian consumer debt and the housing market; Geopolitical risk [CIBC, Annual Report 2025, p. 63]
+- Climate risk [CIBC, Annual Report 2025, pp. 63-64]
+- Information and cyber security risk; Technology risk [CIBC, Annual Report 2025, p. 64]
+- Disintermediation risk [CIBC, Annual Report 2025, p. 64]
+- Data and Artificial Intelligence risk [CIBC, Annual Report 2025, pp. 64-65]
+- Third-party risk [CIBC, Annual Report 2025, p. 65]
+- Anti-money laundering, anti-terrorist financing and sanctions; U.S. banking regulation; Tax reform; Corporate transactions; Regulatory developments; Accounting developments [CIBC, Annual Report 2025, p. 65]",2,2,1,"Complete: all 13 expected risks + 2 more, each cited (identical to v2).",Claude
+langchain,h12,What are the top risks TD identifies in its 2024 annual report?,get_section,7/7,"TD identifies several top risks in its 2024 annual report. The key risks include:
+
+- General Business and Economic Conditions [TD, Annual Report 2024, p. 86]
+- Geopolitical Risk [TD, Annual Report 2024, p. 86]
+- Inflation, Interest Rates and Recession Uncertainty [TD, Annual Report 2024, p. 86]
+- Regulatory Oversight and Compliance [TD, Annual Report 2024, pp. 87-88]
+- Technology and Cyber Security Risk [TD, Annual Report 2024, pp. 89-90]
+- Data Risk [TD, Annual Report 2024, p. 90]
+- Model Risk [TD, Annual Report 2024, p. 90]
+- Fraud Activity [TD, Annual Report 2024, p. 90]
+- Insider Risk [TD, Annual Report 2024, p. 91]
+- Conduct Risk [TD, Annual Report 2024, p. 91]
+- Third-Party Risk | Introduction of New and Changes to Current Laws, Rules and Regulations [TD, Annual Report 2024, pp. 92-93]
+- Environmental and Social Risk (including Climate-Related Risk) [TD, Annual Report 2024, p. 93]",2,2,0,"12 risks, all cited and grounded, but drops the U.S. BSA/AML global resolution, one of the answer key's main risks.",Claude
+langchain,x1,How did BMO's top risks change from 2024 to 2025?,"get_section, get_section",0/0,"From 2024 to 2025, BMO's 'Top and emerging risks' section shows changes as follows:
+
+In 2024, the listed top risks were:
+1. General Economic Conditions
+2. Cyber and Information Security Risk
+3. Technology Resilience and Innovation Risk
+4. Third-Party Risk
+5. Geopolitical Risk and Escalating Trade Disputes
+6. Environmental and Social Risk, including Climate Change
+7. Canadian Housing Market and Consumer Leverage
+8. Regulatory Environment and Changes
+
+In 2025, the listed top risks are:
+1. General Economic Conditions (Escalating Trade Disputes and Geopolitical Developments)
+2. Cyber and Information Security Risk, Technology Resilience and Innovation, Third-Party Risk
+3. Environmental and Social Risk (Canadian Housing Market and Consumer Leverage)
+4. Regulatory Environment and Changes
+
+The key changes include:
+- The combination of Geopolitical Risk and Escalating Trade Disputes was reorganized into a single heading 'General Economic Conditions' in 2025.
+- Cyber and Information Security Risk, Technology Resilience and Innovation, and Third-Party Risk were grouped together as separate but related risks.",1,1,1,"Both years' lists right (2024 list exact); says risks were 'reorganized into one heading' (they're grouped in the same passages, not renamed); no citations.",Claude
+langchain,x2,Compare RBC's and CIBC's cyber risk disclosures in their 2025 annual reports.,compare_sections,2/2,"RBC's and CIBC's disclosures on cyber risk in their 2025 annual reports are as follows:
+
+- **RBC**:
+  - *Information technology and cybersecurity risk* [RBC, Annual Report 2025, p. 105]: Information technology risk includes business interruptions, client service disruptions, loss of confidential information causing financial loss, reputational damage, and regulatory fines. RBC maintains a risk-driven program to address these risks following its operational risk framework.
+  
+- **CIBC**:
+  - *Information and cyber security risk* [CIBC, Annual Report 2025, p. 64]: CIBC actively manages cybersecurity risks through strategic reviews and enterprise-wide technology and information security programs aimed at prevention, detection, response, and recovery from threats such as data breaches, malware, ransomware, unauthorized access, social engineering, and fraud.
+
+Both banks highlight the growing frequency and sophistication of cyber threats that can lead to financial loss, reputational harm, regulatory exposure, and business interruption.",2,2,0,"RBC IT/cyber (p.105) vs CIBC info and cyber security (p.64), both cited, no unrelated points (better than v2); little real contrast.",Claude
+langchain,x3,Which banks list third-party risk among their top and emerging risks in 2025?,"get_section, get_section, get_section, get_section, get_section",4/4,"Among the banks listed in the question, RBC, TD, BMO, BNS (Scotiabank), and CIBC, those that list third-party risk among their top and emerging risks in 2025 are TD, BMO, BNS, and CIBC. TD explicitly mentions ""Third-Party Risk"" in its section on top and emerging risks [TD, Annual Report 2025, p. 89]. Similarly, BMO includes ""Third-Party Risk"" as a sub-heading under the broader category of risk management [BMO, Annual Report 2025, p. 70]. For BNS (Scotiabank), third-party risks are discussed in detail within its section on top and emerging risks [BNS, Annual Report 2025, p. 88]. Lastly, CIBC also includes ""Third-Party Risk"" as a sub-heading under the broader category of information and cyber security risk [CIBC, Annual Report 2025, p. 64].",1,2,0,"Same 4 banks as v1/v2 (misses RBC's combined IT/cyber/third-party heading); says CIBC's third-party risk sits under cyber (it's its own heading, p.65).",Claude
+langchain,x4,What was TD's U.S. Retail provision for credit losses in fiscal 2025?,search_filings,1/1,"According to TD's Annual Report for fiscal year 2025 [TD, Annual Report 2025, p. 72], the U.S. Retail provision for credit losses includes:
+- Indirect auto loans with a provision of $351 million.
+- Credit card loans with a provision of $1,162 million.
+- Other personal loans with a provision of $183 million.
+
+The total U.S. Retail provision for credit losses in fiscal 2025 is $1,698 million [TD, Annual Report 2025, p. 72].",0,1,0,"Wrong: $1,698M is 'Total personal' in the PCL-by-industry table (p.72), presented as U.S. Retail. Right: US$1,080M (p.50), never retrieved.",Claude
