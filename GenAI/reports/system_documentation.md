@@ -127,7 +127,7 @@
 ## 10. Monitoring plan
 - **Model inventory (OSFI E-23)** -> register the system with owner, purpose, models and versions (Qwen2.5-7B-Instruct, Qwen3-Embedding-0.6B), prompt fingerprint, test-set version, evaluation results and known limitations; review yearly or after any change
 - **Version everything** -> prompts (fingerprint logged per answer), rubric, test set, embedding model and ChromaDB collection, LLM build; one MLflow run per release
-- **Scheduled evaluation** -> re-run nb06 (`STAGE = "judge"`) on the frozen test set after every change and monthly; alert if:
+- **Scheduled evaluation** -> re-run nb06 (`STAGE = "run"`) on the frozen test set after every change and monthly; alert if:
   - faithfulness average < 4.0, or any answer ≤ 2
   - hand-labelled right answers on the holdout < 90%
   - evidence recall < 0.95
