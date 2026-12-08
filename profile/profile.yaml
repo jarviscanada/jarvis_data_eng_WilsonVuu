@@ -4,7 +4,7 @@ name: "Wilson Vuu"
 github_repo_root_url: https://github.com/jarviscanada/jarvis_data_eng_WilsonVuu
 # Introduce yourself, your academic and professional background.
 # What excites you about the software industry and your passion. At least 80 words
-summary: "As a Databricks Certified Data Engineer Associate with a background in software engineering, currently as a Data Engineer at Jarvis, I’ve been building Java backend applications and Python data pipelines end to end on Linux using PostgreSQL, SQL, and Azure Databricks, as well as containerizing and deploying applications in the cloud. I’ve been able to build on my previous experience at Cardata and Lowe-Martin, where I worked with backend APIs, databases, and automation using technologies like Node.js, Laravel, Python, and VBA to support financial reimbursement and logistics workflows. What draws me to software and data engineering is that there’s always something new to learn or a better way to build something. Whether it’s learning a new technology or improving an existing solution, I enjoy continuously learning and finding ways to make things better."
+summary: "I am a Databricks Certified Data Engineer Associate and a Software Developer/Data Engineer at Jarvis, where I build Java backend applications, Python and PySpark data pipelines, and GenAI applications on Linux, using PostgreSQL, Azure Databricks, Docker and Kubernetes to deploy them in the cloud. Before Jarvis, I was a Full Stack Software Engineer at Cardata, building React.js/TypeScript frontends and Laravel/Node.js APIs for financial reimbursement workflows, and automated data cleaning with Python and VBA as an intern at Lowe-Martin.\nWhat draws me to software and data engineering is that there's always something new to learn or a better way to build something, and I enjoy finding ways to make things better."
 # Group your skills by level.
 skills:
   proficient:
@@ -32,6 +32,9 @@ skills:
     
 # List of Jarvis projects
 jarvis_projects:
+  - name: "Canadian Bank Research Agent"
+    git_url: "/GenAI"
+    description: "Built a local AI research assistant that answers compliance and financial questions about Canada's Big Five banks' annual filings, backing every answer with a page-level citation. Parsed and labelled the filings with Docling into metadata-rich chunks stored in ChromaDB. Developed a Retrieval-Augmented Generation (RAG) pipeline and a ReAct agent with tool calling on a locally hosted open-source LLM, refined through prompt engineering and metadata filtering. Compared hand-built and LangChain versions, evaluated the system with an LLM-as-judge and MLflow, and ported the retrieval layer to Databricks Vector Search."
   - name: "Databricks Data Engineering Project"
     git_url: "/spark"
     description: "Designed and implemented end-to-end data pipelines in Azure Databricks using PySpark and the Medallion Architecture (Bronze, Silver, Gold) to process transactional, customer, and stock market data from multiple sources. Built scalable ETL and DLT pipelines to ingest, cleanse, transform, and model data into Delta tables optimized for analytics. Delivered datasets and interactive dashboards that identified fraud patterns, customer behavior trends, and stock performance metrics."
