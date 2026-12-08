@@ -5,12 +5,12 @@ then compare with the local run (Qwen3 + Chroma + LM Studio) on the same 30 test
 Local project stays the main copy. Hugging Face is blocked on Free Edition -> hosted models only.
 
 ## Folder
-- `notebooks/` -> ready to import into Databricks: `db01_volume_to_delta.ipynb`, `db02_vector_search.ipynb` (db03 next)
+- `notebooks/` -> ready to import into Databricks: `1.Data_Ingestion`, `2.Vector_Search`, `3.RAG` (run in that order)
 - `upload/` -> files to upload to a Unity Catalog Volume
   - `chunks.parquet` (5,153 chunks) -> becomes the Delta table / Vector Search source
   - `filing_index.csv` -> bank_name per bank (needed for the context line)
   - `test_questions.csv` -> frozen test set (do not edit)
-  - `retrieval_log.csv`, `rag_answers_v2.csv` -> local results, for the comparison
+  - `retrieval_log.csv`, `rag_answers_v2.csv`, `prompt_answers_final.jsonl` -> local results, for the comparisons (db02 search, db03 answers)
 - `reference_code/` -> local code to port (copies, not changed)
   - `retrieval_local.py` -> copy of `src/retrieval.py`
   - `nb03_local_code.py` -> all nb03 code cells
@@ -43,7 +43,8 @@ Local project stays the main copy. Hugging Face is blocked on Free Edition -> ho
 - [ ] run 30 questions x (top-k, top-k + filter) -> hit@3 / mrr@3 / precision@3 (port nb02 metric code)
 - [ ] compare with `retrieval_log.csv` (local Qwen3 holdout top-k + filter: 0.95 / 0.89 / 0.63)
 
-## 3. Notebook db03: RAG + MLflow  (exam: prompts, chains, MLflow tracing, prompt versioning)
+## 3. Notebook 3.RAG: RAG + MLflow  (exam: prompts, chains, MLflow tracing, prompt versioning)
+- Dec 1: built as a port of the local FINAL system (src/final_rag.py, nb06 b2), not nb03 v2 -> llm search plan + hybrid filter + few-shot prompt + code checks; prompt sha1 checked = local; outputs Delta `rag_answers_final`, Volume `rag_answers_db.csv` + `rag_compare_local_vs_db.csv`
 - [ ] port from `nb03_local_code.py`:
   - copy as is: `page_label`, `citation`, `source_header`, `build_context`, `SYSTEM_PROMPT`, `NOT_FOUND`,
     `build_user_prompt`, `cited_numbers`, `source_label`, `readable_answer`, `answer_question`, `quick_verdict`, trap tests, run-all-30
